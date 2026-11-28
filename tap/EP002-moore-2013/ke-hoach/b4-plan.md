@@ -1,4 +1,4 @@
-# B4 — Storyboard EP002 (2026-11-28) — **BẢN NHÁP, chưa trình duyệt**
+# B4 — Storyboard EP002 (2026-11-28) — **chủ kênh duyệt bố cục 2026-11-28** ✅
 
 ## Đầu ra hiện có
 - Mã cảnh: `studio/src/episodes/EP002-moore-2013/k.tsx` (bản đồ trung Oklahoma, trường, xe buýt, nắp hầm, màn hình cảnh báo, chấm sáng tưởng niệm, bồn chứa, phòng bê tông, bệnh viện thấp tầng, thang F/EF, dải số trên cảnh) + `shots.tsx` (82 cảnh gốc + 55 cảnh chèn). Đăng ký trong `episodes/index.ts`; `npx tsc --noEmit` sạch.
