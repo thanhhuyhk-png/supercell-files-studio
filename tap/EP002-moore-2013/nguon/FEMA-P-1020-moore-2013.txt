@@ -1,0 +1,626 @@
+Formal Observation Report
+
+Tornado: Moore, Oklahoma,
+May 20, 2013
+
+Safe Room Performance, Observations, and Conclusions
+
+FEMA P-1020 / August 2014
+NASA/GODDARD/JEFF SCHMALTZ/MODIS LAND RAPID RESPONSE TEAM
+                 Formal Observation Report
+
+    Tornado: Moore,
+Oklahoma, May 20, 2013
+
+            Safe Room Performance,
+         Observations, and Conclusions
+
+              FEMA P-1020 / August 2014
+Unless otherwise noted, all photographs in this document were taken by the authors.
+           Contents
+
+Executive Summary......................................................................................... 1
+      Section 1. Introduction, Goals, and Objectives................................... 3
+                     1.1 Oklahoma Safe Room Programs............................... 3
+                     1.2 National Weather Service Event Summary............... 4
+                     1.3 Previous Tornadoes in the Area................................. 4
+                     1.4 Locations Observed.................................................... 4
+                     1.5 Local Resources Utilized............................................ 5
+      Section 2. Safe Room Observations..................................................... 7
+                     2.1 Above-Ground............................................................. 7
+                     2.2 Below-Ground........................................................... 12
+      Section 3. Conclusions and Recommendations................................ 17
+
+  Appendix A. Maps of Safe Room Locations........................................... 19
+  Appendix B. Summary Table of Observations....................................... 21
+  Appendix C. Safe Room References and Resources.............................. 23
+
+                                                      i
+
+            TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+GETTY IMAGES
+             Executive Summary
+
+This report details the observations made after the 2013 Moore tornado, an EF-5 tornado that destroyed
+homes and buildings, and took the lives of 24 residents of Moore, OK. After the event, the FEMA Building
+Science Branch deployed a team of safe room experts to assess the performance of safe rooms and storm shelters
+
+           impacted by the event. Table 1 summarizes the conclusions developed based on this event.
+
+Table 1. Summary of Observation Report Conclusions and Recommendations
+
+TOPIC                CONCLUSION                                             RECOMMENDATIONS
+
+Above- and Below-    Above-ground safe rooms that were adequately           Conduct outreach to consumers to
+Ground Safe Rooms    constructed performed successfully and                 dispute the misconception that above-
+                     protected occupants from direct impact.                ground safe rooms cannot protect
+                                                                            occupants.
+
+Registering Safe     Many safe room owners were unaware or unwilling        Conduct outreach to promote the
+       Rooms         to register their safe rooms with local first          registering of safe rooms with local
+                     responders.                                            first responders.
+
+Safe Room Wall       The insulated concrete form (ICF) waffle grid safe     Conduct outreach and update
+ Construction        room observed appeared to have construction            guidance to caution against using
+                     flaws that affected performance and exposed            waffle grid walls in safe rooms.
+                     vulnerabilities.
+
+Risk Awareness       Based on field interviews, many more safe              Continue to promote safe rooms
+                     rooms were privately funded and installed than         through grant programs, publications,
+                     anticipated. High awareness of safe rooms can          training courses, conference
+                     be attributed at least in part to the awareness of     presentations, and other means of
+                     grant programs.                                        outreach.
+
+Compliance of Older  Older shelters constructed before FEMA P-320           Conduct outreach to educate
+       Structures    and P-361 generally did not have adequate doors        consumers regarding the need for an
+                     (in particular due to locking mechanisms).             adequate door and how to select a
+                                                                            safe room door.
+
+Slab-On-Grade        Some prefabricated shelter installers are verifying    Review and strengthen regulations
+   Anchoring         the adequacy of concrete slab foundations, but         regarding installation of safe rooms on
+                     others are not performing the verification.            slab-on-grade foundations.
+
+Flood Risk           Flush-to-ground or flush-to-slab shelters pose a       Conduct outreach to help consumers
+                     risk of flooding. Shelters with a 1- to 2-inch lip at  and manufacturers understand the
+                     the surface entrance provided better protection        residual risk of flooding (including
+                     from water run-off entering the structure.             flash flooding) and ways to mitigate it.
+
+Homeowner            Homeowners need to be informed of safe rooms           Conduct outreach to enhance
+Awareness            in their home, which should have signage as            consumer understanding and
+                     required by ICC 500.                                   awareness of safe rooms.
+
+                                                                 1
+
+                     TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+NASA/GSFC/METI/ERSDAC/JAROS, AND U.S./JAPAN ASTER SCIENCE TEAM
+                      SECTION 1
+
+Introduction, Goals, and Objectives
+
+The Federal Emergency Management Agency                                          TERMINOLOGY
+          (FEMA) Building Science post-storm
+          investigation team began its study of the        Safe rooms and storm shelters are buildings, struc-
+Moore, OK tornado in Oklahoma City on Monday,              tures, or portions of a building that are designed and
+May 27 and ended on Wednesday, May 29, 2013. The           built for the purpose of providing safe refuge from
+team included Tom Reynolds and Omar Kapur from             storms that produce high winds, such as tornadoes.
+URS, Ron Wanhanen and Danielle Brown from FEMA
+Region 6, and Melissa Moore from the Oklahoma              Safe rooms, as used in this document, are struc-
+Department of Emergency Management (OEM).                  tures or spaces that meet or exceed the criteria from
+The team focused its efforts on safe rooms and storm       FEMA P-361, Design and Construction Guidance for
+shelters in the path of the tornado in order to analyze    Community Safe Rooms.
+their performance, functionality, and use. Safe room
+owners were interviewed when possible to determine         Storm shelters, as used in this document, adhere
+details such as the date of installation, manufacturer,    to the standards for tornado shelters in ICC-500,
+cost, grant funding used (if any), and if the shelter was  International Code Council (ICC)/National Storm
+used during the storm.                                     Shelter Association (NSSA), Standard for the Design
+                                                           and Construction of Storm Shelters.
+1.1 Oklahoma Safe Room Programs
+                                                           FEMA guidelines were initially available starting in
+The SoonerSafe Safe Room Rebate Program was                1998, and the ICC-500 was first introduced in 2008;
+started in 2011 by OEM for homeowners, who can             therefore, any structures built before this, or built af-
+receive a 75 percent rebate of up to $2,000 on an          terward without knowledge or willingness to comply
+eligible safe room. Funding for the SoonerSafe             with these standards, are referred to in this report as
+program is provided by the FEMA Hazard Mitigation          shelters. The label of shelter is also used for struc-
+Grant Program. Previous OEM/FEMA programs that             tures that were used for refuge that may meet or
+were established after the May 3, 1999 and May 8, 2003     exceed FEMA P-361 or ICC 500 criteria, but for which
+tornados funded almost 10,000 safe rooms statewide.        there was no verification present. It is not always clear
+Safe room rebate programs are also available from          from visible inspection of a structure whether it com-
+some communities in Oklahoma that have grant               plies with either, both, or neither of the design criteria.
+funding programs separate from the SoonerSafe
+program.                                                   The FEMA design criteria were developed as a qual-
+                                                           ity assurance measure for homeowners and business
+                                                           owners installing shelters. If in compliance with these
+                                                           criteria, they can be assured that the shelter they
+                                                           purchase will provide them with "near absolute-pro-
+                                                           tection" during a tornado.
+
+                                            3
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Introduction, Goals, and Objectives
+
+1.2 National Weather Service                                 · Research and development of safe room guidance
+        Event Summary
+                                                                1. FEMA's safe room guidance, FEMA P-320,
+A tornado of up to EF-5 level winds hit the Newcastle,              Taking Shelter from the Storm: Building a Safe Room
+south Oklahoma City, and Moore areas of Oklahoma                    for Your Home or Small Business, was originally
+on May 20, 2013. The tornado was reported to have                   released in 1998, but was updated in 1999, after
+lasted for 39 minutes from 2:56 pm to 3:35 pm CDT                   the 1999 Moore tornado event.
+over a 14-mile stretch with a maximum diameter of
+1.1 miles.1 The tornado touched down in northern                2. FEMA P-361, Design and Construction Guidance
+Newcastle and traveled east through Moore and                       for Community Safe Rooms, which provides safe
+southern portions of Oklahoma City.                                 room design criteria for both community and
+                                                                    residential safe rooms, was first released in 2000.
+The National Weather Service (NWS) ranks this as
+the ninth deadliest tornado on record for Oklahoma.          · FEMA grant funds for safe rooms, as discussed in
+There were 24 fatalities, 7 of which were children at           Section 1.1.
+Plaza Towers Elementary School and 9 of which were
+within one-quarter mile of the elementary school.2           · The development of ICC/NSSA 500, Standard for
+Another school, Briarwood Elementary School, was also           the Design and Construction of Storm Shelters, which
+in the path of the tornado, but no fatalities occurred          was the first referenced storm shelter standard into
+there. The NWS also ranks this tornado as the costliest         the International Building Code and International
+Oklahoma tornado on record, with a total damage cost            Residential Code in 2009.
+of $2 billion.3
+                                                           The recent history of tornadoes in this area made the
+1.3 Previous Tornadoes in the Area                         2013 event particularly significant. While traveling
+                                                           to impacted areas of the 2013 tornado, the team was
+The City of Moore and surrounding areas have               able to speak to many shelter owners that had survived
+experienced three tornadoes with an intensity of EF-4      the storm in their shelter. Some owners had installed
+or greater, including the 2013 event, in the past fifteen  them on their property through FEMA-funded grant
+years. An F-5 tornado occurred May 3, 1999 and an F-4      programs after the 1999 tornado had destroyed their
+tornado on May 8, 2003, both of which destroyed large      homes, and had survived the 2013 event in those same
+sections of Moore. Figure 1 shows the tracks of the        safe rooms.
+three tornadoes, the 2013 tornado track (multi-colored
+outline) crossed through the western end of the 1999       1.4 Locations Observed
+tornado track (green outline), but the majority of the
+1999 tornado track and the entire 2003 track (red          The team used the FEMA and SoonerSafe databases
+outline) were just north of the 2013 track.                of storm shelters to obtain a list of addresses that had
+                                                           safe rooms within the path of the storm. Several other
+Although the 1999 Moore tornado was a tragedy, it          shelters not listed in either database were discovered
+was also a catalyst for the safe room movement--the        while surveying the damage path or through word of
+reaction to that event helped produce many positive        mouth from interviewing homeowners in the area.
+developments:
+                                                           Due to the history of tornadoes in this area, there were
+1 http://www.srh.noaa.gov/oun/?n=events-20130520           many safe rooms listed in the databases. Between the
+2 http://www.srh.noaa.gov/oun/?n=tornadodata-ok-deadliest  FEMA and SoonerSafe databases, the team had a list of
+3 http://www.srh.noaa.gov/oun/?n=tornadodata-ok-costliest  over 1,100 FEMA-funded safe rooms identified in the
+                                                           Oklahoma City, Moore, and Newcastle areas, though
+                                                           only 118 were located inside the track or within 400
+                                                           yards (see Figure A-1 for safe rooms in and around the
+
+                                            4
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Introduction, Goals, and Objectives
+
+Figure 1: Approximate tornado tracks for the 2013 event (multi-colored outline), 2003 event (red outline), and 1999
+event (green outline)
+
+tornado track). Privately purchased safe rooms, storm     1.5 Local Resources Utilized
+shelters, and shelters had been installed in many more
+homes than anticipated and were responsible for saving    Local resources were used to provide access and
+many lives; however, many homeowners said their           technical support during this investigation. Support
+shelters were not registered, either because they were    was provided by representatives of FEMA and OEM,
+not aware it was an option to do so, or they were afraid  and by the mapping and modeling resources of the
+of privacy issues.                                        FEMA Modeling Task Force (MOTF). Once in the field,
+                                                          the team met with the Texas Tech University Team,
+                                                          led by Larry Tanner, who was able to share findings
+                                                          and provide insight to improve the observations of
+                                                          the team.
+
+                                            5
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+             SECTION 2
+
+Safe Room Observations
+
+The majority of the safe rooms, storm shelters,                   ABOVE-GROUND SAFE ROOM ANCHORAGE
+          and other shelters observed were below
+          ground. Above-ground safe rooms that are             In addition to the observations below, some above-
+properly constructed and installed provide near-               ground shelters were found to be anchored to existing
+absolute protection; however, many of the owners               slabs, and the homeowners indicated that the install-
+reported they built below ground because they                  ers did not verify the capacity of the slab (including
+believed that being above ground in a tornado was              whether reinforcement existed) to resist the required
+not safe, regardless of how robust the structure was.          design loads.
+Homeowners need to be aware that any shelter, above-
+or below-ground, that does not meet design and             A number of these shelters were installed shortly after
+construction guidelines will not provide near-absolute     the tornado that hit the same area on May 3, 1999, and
+protection.                                                several were found that had survived both the 1999
+                                                           and 2013 tornadoes. The shelters described in this
+Below-ground shelters installed in garages have several    report are indicative of the shelters seen throughout
+concerns that homeowners need to be aware of as well.      the investigation, with a few notable differences.
+Flooding is a common issue that is not often considered    A summary table of observations is presented in
+when shelters are installed in a covered area such as      Appendix B.
+a garage. The issue is when the garage is destroyed
+and water is able to infiltrate the area. Flash flooding   2.1 Above-Ground
+during or after a tornado event, or leaking from
+damaged or cut water lines, could flow into the shelter.   This section describes the above-ground shelters that
+Another issue is cars parked above the shelter that        were observed during the investigation. These provide
+could prevent either ingress before the storm or egress    a good indication of the success of above-ground
+after the storm has passed. If egress were to become       shelters despite the current stigma against them due to
+blocked after a storm in any type of shelter, having the   incorrect media reporting and myths that the only safe
+shelter registered with the local first responders, city,  place in a severe tornado is below ground.
+county, or applicable agency for the specific location
+would ensure that the shelter would be one of the first    Observation 1:  This above-ground shelter (Figure 2)
+places first responders could check for survivors and      was observed in a heavily damaged neighborhood near
+make sure no one is trapped.                               Briarwood Elementary School. The homeowner was not
+
+                                            7
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+                             Safe Room Observations
+
+present at the time of inspection. The shelter was made   which was mostly destroyed, as was the rest of the home.
+of prefabricated metal and installed in the garage,       It appeared to have remained intact.
+
+Figure 2.
+Observation 1: Above-ground
+shelter that performed well
+in a heavily damaged area
+(Oklahoma City, OK)
+
+Observation 2:  This shelter (Figure 3 left) was located  be determined if it had been constructed to any design
+in Oklahoma City in an area of heavy damage. No           criteria. The door was visibly damaged, and debris
+owners were present at the time of the investigation. It  such as insulation, mud, and dirt were found inside the
+was approximately a 4 to 6 inch-thick concrete dome.      shelter (Figure 3 right). It was not clear whether anyone
+It appeared to be an older structure, possibly from the   had taken refuge within it.
+post-1999 tornado reconstruction, though it could not
+
+Figure 3.
+Observation 2:
+Dome structure
+within the path of
+the tornado (left),
+the inside of the
+dome structure
+door was covered
+with small debris
+(right) (Oklahoma
+City, OK)
+
+                                                                 8
+
+                     TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+Observation 3: This metal above-ground shelter was        the door was locked. It appeared to have been installed
+located near Plaza Towers Elementary in a heavily         in the garage of the home on a thick concrete slab. The
+damaged area of Moore, OK (Figure 4). There was           side of the structure showed numerous marks from
+nothing left of the home or nearby homes. The             where wind-borne debris had impacted it, but it was
+homeowner was not present at the time of the visit and    otherwise in good condition.
+
+                                                          Figure 4.
+                                                          Observation 3: Above-ground
+                                                          shelter located near Plaza
+                                                          Towers Elementary School
+                                                          (Moore, OK)
+
+Observation 4: This above-ground, concrete shelter        constructed a shelter in his home until after the event
+(Figure 5 and Figure 6) was located in a newer            when he talked to neighbors.
+neighborhood of Moore, OK, with many of the homes
+built in the early 2000s or later. No owner was home      The neighbors did not know whether anyone had used
+at the time of the visit. Most of the neighborhood        the shelter in Observation 4 for refuge. The shelter's
+was not in the direct path of the tornado and was not     exterior was exposed due to loss of the building
+heavily damaged. This structure was one of the few site-  around it, allowing the team to observe more of the
+built shelters the team found. Interviews with nearby     structure. The shelter was also a master bedroom closet
+neighbors indicated that the builder who constructed      and appeared to have at least a 6-inch thick concrete
+a number of homes in the neighborhood had included        roof slab (see Figure 6). The shelter performed well
+these shelters, although not every homeowner was          although it had small debris particles and mud inside,
+aware of this. A nearby neighbor indicated that he        which had entered through the inadequately screened
+had taken refuge in his garage, which experienced         ventilation holes.
+some breaching, and was unaware that the builder had
+
+                                            9
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+                                 Safe Room Observations
+
+Figure 5.
+Observation 4: Above-ground
+shelter that was also a walk-in
+closet for the master bedroom
+(Moore, OK)
+
+                                                  Figure 6.
+                                                  Observation 4: Red arrow pointing to the entrance
+                                                  of the shelter (left) and a close-up of the concrete
+                                                  roof slab (right) (Moore, OK)
+
+                                           10
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+Observation 5: This above-ground structure seen by        On closer examination, it appeared that there were
+the team was an insulated concrete form (ICF) waffle      many voids in the exterior ICF wall. These voids likely
+grid shelter located in Newcastle, OK. The homeowner      weakened the wall's resistance to wind-borne debris
+was not available at the time of the visit, but the team  impacts and allowed the debris to penetrate the thin
+interviewed neighbors who indicated that the interior     section of the waffle grid.
+surface of the structure had been perforated in two
+locations by metal windborne debris. The neighbor         It is unknown what year this shelter was constructed,
+said the homeowners and their children were in the        but this type of waffle grid construction is no longer
+structure at the time of the tornado. The father was      one of the prescriptive plan material options in the
+standing against the back wall when the two metal         2014 edition of FEMA P-320. While ICF waffle grid
+debris pieces punctured through the structure on          safe rooms may still be designed and constructed per
+either side of him, but did not strike him. The family    FEMA P-361 criteria, extreme care should be taken
+made it through the tornado safely.                       with all ICF walls when vibrating the concrete to ensure
+                                                          consolidation of concrete and eliminate voids in the
+The team observed one metal wind-borne debris             wall. Likewise, care should be taken not to over-vibrate
+element that penetrated through the exterior wall         concrete and segregate the aggregate. Furthermore,
+(Figure 7). The metal debris was sticking out of the      when verifying that the selected waffle grid type
+exterior wall approximately 8 inches and was embedded     has passed the tornado missile performance criteria
+at least 24 inches through the shelter wall. The waffle   described in FEMA P-361, it is important to look for the
+grid thickness could be confirmed. The metal debris       exact waffle grid type that passed since many different
+penetrated the thin section of the wall. The end of the   variations are available.
+metal debris sticking out of the wall was very sharp.
+
+                                                          Figure 7.
+                                                          Observation 5: ICF structure
+                                                          penetrated by metal wind-
+                                                          borne debris elements
+                                                          (Newcastle, OK)
+
+                                           11
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+                                  Safe Room Observations
+
+Observation 6: This shelter (Figure 8) located in the     the neighbors indicated the garage had collapsed
+Newcastle area was in the garage of a home and used by    around the structure and they had helped remove
+the homeowner during the 2013 tornado event. While        debris to rescue her.
+the team was not able to speak with the homeowner,
+
+Figure 8.
+Observation 6: Concrete
+shelter in the garage of a home
+that was completely destroyed;
+the site was already bulldozed
+at the time of the investigation
+(Newcastle, OK)
+
+2.2 Below-Ground                                          Observation 7: This below-ground shelter (Figure 9)
+                                                          was located in a heavily damaged area of Oklahoma
+This section depicts the variety of below-ground shelter  City, OK. It was successfully used by four family
+types observed during this investigation. The team        members of the property owner who was at work at
+observed many more below-ground shelters than above-      the time of the tornado. There was 2 feet of standing
+ground. Homeowners indicated a variety of reasons,        water from rain when they exited the shelter after
+such as they were cheaper, did not require as much        the tornado passed, and the shelter was completely
+space in the home or could be placed outdoors, and the    full by the time the investigation team arrived.
+myth that the only safe place during a severe tornado is  The homeowner reported there were fatalities at a
+below ground.                                             neighbor's house, where occupants took refuge in an
+                                                          interior closet.
+
+                                           12
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+                         Figure 9.
+                         Observation 7: Below-ground shelter in a heavily
+                         damaged area (red arrow indicates entrance)
+                         (Oklahoma City, OK)
+
+Observation 8: This outdoor below-ground shelter      home was not badly damaged as they were located
+(Figure 10) was constructed in 2003 in Moore, OK.     outside of the track. The door to the shelter appeared
+The owner was present when the team arrived, and      to be an older style that did not have sufficient locking
+indicated that his entire family and their pets took  mechanisms, but the family did not experience any
+refuge in the shelter during the tornado, though the  issues when taking refuge in the structure.
+
+                                                                                           Figure 10.
+                                                                                           Observation 8: Outdoor
+                                                                                           below-ground shelter located
+                                                                                           at a house with minimal
+                                                                                           damage (Moore, OK)
+
+                                           13
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+Observation 9: The team traveled to the area of the         6-inch hole at the top of the shelter. Vents should be
+2013 tornado track that overlapped with the 1999            special impact-resistant models, or baffles should be
+tornado in Oklahoma City. According to a neighbor,          provided to prevent missiles, rain, and debris from
+this clam-style safe room built outside the home            entering the shelter.
+(Figure 11) was installed shortly after the 1999 tornado,
+so it was not impacted by the 1999 event. It was installed  The neighbor interviewed by the team said there were
+with financial assistance from OEM/FEMA. This safe          six occupants in the safe room when the tornado
+room was equipped with an exterior vent that sustained      struck, including the 92-year-old owner, a woman
+damage but was still attached to the shelter. Many of       who was 9 months pregnant, and her 18 month old
+the outdoor shelters with exterior vents had been either    daughter. The owner was able to make it in and down
+seriously damaged or completely blown off, leaving a        the narrow stairs safely. The safe room performed well.
+
+Figure 11.
+Observation 9: Below-ground safe room (red arrow) installed after the 1999 tornado; the door of the clam-style safe
+room had only one lock, but newer standards require more than one lock (Oklahoma City, OK)
+
+Observation 10:  This below-ground shelter was located      blocks. The homeowner and his mother had to climb
+in the garage of a home (Figure 12) in a relatively         underneath the car to access to the shelter. The
+newer neighborhood in Moore, OK. The owner was              homeowner shared with the team that he realized the
+present at the time the team arrived. His home was          need to be better prepared, as his car could have been
+not badly damaged, but nearby homes had moderate            blown off the cinder blocks and fallen on top of the
+damage. The man and his mother had taken refuge             shelter, trapping them. He was unaware that he could
+in the shelter. There was a classic car the homeowner       submit the GPS coordinates and address of his shelter
+was restoring parked over the shelter during the            to the local fire department to be one of the first places
+tornado; the car had no tires and was raised on cinder      they would check for survivors trapped in shelters.
+
+                                           14
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+                        Figure 12.
+                        Observation 10: Shelter
+                        underneath a car in a garage
+                        (Moore, OK). The red arrow
+                        shows where the raised lip can
+                        help prevent water penetration
+                        from minor flooding.
+
+                                           15
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+FEMA NEWS PHOTO, CHRISTOPHER MARDORF
+                      SECTION 3
+
+Conclusions and Recommendations
+
+Several conclusions and recommendations can be drawn from the observations
+  made by the investigative team after the 2013 tornado event in Oklahoma:
+
+Above-ground safe rooms, storm shelters, and shelters         Recommendation: Conduct outreach and
+that were adequately constructed, although far fewer          update guidance to caution against using waffle
+in number than below-ground safe rooms and shelters,          grid walls in safe rooms.
+performed successfully and protected occupants from
+the wind pressures and wind-borne debris generated by    Based on field interviews, more safe rooms, storm
+this tornado event.                                      shelters, and shelters were constructed without
+                                                         government assistance than anticipated, indicating
+     Recommendation: Conduct outreach to                 that safe room awareness has been steadily increasing.
+     consumers to dispute the misconception that         Grant programs have been successful at increasing the
+     above-ground safe rooms cannot protect              number of safe rooms and at raising awareness of the
+     occupants.                                          importance of safe rooms.
+
+Many safe room and shelter owners were either not             Recommendation: Continue to promote safe
+aware that they should register the location of their         rooms through grant programs, publications,
+structure with local first responders in the event that       training courses, conference presentations, and
+they are trapped after a tornado or were fearful that         other means of outreach.
+providing their location on a registry would somehow
+limit their personal control over the structure.         Older shelters constructed before safe room
+                                                         guidance (FEMA P-320 and P-361) and storm shelter
+     Recommendation: Conduct outreach to                 requirements (ICC 500) were in place generally did not
+     promote the registering of safe rooms with          have adequate locking mechanisms on doors.
+     local first responders.
+                                                              Recommendation: Conduct outreach to
+The ICF waffle grid structure observed by the team was        educate consumers regarding the need for an
+penetrated by at least one wind-borne debris element,         adequate door and how to select a safe room
+providing an example of a shelter that did not perform        door.
+adequately. The number of voids that were observed in
+the exterior wall indicates that careful attention must
+be paid when pouring concrete in an ICF wall.
+
+                                           17
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Safe Room Observations
+
+Prefabricated shelter installers are starting to verify   Homeowners need to be informed of safe rooms
+the adequacy of concrete slabs on which shelters          installed in their homes; these areas should have
+are mounted, but some still are not performing this       signage as required by ICC 500.
+verification. It is important for contractors to verify
+proper installation to resist all forces when installing       Recommendation: Conduct outreach to
+prefabricated shelters.                                        enhance consumer understanding and
+                                                               awareness of safe rooms. Safe rooms located in
+     Recommendation: Review and strengthen                     a home should have signage as required by ICC
+     regulations regarding installation of safe rooms          500--especially if ownership transfer is being
+     on slab on grade foundations.                             considered. Realtors working in areas with a
+                                                               high risk for tornadoes should also promote
+Flush-to-ground shelters pose a risk of flooding.              building safe rooms and shelters in a home for
+Shelters with a 1- to 2-inch lip at the surface entrance       sale to increase awareness.
+provided better protection from water run-off entering
+the shelter.
+
+     Recommendation: Conduct outreach to
+     educate consumers and manufacturers
+     regarding the residual risk of flooding
+     (including flash flooding) and the placement of
+     safe rooms in flood-prone areas.
+
+                                           18
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+                                                                                                APPENDIX A. Maps of Safe Room Locations
+
+    19
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+
+Figure A-1. Map showing the known locations of residential safe rooms and shelters in relationship to the 2013 tornado track.
+                                     Appendix A                                  Figure A-2. Map showing observation locations with respect to the 2013 tornado track.
+
+                                           20
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+Table B-1. Summary of Observations Highlighted in the Report             Material  Location                     Remarks
+                                                                           type
+                           Above or In damage Site-built or Used during
+ Observation below ground path? prefabricated? event?
+                                                                                                APPENDIX B. Summary Table of Observations
+
+    21
+
+TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+                                                                                                                      Oklahoma Prefabricated metal and installed in a garage.
+1 Above ground Yes Prefabricated Unknown Steel City Entire surrounding home was destroyed,
+
+                                                                                                                                        structure remained intact.
+
+2   Above ground  Yes  Site-built     Unknown                            Concrete  Oklahoma  Unusual dome structure made of concrete.
+                                                                                       City  Door failed and dirt and debris were inside the
+                                                                                             structure.
+
+                                                                                             Surrounded by destroyed structures. Appears
+
+3   Above ground  Yes  Prefabricated  Unknown                            Steel     Moore to have been used, but homeowner not
+
+                                                                                             present to interview.
+
+4   Above ground  Yes  Site-built     Yes Concrete Moore Site-built shelter within a home, built as new
+                                                                                      construction.
+
+                                                                                             Waffle grid exterior wall was penetrated by
+
+5   Above ground  Yes  Site-built     Yes                                ICF Newcastle metal wind-borne debris at thin section;
+
+                                                                                             significant voids observed in wall construction.
+
+                                                                                             Surrounding home completely destroyed,
+
+6   Above ground  Yes  Prefabricated  Yes                                Concrete Newcastle occupant was trapped and rescued by
+
+                                                                                             neighbors.
+
+                                                                                                                      Oklahoma Family was protected but reported 2 feet
+7 Below ground Yes Prefabricated Yes Concrete City of standing water from rain by the time the
+
+                                                                                                                                        tornado passed and they could exit.
+
+8   Below ground  No   Site-built     Yes Concrete Moore Door did not have adequate locking
+                                                                                      mechanism.
+
+                                                                                                                      Oklahoma Owner had been impacted by 1999 tornado
+9 Below ground Yes Prefabricated Yes Concrete City and installed safe room afterwards with FEMA
+
+                                                                                                                                        grant funding.
+
+                                                                                             Structure was underneath a car in garage,
+
+10  Below ground  No   Prefabricated  Yes                                Concrete Moore homeowner did not register coordinates with
+
+                                                                                             first responders.
+GETTY IMAGES
+ APPENDIX C. Safe Room References and Resources
+
+References
+
+         FEMA P-320, Taking Shelter From the Storm: Building a Safe Room For Your Home or Small Business,
+         3rd Edition, 2008.
+         http://www.fema.gov/safe-room-resources/fema-p-320-taking-shelter-storm-building-safe-room-your-
+         home-or-small-business
+         FEMA P-361, Design and Construction Guidance for Community Safe Rooms, 2nd Edition, 2008.
+         http://www.fema.gov/safe-room-resources/fema-p-361-design-and-construction-guidance-community-
+         safe-rooms
+         ICC and NSSA. 2008. Standard for the Design and Construction of Storm Shelters, ICC 500. Birmingham, AL.
+
+Resources
+
+         Department of Homeland Security (DHS) Emergency Planning and Preparedness Guidance:
+         http://www.Ready.gov
+         FEMA: http://www.FEMA.gov
+         FEMA Safe Rooms: http://www.fema.gov/safe-rooms
+
+                                                                                  23
+
+                                                      TORNADO: MOORE, OK, 2013 | Safe Room Performance, Observations, and Conclusions
+    FEMA P-1020
+Catalog No: 14212-1
+
