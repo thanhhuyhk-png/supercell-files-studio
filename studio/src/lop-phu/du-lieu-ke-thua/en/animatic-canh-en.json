@@ -1,0 +1,5469 @@
+[
+ {
+  "canh": 1,
+  "bat_dau": 0.0,
+  "dai": 1.37,
+  "mau": 0,
+  "mau_bat_dau": 0.0,
+  "bo_canh": "bai-nam",
+  "gio": "binh-minh",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "chan"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bàn chân chạm cát, cát tung",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 2,
+  "bat_dau": 1.37,
+  "dai": 3.43,
+  "mau": 1,
+  "mau_bat_dau": 1.37,
+  "bo_canh": "bai-nam",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "keo-lui",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chay",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 40,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "truc-thang"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "trực thăng thả người xuống bãi như đổ gạo",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 3,
+  "bat_dau": 4.8,
+  "dai": 1.0,
+  "mau": 2,
+  "mau_bat_dau": 4.8,
+  "bo_canh": "bai-nam",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 300,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hàng người áo nâu đứng kín bãi trái",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 4,
+  "bat_dau": 5.8,
+  "dai": 1.03,
+  "mau": 3,
+  "mau_bat_dau": 5.8,
+  "bo_canh": "bai-nu",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 300
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hàng người áo tím đứng kín bãi phải",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 5,
+  "bat_dau": 6.83,
+  "dai": 1.5,
+  "mau": 4,
+  "mau_bat_dau": 6.83,
+  "bo_canh": "eo-bien",
+  "gio": "ngay",
+  "co": "TC",
+  "may": "keo-lui",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nhìn từ cao: đảo nâu, đảo tím, eo biển",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 6,
+  "bat_dau": 8.33,
+  "dai": 1.0,
+  "mau": 5,
+  "mau_bat_dau": 8.33,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lich"
+  ],
+  "bang_dem": null,
+  "chu": "365",
+  "ghi_chu": "tờ lịch 365 ngày lật một nhát"
+ },
+ {
+  "canh": 7,
+  "bat_dau": 9.33,
+  "dai": 1.47,
+  "mau": 6,
+  "mau_bat_dau": 9.33,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "vay",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn giữa đám người nâu, vòng sáng khoanh, vẫy tay",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 8,
+  "bat_dau": 10.8,
+  "dai": 2.0,
+  "mau": 7,
+  "mau_bat_dau": 10.8,
+  "bo_canh": "troi",
+  "gio": "hoang-hon",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 1,000 · WOMEN 1,000",
+  "chu": null,
+  "ghi_chu": "bầu trời nâu tím hiện bảng đếm",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 9,
+  "bat_dau": 12.8,
+  "dai": 3.17,
+  "mau": 8,
+  "mau_bat_dau": 13.1,
+  "bo_canh": "eo-bien",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "lia từ bạn sang cô gái khăn tím quay lưng bờ đối diện",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 10,
+  "bat_dau": 15.97,
+  "dai": 3.63,
+  "mau": 9,
+  "mau_bat_dau": 16.27,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoc-len",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mặt bạn ngước nhìn, giọt mồ hôi",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 11,
+  "bat_dau": 19.6,
+  "dai": 6.1,
+  "mau": 10,
+  "mau_bat_dau": 19.9,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "day-thung",
+   "phao-do",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "ba lô mở: bình nước, dao nhỏ, cuộn dây, pháo đỏ",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 12,
+  "bat_dau": 25.7,
+  "dai": 7.5,
+  "mau": 11,
+  "mau_bat_dau": 26.0,
+  "bo_canh": "eo-bien",
+  "gio": "hoang-hon",
+  "co": "X",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 100
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hai đảo dựng lửa, người cười ngả nghiêng hoàng hôn",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 13,
+  "bat_dau": 33.2,
+  "dai": 1.8,
+  "mau": 12,
+  "mau_bat_dau": 33.5,
+  "bo_canh": "bai-nam",
+  "gio": "hoang-hon",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cuoi",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn ôm bụng cười, chỉ sang eo biển",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 14,
+  "bat_dau": 35.0,
+  "dai": 3.2,
+  "mau": 8,
+  "mau_bat_dau": 13.1,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua",
+   "vong"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bạn nhóm lửa củi ướt, khói, võng treo",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 1,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 15,
+  "bat_dau": 38.2,
+  "dai": 2.6,
+  "mau": 14,
+  "mau_bat_dau": 50.3,
+  "bo_canh": "eo-bien",
+  "gio": "dem",
+  "co": "T>X",
+  "may": "keo-lui",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "lùi ra khỏi lửa bạn, lửa nâu đầy đảo Nam",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 16,
+  "bat_dau": 40.8,
+  "dai": 3.4,
+  "mau": 1,
+  "mau_bat_dau": 1.37,
+  "bo_canh": "eo-bien",
+  "gio": "dem",
+  "co": "X",
+  "may": "lia",
+  "nv": [],
+  "dam_dong": {
+   "nam": 50,
+   "nu": 50
+  },
+  "dao_cu": [
+   "am-nhom",
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "lia từ đảo Nam sang đảo Nữ, ấm nhôm trên bếp",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 17,
+  "bat_dau": 44.2,
+  "dai": 3.4,
+  "mau": 17,
+  "mau_bat_dau": 57.07,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "cam-vat",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "nam",
+    "tu_the": "cui",
+    "bieu_cam": "smile",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 0
+  },
+  "dao_cu": [
+   "dua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "anh gym chia nửa quả dừa cho hàng người",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 1,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 18,
+  "bat_dau": 47.6,
+  "dai": 3.53,
+  "mau": 9,
+  "mau_bat_dau": 16.27,
+  "bo_canh": "eo-bien",
+  "gio": "dem",
+  "co": "TC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 300,
+   "nu": 300
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bãi hai đảo dưới trăng, bóng người nằm ngủ yên",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 19,
+  "bat_dau": 51.13,
+  "dai": 2.6,
+  "mau": 14,
+  "mau_bat_dau": 50.3,
+  "bo_canh": "trai",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "vac",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 0
+  },
+  "dao_cu": [
+   "leu",
+   "vong",
+   "go"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: hàng chục lều mọc lên, anh gym vác ba cây gỗ",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 1,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 20,
+  "bat_dau": 53.73,
+  "dai": 1.1,
+  "mau": 15,
+  "mau_bat_dau": 52.9,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "dua"
+  ],
+  "bang_dem": null,
+  "chu": "CRACK",
+  "ghi_chu": "bàn tay nâu bóp vỡ quả dừa, nước bắn",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 21,
+  "bat_dau": 54.83,
+  "dai": 3.07,
+  "mau": 16,
+  "mau_bat_dau": 54.0,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0,
+    "phan": "tay"
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "grip strength: brown needle above purple",
+  "ghi_chu": "hai tay bóp thước đo lực"
+ },
+ {
+  "canh": 22,
+  "bat_dau": 57.9,
+  "dai": 3.3,
+  "mau": 17,
+  "mau_bat_dau": 57.07,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nu",
+    "tu_the": "vac",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "nam",
+    "tu_the": "ngoi",
+    "bieu_cam": "shock",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 4,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "two overlapping brown-purple bell curves",
+  "ghi_chu": "chị nhấc tảng đá, vài anh ngồi xem"
+ },
+ {
+  "canh": 23,
+  "bat_dau": 61.2,
+  "dai": 2.23,
+  "mau": 18,
+  "mau_bat_dau": 60.37,
+  "bo_canh": "bai-nu",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "am-nhom",
+   "muoi"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "ấm nhôm bốc hơi, muối kết quanh thành ấm",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 2,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 24,
+  "bat_dau": 63.43,
+  "dai": 4.23,
+  "mau": 19,
+  "mau_bat_dau": 62.6,
+  "bo_canh": "rung-dua",
+  "gio": "ngay",
+  "co": "TC",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "nu",
+    "tu_the": "ganh",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cui",
+    "bieu_cam": "smile",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "non-la",
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chị gánh nước, canh lửa, kẻ bảng; rặng cọ còn nguyên",
+  "chu_canh": {
+   "bang": [
+    "CHORES",
+    "WATER DUTY",
+    "FIRE WATCH"
+   ]
+  }
+ },
+ {
+  "canh": 25,
+  "bat_dau": 67.66,
+  "dai": 2.54,
+  "mau": 20,
+  "mau_bat_dau": 66.83,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 60,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hàng dài xếp trước vũng nước ngọt nhỏ",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 2,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 26,
+  "bat_dau": 70.2,
+  "dai": 2.6,
+  "mau": 21,
+  "mau_bat_dau": 69.37,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "can-nuoc"
+  ],
+  "bang_dem": null,
+  "chu": "3 liters",
+  "ghi_chu": "can nước vạch ba lít, nước đầy dần",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 27,
+  "bat_dau": 72.8,
+  "dai": 2.03,
+  "mau": 22,
+  "mau_bat_dau": 72.3,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "dua",
+   "can-nuoc"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "dừa xanh và nhánh rau cạnh can nước",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 28,
+  "bat_dau": 74.83,
+  "dai": 3.24,
+  "mau": 23,
+  "mau_bat_dau": 74.33,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "X",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "ban-phao",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "phao-do",
+   "truc-thang"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "pháo đỏ vọt lên, trực thăng đón một người",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 2,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 29,
+  "bat_dau": 78.07,
+  "dai": 1.66,
+  "mau": 24,
+  "mau_bat_dau": 77.57,
+  "bo_canh": "troi",
+  "gio": "dem",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 999 · WOMEN 1,000",
+  "chu": null,
+  "ghi_chu": "bảng đếm nhảy một số, chữ nâu nhảy",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 30,
+  "bat_dau": 79.73,
+  "dai": 3.5,
+  "mau": 31,
+  "mau_bat_dau": 104.93,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "ganh",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 2
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 10,
+   "nu": 10
+  },
+  "dao_cu": [
+   "can-nuoc",
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": "men: ~600 more calories a day",
+  "ghi_chu": "hai cột năng lượng, người hai đảo xách nước"
+ },
+ {
+  "canh": 31,
+  "bat_dau": 83.23,
+  "dai": 3.4,
+  "mau": 23,
+  "mau_bat_dau": 74.33,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "X",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "keo-day",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 4,
+   "nu": 0
+  },
+  "dao_cu": [
+   "non-la",
+   "luoi"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "giăng lưới, kéo lên lưới trống, cá thưa",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 3,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 32,
+  "bat_dau": 86.63,
+  "dai": 2.23,
+  "mau": 27,
+  "mau_bat_dau": 92.6,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "anh gym phô cánh tay phình to, bóng cũng phình",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 3,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 33,
+  "bat_dau": 88.86,
+  "dai": 2.35,
+  "mau": 28,
+  "mau_bat_dau": 94.83,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "X",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "old book: two arrows, opposite ways",
+  "ghi_chu": "cuốn sách cổ mở, trang bên có tàu nghiêng"
+ },
+ {
+  "canh": 34,
+  "bat_dau": 91.21,
+  "dai": 4.03,
+  "mau": 29,
+  "mau_bat_dau": 97.87,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "X",
+  "may": "keo-lui",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "18 shipwrecks",
+  "ghi_chu": "mười tám tàu nhỏ xếp hàng trên giấy cổ"
+ },
+ {
+  "canh": 35,
+  "bat_dau": 95.24,
+  "dai": 2.35,
+  "mau": 30,
+  "mau_bat_dau": 101.9,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "chay",
+    "bieu_cam": "shock",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "chay",
+    "bieu_cam": "shock",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "shipwreck: scramble for boats",
+  "ghi_chu": "tàu nghiêng, người nâu và tím leo lên xuồng"
+ },
+ {
+  "canh": 36,
+  "bat_dau": 97.59,
+  "dai": 3.64,
+  "mau": 31,
+  "mau_bat_dau": 104.93,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bát rỗng xoay chậm trên đất nứt",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 37,
+  "bat_dau": 101.23,
+  "dai": 2.2,
+  "mau": 32,
+  "mau_bat_dau": 108.57,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "7 bowls",
+  "ghi_chu": "bảy bát: sáu tím sáng, một nâu, một xám"
+ },
+ {
+  "canh": 38,
+  "bat_dau": 103.43,
+  "dai": 5.16,
+  "mau": 34,
+  "mau_bat_dau": 111.97,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "X",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "lifespan",
+  "ghi_chu": "bản đồ cổ bảy làng, sáu làng ánh tím"
+ },
+ {
+  "canh": 39,
+  "bat_dau": 108.59,
+  "dai": 4.04,
+  "mau": 35,
+  "mau_bat_dau": 117.13,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 2
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "shipwreck or famine? 365",
+  "ghi_chu": "thanh trượt tàu đắm - bát rỗng, chấm 365"
+ },
+ {
+  "canh": 40,
+  "bat_dau": 112.63,
+  "dai": 1.2,
+  "mau": 36,
+  "mau_bat_dau": 121.17,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn gãi đầu",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 5,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 41,
+  "bat_dau": 113.83,
+  "dai": 0.86,
+  "mau": 37,
+  "mau_bat_dau": 122.37,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "tay bạn đấm lên ngực",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 5,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 42,
+  "bat_dau": 114.69,
+  "dai": 0.77,
+  "mau": 38,
+  "mau_bat_dau": 123.23,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "vay",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cả đám áo nâu giơ tay hò",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 5,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 43,
+  "bat_dau": 115.46,
+  "dai": 4.03,
+  "mau": 39,
+  "mau_bat_dau": 124.0,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T>TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "anh-gym",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn đứng trên tảng đá hô, cả đảo hò theo",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 6,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 44,
+  "bat_dau": 119.49,
+  "dai": 2.4,
+  "mau": 40,
+  "mau_bat_dau": 128.03,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chi-tay",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "ngón cái to chiếm khung, bờ đối diện nhỏ xíu",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 45,
+  "bat_dau": 121.89,
+  "dai": 3.14,
+  "mau": 41,
+  "mau_bat_dau": 130.43,
+  "bo_canh": "bai-nu",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cô quay lưng, khăn cà tím bay ngang",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 6,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 46,
+  "bat_dau": 125.03,
+  "dai": 5.0,
+  "mau": 42,
+  "mau_bat_dau": 133.57,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoc-len",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga",
+   "leu",
+   "vong"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bạn bật dậy, gà trống gáy giữa trời tối",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 6,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 47,
+  "bat_dau": 130.03,
+  "dai": 1.96,
+  "mau": 43,
+  "mau_bat_dau": 138.57,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 6,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga",
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: gà ưỡn cổ, cả lều thò đầu ra",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 7,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 48,
+  "bat_dau": 131.99,
+  "dai": 2.6,
+  "mau": 44,
+  "mau_bat_dau": 140.53,
+  "bo_canh": "eo-bien",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "phao-do"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "vài quả pháo đỏ nhỏ vọt lên từ hai đảo",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 49,
+  "bat_dau": 134.59,
+  "dai": 5.8,
+  "mau": 45,
+  "mau_bat_dau": 143.5,
+  "bo_canh": "troi",
+  "gio": "ngay",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 980 · WOMEN 990",
+  "chu": null,
+  "ghi_chu": "bảng đếm sau tuần đầu",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 50,
+  "bat_dau": 140.39,
+  "dai": 4.17,
+  "mau": 46,
+  "mau_bat_dau": 149.3,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn vênh mặt, vẽ hình cúp trong không khí",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 7,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 51,
+  "bat_dau": 144.56,
+  "dai": 3.4,
+  "mau": 48,
+  "mau_bat_dau": 158.5,
+  "bo_canh": "trai",
+  "gio": "binh-minh",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 10,
+   "nu": 0
+  },
+  "dao_cu": [
+   "am-nhom",
+   "lua",
+   "vong"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp thổi lửa khi cả lều còn ngủ",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 8,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 52,
+  "bat_dau": 147.96,
+  "dai": 3.2,
+  "mau": 41,
+  "mau_bat_dau": 130.43,
+  "bo_canh": "can-vat",
+  "gio": "binh-minh",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "dua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "tay anh bếp xé cá, chia nước vào vỏ dừa",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 53,
+  "bat_dau": 151.16,
+  "dai": 5.03,
+  "mau": 47,
+  "mau_bat_dau": 153.47,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "vay",
+    "bieu_cam": "smile",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp làm mẫu nút, bạn phẩy tay gạt",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 8,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 54,
+  "bat_dau": 156.19,
+  "dai": 3.4,
+  "mau": 48,
+  "mau_bat_dau": 158.5,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nút thắt xinh xắn, anh bếp nhìn lo lắng",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 55,
+  "bat_dau": 159.59,
+  "dai": 3.7,
+  "mau": 49,
+  "mau_bat_dau": 161.9,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "nam",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "anh-bep",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: lều xẹp, bốn người nằm ngửa nhìn sao",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 9,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 56,
+  "bat_dau": 163.29,
+  "dai": 6.77,
+  "mau": 50,
+  "mau_bat_dau": 165.6,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "vay",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "SPLASH",
+  "ghi_chu": "bạn vung cần, trượt chân, văng xuống nước",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 9,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 57,
+  "bat_dau": 170.06,
+  "dai": 4.1,
+  "mau": 51,
+  "mau_bat_dau": 172.37,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mặt bạn ướt nhẹp, rong biển, cá nhô lên cười",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 9,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 58,
+  "bat_dau": 174.16,
+  "dai": 1.93,
+  "mau": 52,
+  "mau_bat_dau": 176.47,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cui",
+    "bieu_cam": "shock",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "gà đứng trên tảng đá nhìn xuống bạn",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 9,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 59,
+  "bat_dau": 176.09,
+  "dai": 1.33,
+  "mau": 53,
+  "mau_bat_dau": 178.4,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cận mắt gà, con ngươi đen nhỏ",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 60,
+  "bat_dau": 177.42,
+  "dai": 1.5,
+  "mau": 54,
+  "mau_bat_dau": 179.73,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn gật đầu, bóng đèn nhỏ bật",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 10,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 61,
+  "bat_dau": 178.92,
+  "dai": 1.67,
+  "mau": 55,
+  "mau_bat_dau": 181.23,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bạn ôm thúng cá khô đi về phía bếp",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 10,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 62,
+  "bat_dau": 180.59,
+  "dai": 1.57,
+  "mau": 64,
+  "mau_bat_dau": 196.73,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "CC>X",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cui",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua",
+   "ca-kho"
+  ],
+  "bang_dem": null,
+  "chu": "WHOOSH",
+  "ghi_chu": "nam: ngọn lửa bùng sang giàn cá khô, cháy",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 10,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 63,
+  "bat_dau": 182.16,
+  "dai": 1.46,
+  "mau": 58,
+  "mau_bat_dau": 184.47,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "đống tro đen, vài xương cá lăn",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 64,
+  "bat_dau": 183.62,
+  "dai": 5.7,
+  "mau": 59,
+  "mau_bat_dau": 185.93,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "anh-bep",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bạn ngồi bệt giữa tro, anh bếp bình tĩnh",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 11,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 65,
+  "bat_dau": 189.32,
+  "dai": 1.14,
+  "mau": 60,
+  "mau_bat_dau": 191.63,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "nam",
+    "bieu_cam": "shock",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "anh-bep",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bốn người ôm bụng nằm dài",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 11,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 66,
+  "bat_dau": 190.46,
+  "dai": 0.86,
+  "mau": 61,
+  "mau_bat_dau": 192.77,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: gà đi ngang khung hình, không nhìn ai",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 11,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 67,
+  "bat_dau": 191.32,
+  "dai": 2.04,
+  "mau": 62,
+  "mau_bat_dau": 193.63,
+  "bo_canh": "trai",
+  "gio": "hoang-hon",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp nhìn đống tro, môi mím",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 12,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 68,
+  "bat_dau": 193.36,
+  "dai": 2.16,
+  "mau": 33,
+  "mau_bat_dau": 110.37,
+  "bo_canh": "can-vat",
+  "gio": "hoang-hon",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 0,
+    "phan": "tay"
+   },
+   {
+    "vai": "ban",
+    "tu_the": "cui",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "tay anh bếp nhặt xương cá, bạn cúi đầu",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 69,
+  "bat_dau": 195.52,
+  "dai": 1.97,
+  "mau": 65,
+  "mau_bat_dau": 197.83,
+  "bo_canh": "bai-nam",
+  "gio": "hoang-hon",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mắt bạn rưng rưng",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 12,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 70,
+  "bat_dau": 197.49,
+  "dai": 2.6,
+  "mau": 66,
+  "mau_bat_dau": 199.8,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "anh-bep",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bốn người ngồi nhai củ nướng im lặng",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 12,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 71,
+  "bat_dau": 200.09,
+  "dai": 4.06,
+  "mau": 67,
+  "mau_bat_dau": 202.57,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "TC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp đưa bạn nửa củ nướng nhỏ nhất",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 13,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 72,
+  "bat_dau": 204.15,
+  "dai": 5.77,
+  "mau": 68,
+  "mau_bat_dau": 206.63,
+  "bo_canh": "eo-bien",
+  "gio": "dem",
+  "co": "X",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "co-ay",
+    "tu_the": "ngoc-len",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "khói mảnh bay lên, cô gái khăn tím ngẩng nhìn",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 73,
+  "bat_dau": 209.92,
+  "dai": 4.0,
+  "mau": 69,
+  "mau_bat_dau": 212.4,
+  "bo_canh": "bai-nu",
+  "gio": "dem",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cô khoanh tay, lắc đầu nhẹ",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 13,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 74,
+  "bat_dau": 213.92,
+  "dai": 2.1,
+  "mau": 70,
+  "mau_bat_dau": 216.4,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hồi tưởng sepia: hai chiếc ly rời nhau trên bàn",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 75,
+  "bat_dau": 216.02,
+  "dai": 2.6,
+  "mau": 71,
+  "mau_bat_dau": 218.5,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "vay",
+    "bieu_cam": "smile",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "co-ay",
+    "tu_the": "ngoi",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hồi tưởng sepia: chơi cờ, bạn ăn mừng, cô ngồi im",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 76,
+  "bat_dau": 218.62,
+  "dai": 1.8,
+  "mau": 72,
+  "mau_bat_dau": 221.4,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn vỗ hai má cho tỉnh, màu trở lại",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 14,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 77,
+  "bat_dau": 220.42,
+  "dai": 5.5,
+  "mau": 73,
+  "mau_bat_dau": 223.2,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "X",
+  "may": "keo-lui",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "đêm trăng, nước hạ, dải cát nổi lên giữa eo biển",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 78,
+  "bat_dau": 225.92,
+  "dai": 3.2,
+  "mau": 74,
+  "mau_bat_dau": 228.7,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "X",
+  "may": "lia",
+  "nv": [],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 30
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hai hàng người đứng rìa dải cát nhìn nhau",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 79,
+  "bat_dau": 229.12,
+  "dai": 1.93,
+  "mau": 75,
+  "mau_bat_dau": 231.9,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0,
+    "phan": "chan"
+   },
+   {
+    "vai": "nu",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0,
+    "phan": "chan"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bàn chân nâu và tím sát mép cát",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 80,
+  "bat_dau": 231.05,
+  "dai": 2.1,
+  "mau": 76,
+  "mau_bat_dau": 233.83,
+  "bo_canh": "trai",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga",
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: gà thò đầu ra khỏi lều",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 21,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 81,
+  "bat_dau": 233.15,
+  "dai": 1.0,
+  "mau": 77,
+  "mau_bat_dau": 235.93,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "lia",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "gà vọt khỏi lều, phóng lên dải cát",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 82,
+  "bat_dau": 234.15,
+  "dai": 4.2,
+  "mau": 67,
+  "mau_bat_dau": 202.57,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "X",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chay",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "gà chạy sang đảo Nữ, bạn lội nước theo",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 83,
+  "bat_dau": 238.35,
+  "dai": 4.5,
+  "mau": 69,
+  "mau_bat_dau": 212.4,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "trai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "muoi",
+   "khan-tim",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cô đặt túi muối vào tay bạn giữa dải cát",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 84,
+  "bat_dau": 242.85,
+  "dai": 4.5,
+  "mau": 73,
+  "mau_bat_dau": 223.2,
+  "bo_canh": "can-vat",
+  "gio": "dem",
+  "co": "CC>CM",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "buoc-nut",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   },
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "muoi",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cô thắt nút chịu lực trên dây túi muối",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 85,
+  "bat_dau": 247.35,
+  "dai": 2.57,
+  "mau": 79,
+  "mau_bat_dau": 250.13,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chị trưởng đảo bước ra từ bóng cọ, giơ tay chặn",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 86,
+  "bat_dau": 249.92,
+  "dai": 1.87,
+  "mau": 80,
+  "mau_bat_dau": 252.7,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nước liếm dần vào mép dải cát",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 87,
+  "bat_dau": 251.79,
+  "dai": 2.46,
+  "mau": 81,
+  "mau_bat_dau": 254.57,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chị nói nhanh, mắt không rời mực nước",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 88,
+  "bat_dau": 254.25,
+  "dai": 3.17,
+  "mau": 82,
+  "mau_bat_dau": 257.03,
+  "bo_canh": "can-vat",
+  "gio": "dem",
+  "co": "TC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "go",
+   "muoi",
+   "can-nuoc"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hai tay chị: khúc gỗ, túi muối, bình nước",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 89,
+  "bat_dau": 257.42,
+  "dai": 1.33,
+  "mau": 83,
+  "mau_bat_dau": 260.2,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mắt chị nhướn lên hỏi: đổi không",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 90,
+  "bat_dau": 258.75,
+  "dai": 1.9,
+  "mau": 84,
+  "mau_bat_dau": 261.53,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn nuốt nước bọt, mồ hôi chảy",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 91,
+  "bat_dau": 260.65,
+  "dai": 1.14,
+  "mau": 85,
+  "mau_bat_dau": 263.43,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "ánh mắt cô nhìn sang bạn",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 92,
+  "bat_dau": 261.79,
+  "dai": 1.36,
+  "mau": 86,
+  "mau_bat_dau": 264.57,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "chan"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nước ngập chân bạn tới gối",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 93,
+  "bat_dau": 263.15,
+  "dai": 2.47,
+  "mau": 87,
+  "mau_bat_dau": 265.93,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chay",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn chạy trên dải cát thu hẹp, nước bắn",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 94,
+  "bat_dau": 265.62,
+  "dai": 1.63,
+  "mau": 88,
+  "mau_bat_dau": 268.4,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chay",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cảnh nhoè theo bước chạy",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 95,
+  "bat_dau": 267.25,
+  "dai": 2.64,
+  "mau": 89,
+  "mau_bat_dau": 270.03,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "NO!",
+  "ghi_chu": "anh gym khoanh tay, cả đảo quay lại",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 96,
+  "bat_dau": 269.89,
+  "dai": 8.16,
+  "mau": 90,
+  "mau_bat_dau": 272.67,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn đứng giữa hai lối, trăng chiếu xuống",
+  "chu_canh": {},
+  "kho_canh": [
+   "dem-trang"
+  ]
+ },
+ {
+  "canh": 97,
+  "bat_dau": 278.05,
+  "dai": 2.24,
+  "mau": 91,
+  "mau_bat_dau": 280.83,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "vac",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "anh-bep",
+    "tu_the": "vac",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "go"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn và anh bếp vác gỗ, quay lưng với ánh mắt nâu",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 98,
+  "bat_dau": 280.29,
+  "dai": 7.06,
+  "mau": 92,
+  "mau_bat_dau": 283.07,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "T",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "anh-gym",
+    "tu_the": "chi-tay",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "non-la"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn bị đuổi ra mũi cát vắng, phe gym xì xào",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 99,
+  "bat_dau": 287.35,
+  "dai": 2.37,
+  "mau": 93,
+  "mau_bat_dau": 290.13,
+  "bo_canh": "can-vat",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "phao-do",
+   "vong"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "đêm một mình, tay bạn đặt lên quả pháo đỏ",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 100,
+  "bat_dau": 289.72,
+  "dai": 1.97,
+  "mau": 94,
+  "mau_bat_dau": 292.5,
+  "bo_canh": "can-vat",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "phao-do"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "tay rụt về, bạn nhắm mắt",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 101,
+  "bat_dau": 291.69,
+  "dai": 8.76,
+  "mau": 95,
+  "mau_bat_dau": 294.47,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cui",
+    "bieu_cam": "smile",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "cam-vat",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 3,
+   "nu": 0
+  },
+  "dao_cu": [
+   "lua"
+  ],
+  "bang_dem": null,
+  "chu": "1965 · Tonga",
+  "ghi_chu": "nam: sáu thiếu niên chia việc, đống lửa cháy mãi",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 102,
+  "bat_dau": 300.45,
+  "dai": 4.0,
+  "mau": 96,
+  "mau_bat_dau": 305.23,
+  "bo_canh": "do-hoa",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "friends: taller bar",
+  "ghi_chu": "hai người nắm tay giữa biểu đồ cột"
+ },
+ {
+  "canh": 103,
+  "bat_dau": 304.45,
+  "dai": 1.9,
+  "mau": 97,
+  "mau_bat_dau": 309.23,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "nam",
+    "bieu_cam": "tender",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn co người ngủ một mình, lưng quay ra biển",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 104,
+  "bat_dau": 306.35,
+  "dai": 3.4,
+  "mau": 98,
+  "mau_bat_dau": 311.13,
+  "bo_canh": "can-vat",
+  "gio": "binh-minh",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "dua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nửa quả dừa đặt ngay ngắn, dấu chân bị sóng xoá",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 105,
+  "bat_dau": 309.75,
+  "dai": 3.47,
+  "mau": 98,
+  "mau_bat_dau": 311.13,
+  "bo_canh": "bai-nam",
+  "gio": "dem",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "la-che-mua",
+   "ba-lo"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "tấm lá che mưa dựng cạnh ba lô, dấu chân ra biển",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 106,
+  "bat_dau": 313.22,
+  "dai": 2.6,
+  "mau": 99,
+  "mau_bat_dau": 314.6,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cui",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho",
+   "muoi",
+   "am-nhom"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp rắc muối phơi giàn cá khô",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 107,
+  "bat_dau": 315.82,
+  "dai": 2.6,
+  "mau": 100,
+  "mau_bat_dau": 317.37,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "dây ba lô quấn ngón tay, mảnh như sợi chỉ",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 108,
+  "bat_dau": 318.42,
+  "dai": 0.84,
+  "mau": 101,
+  "mau_bat_dau": 320.13,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cuộn dây vỏ dừa nằm giữa hai bàn tay",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 109,
+  "bat_dau": 319.26,
+  "dai": 3.53,
+  "mau": 113,
+  "mau_bat_dau": 352.77,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "buoc-nut",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: bện cuộn dây to, buộc chặt cột mái lều",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 110,
+  "bat_dau": 322.79,
+  "dai": 2.4,
+  "mau": 103,
+  "mau_bat_dau": 322.5,
+  "bo_canh": "bai-nam",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cui",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 8,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "giếng đảo Nam gần cạn, người nhìn xuống đáy",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 111,
+  "bat_dau": 325.19,
+  "dai": 2.6,
+  "mau": 104,
+  "mau_bat_dau": 324.9,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "SWAP",
+  "ghi_chu": "bảng gỗ ĐỔI dựng trên dải cát, đèn dầu đung đưa",
+  "chu_canh": {
+   "bang": [
+    "SWAP"
+   ],
+   "the": [
+    "WATER"
+   ]
+  },
+  "kho_canh": [
+   "doi"
+  ]
+ },
+ {
+  "canh": 112,
+  "bat_dau": 327.79,
+  "dai": 9.74,
+  "mau": 105,
+  "mau_bat_dau": 327.63,
+  "bo_canh": "troi",
+  "gio": "ngay",
+  "co": "DH",
+  "may": "lia",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 860 · WOMEN 900",
+  "chu": null,
+  "ghi_chu": "bảng đếm tháng 3, hai đảo nhìn nhau",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 113,
+  "bat_dau": 337.53,
+  "dai": 1.7,
+  "mau": 106,
+  "mau_bat_dau": 338.77,
+  "bo_canh": "eo-bien",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mặt trời to dần trên eo biển",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 114,
+  "bat_dau": 339.23,
+  "dai": 1.86,
+  "mau": 107,
+  "mau_bat_dau": 340.47,
+  "bo_canh": "can-vat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "đất nứt ở chỗ giếng đảo Nam",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 115,
+  "bat_dau": 341.09,
+  "dai": 2.57,
+  "mau": 108,
+  "mau_bat_dau": 342.33,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cọc gỗ nâu và cọc tím cắm hai hàng dọc dải cát",
+  "chu_canh": {
+   "bang": [
+    "SWAP"
+   ],
+   "the": [
+    "WATER"
+   ]
+  },
+  "kho_canh": [
+   "doi"
+  ]
+ },
+ {
+  "canh": 116,
+  "bat_dau": 343.66,
+  "dai": 2.6,
+  "mau": 109,
+  "mau_bat_dau": 344.9,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-tho",
+    "tu_the": "chi-tay",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "non-la",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chị thợ cầm thước dây chỉ chỗ cắm cọc",
+  "chu_canh": {
+   "bang": [
+    "SWAP"
+   ],
+   "the": [
+    "WATER"
+   ]
+  },
+  "kho_canh": [
+   "doi"
+  ]
+ },
+ {
+  "canh": 117,
+  "bat_dau": 346.26,
+  "dai": 4.0,
+  "mau": 96,
+  "mau_bat_dau": 305.23,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "CC>T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "buoc-nut",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "coc-tay-vin",
+   "day-thung",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "dây căng giữa hai cọc, cô buộc khăn tím lên cọc",
+  "chu_canh": {
+   "bang": [
+    "SWAP"
+   ],
+   "the": [
+    "WATER"
+   ]
+  },
+  "kho_canh": [
+   "doi"
+  ]
+ },
+ {
+  "canh": 118,
+  "bat_dau": 350.26,
+  "dai": 2.67,
+  "mau": 112,
+  "mau_bat_dau": 350.1,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "ngoi",
+    "bieu_cam": "shock",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "ngoi",
+    "bieu_cam": "shock",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 8,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "MONTH 6",
+  "ghi_chu": "nam: giếng khô trơ đáy, người ngồi bệt quanh",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 119,
+  "bat_dau": 352.93,
+  "dai": 3.53,
+  "mau": 113,
+  "mau_bat_dau": 352.77,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "T",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 20,
+   "nu": 20
+  },
+  "dao_cu": [
+   "can-nuoc",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hàng người chuyền can nước trên lối có tay vịn",
+  "chu_canh": {
+   "bang": [
+    "SWAP SHOP"
+   ],
+   "bang2": [
+    "FRESHWATER"
+   ],
+   "gia": [
+    "1 LOG",
+    "= 2 WATER JUGS"
+   ],
+   "the": [
+    "SALT",
+    "COCONUT",
+    "",
+    "WATER",
+    "WATER",
+    "DRIED FISH"
+   ]
+  },
+  "kho_canh": [
+   "cho"
+  ]
+ },
+ {
+  "canh": 120,
+  "bat_dau": 356.46,
+  "dai": 2.63,
+  "mau": 114,
+  "mau_bat_dau": 356.3,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "ganh",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "can-nuoc"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn khuân hai can cùng lúc, mồ hôi nhỏ",
+  "chu_canh": {
+   "bang": [
+    "SWAP SHOP"
+   ],
+   "bang2": [
+    "FRESHWATER"
+   ],
+   "gia": [
+    "1 LOG",
+    "= 2 WATER JUGS"
+   ],
+   "the": [
+    "SALT",
+    "COCONUT",
+    "",
+    "WATER",
+    "WATER",
+    "DRIED FISH"
+   ]
+  },
+  "kho_canh": [
+   "cho"
+  ]
+ },
+ {
+  "canh": 121,
+  "bat_dau": 359.09,
+  "dai": 2.07,
+  "mau": 115,
+  "mau_bat_dau": 358.93,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TC",
+  "may": "lia",
+  "nv": [
+   {
+    "vai": "nam",
+    "tu_the": "cam-vat",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 10,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho",
+   "muoi",
+   "can-nuoc"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: người uống nước thở phào, giàn cá khô muối",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 122,
+  "bat_dau": 361.16,
+  "dai": 4.13,
+  "mau": 116,
+  "mau_bat_dau": 361.0,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "ngoi",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ca-kho"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh gym nhai cá khô, liếc về phía bạn",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 123,
+  "bat_dau": 365.29,
+  "dai": 5.37,
+  "mau": 117,
+  "mau_bat_dau": 365.13,
+  "bo_canh": "trai",
+  "gio": "ngay",
+  "co": "TR",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "chi-tay",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "anh-gym",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "la-che-mua"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp chìa tay mời về, anh gym quay mặt",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 124,
+  "bat_dau": 370.66,
+  "dai": 5.73,
+  "mau": 118,
+  "mau_bat_dau": 370.5,
+  "bo_canh": "bai-nu",
+  "gio": "ngay",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "dung",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 1
+   },
+   {
+    "vai": "nu",
+    "tu_the": "cam-vat",
+    "bieu_cam": "smile",
+    "vi_tri": "trai",
+    "xa": 1
+   },
+   {
+    "vai": "anh-gym",
+    "tu_the": "chi-tay",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 6
+  },
+  "dao_cu": [
+   "ga"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "gà béo giữa đám chị, anh gym đòi gà, chị trưởng khoanh tay",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 125,
+  "bat_dau": 376.39,
+  "dai": 3.6,
+  "mau": 119,
+  "mau_bat_dau": 376.23,
+  "bo_canh": "bai-nu",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "chi-truong",
+    "tu_the": "dung",
+    "bieu_cam": "smile",
+    "vi_tri": "giua",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "be-nuoc",
+   "muoi",
+   "go"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bể nước và kho muối bằng thân cọ mảnh sát mép sóng",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 126,
+  "bat_dau": 379.99,
+  "dai": 3.57,
+  "mau": 120,
+  "mau_bat_dau": 379.83,
+  "bo_canh": "bai-nu",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "be-nuoc",
+   "muoi",
+   "go"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "triều cường đánh gãy thân cọ, bể và kho đổ sập",
+  "chu_canh": {
+   "bang": [
+    "WOMEN'S ISLAND"
+   ],
+   "vach": 30,
+   "the": [
+    "WATER",
+    "SALT"
+   ]
+  }
+ },
+ {
+  "canh": 127,
+  "bat_dau": 383.56,
+  "dai": 6.27,
+  "mau": 121,
+  "mau_bat_dau": 383.4,
+  "bo_canh": "doi-cat",
+  "gio": "dem",
+  "co": "T",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-gym",
+    "tu_the": "vac",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 0
+  },
+  "dao_cu": [
+   "go",
+   "phao-do",
+   "be-nuoc",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "pháo vọt lên; hàng người nâu vác gỗ lớn dựng lại bể",
+  "chu_canh": {
+   "bang": [
+    "SWAP SHOP"
+   ],
+   "bang2": [
+    "FRESHWATER"
+   ],
+   "gia": [
+    "1 LOG",
+    "= 2 WATER JUGS"
+   ],
+   "the": [
+    "SALT",
+    "COCONUT",
+    "",
+    "WATER",
+    "WATER",
+    "DRIED FISH"
+   ]
+  },
+  "kho_canh": [
+   "cho"
+  ]
+ },
+ {
+  "canh": 128,
+  "bat_dau": 389.83,
+  "dai": 4.73,
+  "mau": 122,
+  "mau_bat_dau": 389.67,
+  "bo_canh": "troi",
+  "gio": "ngay",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 770 · WOMEN 780",
+  "chu": null,
+  "ghi_chu": "bảng đếm tháng 9, hai số sát nhau",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 129,
+  "bat_dau": 394.56,
+  "dai": 3.43,
+  "mau": 123,
+  "mau_bat_dau": 394.4,
+  "bo_canh": "doi-cat",
+  "gio": "ngay",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 20,
+   "nu": 20
+  },
+  "dao_cu": [
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chợ họp trên dải cát, mây đen ập đến",
+  "chu_canh": {
+   "bang": [
+    "SWAP SHOP"
+   ],
+   "bang2": [
+    "FRESHWATER"
+   ],
+   "gia": [
+    "1 LOG",
+    "= 2 WATER JUGS"
+   ],
+   "the": [
+    "SALT",
+    "COCONUT",
+    "",
+    "WATER",
+    "WATER",
+    "DRIED FISH"
+   ]
+  },
+  "kho_canh": [
+   "cho"
+  ]
+ },
+ {
+  "canh": 130,
+  "bat_dau": 397.99,
+  "dai": 6.64,
+  "mau": 124,
+  "mau_bat_dau": 397.83,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "X",
+  "may": "keo-lui",
+  "nv": [],
+  "dam_dong": {
+   "nam": 15,
+   "nu": 15
+  },
+  "dao_cu": [
+   "coc-tay-vin",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bão quật, tay vịn đứt, vài chục người bám dây",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 131,
+  "bat_dau": 404.63,
+  "dai": 2.66,
+  "mau": 125,
+  "mau_bat_dau": 404.47,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "khan-tim",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "khăn cà tím buộc cọc phía đảo Nữ, giật trong gió",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 132,
+  "bat_dau": 407.29,
+  "dai": 1.3,
+  "mau": 126,
+  "mau_bat_dau": 407.13,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "mắt bạn mở to: cô cần dây",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 133,
+  "bat_dau": 408.59,
+  "dai": 1.2,
+  "mau": 127,
+  "mau_bat_dau": 408.43,
+  "bo_canh": "can-vat",
+  "gio": "bao",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "cuộn dây vỏ dừa duy nhất buộc cột kho và lều",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 134,
+  "bat_dau": 409.79,
+  "dai": 1.67,
+  "mau": 128,
+  "mau_bat_dau": 409.63,
+  "bo_canh": "trai",
+  "gio": "bao",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "om",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "nam",
+    "tu_the": "om",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "nam",
+    "tu_the": "om",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "leu",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: mái lều rung, ba người ôm cột",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 135,
+  "bat_dau": 411.46,
+  "dai": 1.27,
+  "mau": 129,
+  "mau_bat_dau": 411.3,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn nhìn lều rồi nhìn sang bờ bên kia",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 136,
+  "bat_dau": 412.73,
+  "dai": 2.73,
+  "mau": 130,
+  "mau_bat_dau": 412.57,
+  "bo_canh": "can-vat",
+  "gio": "bao",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "phao-do",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "một tay trên pháo, tay kia trên nút dây",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 137,
+  "bat_dau": 415.46,
+  "dai": 5.43,
+  "mau": 131,
+  "mau_bat_dau": 415.3,
+  "bo_canh": "trai",
+  "gio": "bao",
+  "co": "X",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "anh-bep",
+    "tu_the": "cam-vat",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "dung",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 0
+   },
+   {
+    "vai": "nam",
+    "tu_the": "om",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 1
+   },
+   {
+    "vai": "nam",
+    "tu_the": "om",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 2
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "leu"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nam: anh bếp dúi cuộn dây cho bạn, ba người ghì mái",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND CAMP"
+   ],
+   "vach": 30,
+   "the": [
+    "DRIED FISH"
+   ]
+  }
+ },
+ {
+  "canh": 138,
+  "bat_dau": 420.89,
+  "dai": 3.47,
+  "mau": 132,
+  "mau_bat_dau": 420.73,
+  "bo_canh": "can-vat",
+  "gio": "bao",
+  "co": "CM",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "buoc-nut",
+    "bieu_cam": "determined",
+    "vi_tri": "giua",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "phao-do"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn nhét pháo vào ba lô, tay thắt thử nút",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 139,
+  "bat_dau": 424.36,
+  "dai": 3.77,
+  "mau": 133,
+  "mau_bat_dau": 424.2,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "TR",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "keo-day",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "coc-tay-vin",
+   "day-thung",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "nước xiết qua chỗ đứt, cô bám cọc kéo căng dây",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 140,
+  "bat_dau": 428.13,
+  "dai": 3.33,
+  "mau": 134,
+  "mau_bat_dau": 427.97,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "CC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "chi-tho",
+    "tu_the": "chi-tay",
+    "bieu_cam": "determined",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "ban",
+    "tu_the": "buoc-nut",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "coc-tay-vin",
+   "non-la"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "chị thợ chỉ chỗ nối, bạn thắt nút giữa mưa",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 141,
+  "bat_dau": 431.46,
+  "dai": 3.4,
+  "mau": 135,
+  "mau_bat_dau": 431.3,
+  "bo_canh": "doi-cat",
+  "gio": "bao",
+  "co": "T",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "co-ay",
+    "tu_the": "keo-day",
+    "bieu_cam": "determined",
+    "vi_tri": "phai",
+    "xa": 0
+   },
+   {
+    "vai": "chi-tho",
+    "tu_the": "keo-day",
+    "bieu_cam": "shock",
+    "vi_tri": "giua",
+    "xa": 1
+   },
+   {
+    "vai": "ban",
+    "tu_the": "keo-day",
+    "bieu_cam": "shock",
+    "vi_tri": "trai",
+    "xa": 1
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "dây căng lại, cô kéo chị thợ rồi kéo bạn qua",
+  "chu_canh": {},
+  "kho_canh": [
+   "bao"
+  ]
+ },
+ {
+  "canh": 142,
+  "bat_dau": 434.86,
+  "dai": 3.63,
+  "mau": 136,
+  "mau_bat_dau": 434.7,
+  "bo_canh": "eo-bien",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 15,
+   "nu": 15
+  },
+  "dao_cu": [
+   "truc-thang"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "trực thăng bay đi trong nắng sớm, hai đảo vẫy tay",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 143,
+  "bat_dau": 438.49,
+  "dai": 2.57,
+  "mau": 137,
+  "mau_bat_dau": 438.33,
+  "bo_canh": "doi-cat",
+  "gio": "binh-minh",
+  "co": "X",
+  "may": "day",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "coc-tay-vin",
+   "day-thung"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "lối đi tay vịn băng qua eo biển lúc triều rút",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "bang2": [
+    "WOMEN'S ISLAND"
+   ]
+  },
+  "kho_canh": [
+   "hai-dau"
+  ]
+ },
+ {
+  "canh": 144,
+  "bat_dau": 441.06,
+  "dai": 3.87,
+  "mau": 138,
+  "mau_bat_dau": 440.9,
+  "bo_canh": "troi",
+  "gio": "binh-minh",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 50,
+   "nu": 50
+  },
+  "dao_cu": [],
+  "bang_dem": null,
+  "chu": "DAY 365",
+  "ghi_chu": "bảng đếm sáng lần cuối, hai đầu lối đi đầy người",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 145,
+  "bat_dau": 444.93,
+  "dai": 7.26,
+  "mau": 139,
+  "mau_bat_dau": 444.77,
+  "bo_canh": "troi",
+  "gio": "binh-minh",
+  "co": "DH>TC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 100,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "MEN 697 · WOMEN 703",
+  "chu": null,
+  "ghi_chu": "cột tím nhỉnh hơn; đảo Nam lặng rồi vỗ tay",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 146,
+  "bat_dau": 452.19,
+  "dai": 4.5,
+  "mau": 138,
+  "mau_bat_dau": 440.9,
+  "bo_canh": "troi",
+  "gio": "binh-minh",
+  "co": "DH",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [],
+  "bang_dem": "1,400",
+  "chu": "1,400",
+  "ghi_chu": "hai cột nâu tím tan vào một cột vàng 1.400",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ]
+  }
+ },
+ {
+  "canh": 147,
+  "bat_dau": 456.69,
+  "dai": 11.04,
+  "mau": 78,
+  "mau_bat_dau": 236.93,
+  "bo_canh": "doi-cat",
+  "gio": "binh-minh",
+  "co": "TC",
+  "may": "day",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "chi-tay",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 0
+   },
+   {
+    "vai": "co-ay",
+    "tu_the": "dung",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "bạn hạ ngón cái, mở tay; cô nắm lấy; hai ba lô cạnh nhau",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "bang2": [
+    "WOMEN'S ISLAND"
+   ]
+  },
+  "kho_canh": [
+   "hai-dau"
+  ]
+ },
+ {
+  "canh": 148,
+  "bat_dau": 467.73,
+  "dai": 6.0,
+  "mau": 26,
+  "mau_bat_dau": 86.23,
+  "bo_canh": "can-vat",
+  "gio": "binh-minh",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [
+   {
+    "vai": "ban",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "trai",
+    "xa": 0,
+    "phan": "tay"
+   },
+   {
+    "vai": "co-ay",
+    "tu_the": "cam-vat",
+    "bieu_cam": "tender",
+    "vi_tri": "phai",
+    "xa": 0,
+    "phan": "tay"
+   }
+  ],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "day-thung",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hai bàn tay nắm nhau, nút dây nâu tím trên tay vịn",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 149,
+  "bat_dau": 473.73,
+  "dai": 4.97,
+  "mau": 131,
+  "mau_bat_dau": 415.3,
+  "bo_canh": "doi-cat",
+  "gio": "binh-minh",
+  "co": "T",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 30,
+   "nu": 30
+  },
+  "dao_cu": [
+   "ga",
+   "coc-tay-vin"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "gà ưỡn ngực trên cọc, mặt trời lên sau đầu nó",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "bang2": [
+    "WOMEN'S ISLAND"
+   ]
+  },
+  "kho_canh": [
+   "hai-dau"
+  ]
+ },
+ {
+  "canh": 150,
+  "bat_dau": 478.7,
+  "dai": 1.73,
+  "mau": 141,
+  "mau_bat_dau": 479.5,
+  "bo_canh": "can-vat",
+  "gio": "binh-minh",
+  "co": "CC",
+  "may": "tinh",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo",
+   "khan-tim"
+  ],
+  "bang_dem": null,
+  "chu": null,
+  "ghi_chu": "hai ba lô giống hệt nhau, khăn tím buộc một chiếc",
+  "chu_canh": {
+   "the": [
+    "WATER"
+   ]
+  }
+ },
+ {
+  "canh": 151,
+  "bat_dau": 480.43,
+  "dai": 13.57,
+  "mau": 142,
+  "mau_bat_dau": 481.23,
+  "bo_canh": "doi-cat",
+  "gio": "binh-minh",
+  "co": "T",
+  "may": "keo-lui",
+  "nv": [],
+  "dam_dong": {
+   "nam": 0,
+   "nu": 0
+  },
+  "dao_cu": [
+   "ba-lo"
+  ],
+  "bang_dem": null,
+  "chu": "MEN'S ISLAND · WOMEN'S ISLAND",
+  "ghi_chu": "lối đi lúc bình minh, hai bảng ở hai đầu, hai ba lô mờ dần",
+  "chu_canh": {
+   "bang": [
+    "MEN'S ISLAND"
+   ],
+   "bang2": [
+    "WOMEN'S ISLAND"
+   ]
+  },
+  "kho_canh": [
+   "hai-dau"
+  ]
+ }
+]

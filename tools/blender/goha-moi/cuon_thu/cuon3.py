@@ -1,0 +1,386 @@
+"""Cuộn thử 12 s: render MỘT cảnh (shot) của cuộn ra chuỗi PNG 1920x1080.
+
+    blender -b --factory-startup --python-exit-code 1 -P cuon.py -- --shot s1 [--bac thu|chot|nhap] [--res 50] [--samples 32]
+        [--tu 0 --den 65] (dải khung cục bộ, mặc định cả cảnh) [--out <thư mục>] [--tag <hậu tố tên thư mục>] [--cam-j '<json ghi đè máy>']
+        [--ghi-de '<json ghi đè tham số cảnh>']
+
+Mỗi shot là một mục của SHOTS (thế giới B + preset D + đường máy + chuyển động nền). Máy được đặt keyframe cả đoạn nên nhoè
+chuyển động thật (cú lia) dùng được. Chỉ ĐỌC the_gioi / anh_sang / canh_thu; không sửa chúng.
+Khung ra: <out>/<shot><tag>/f_NNNN.png với NNNN là khung cục bộ (0 = khung đầu của cảnh).
+"""
+import json
+import math
+import sys
+import time
+from pathlib import Path
+
+import bpy
+from mathutils import Vector
+
+HERE = Path(__file__).resolve().parent
+GOC = HERE.parents[3]
+sys.path.insert(0, str(HERE.parent))
+import anh_sang as AS  # noqa: E402
+import the_gioi  # noqa: E402
+from the_gioi import loi  # noqa: E402
+
+argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+
+
+def arg(ten, mac_dinh=None, kieu=str):
+    return kieu(argv[argv.index(ten) + 1]) if ten in argv else mac_dinh
+
+
+TEXD = GOC / 'studio' / 'out' / 'goha-moi' / 'ui' / 'tex'
+THE_DIR = GOC / 'studio' / 'out' / 'goha-moi' / 'cuon-thu' / 'the'
+OUT = Path(arg('--out', str(GOC / 'studio' / 'out' / 'goha-moi' / 'cuon-thu' / 'render')))
+SO_KHUNG_TEX = {'cot': 60, 'radar': 90, 'song': 60, 'danh-sach': 120, 'dong-ho': 60}
+MAN_HINH = {
+    'man-hinh-ban': ('cot', 16 / 9), 'man-dien-thoai': ('danh-sach', 540 / 1170), 'mat-radar': ('radar', 1.0), 'mat-cot': ('cot', 1.0),
+    'man-hinh-quiz': ('danh-sach', 16 / 9), 'tivi': ('danh-sach', 1920 / 800),
+}
+
+# ----------------------------------------------------------------------------- định nghĩa cảnh
+# may: danh sách điểm mốc (t 0..1) -> (vị trí máy, điểm nhìn); nội suy tuyến tính rồi áp `ease`.
+# net: (điểm nét đầu, điểm nét cuối). whip_vao/whip_ra: (số khung, góc quay trục Z độ) của cú lia nhanh đầu/cuối cảnh.
+PHONG = dict(gioi='phong_ngu_viet', preset='dem-mot-den', phat=0.55, den_that=0.1, vien=0.45, co=1.0, muc=-0.8, bo_dt_phong=True)
+SHOTS = {
+    # 1. phòng ngủ: Đèn Lồng 3D ngồi giường bấm điện thoại, ngẩng nhìn rồi cúi lại; máy đẩy chậm. Nhân vật ~50 % chiều cao khung
+    's1': dict(PHONG, n=54, f0=1, tieu_cu=32,
+               may=[(0, ('H', 0.4, -2.1, 0.1), ('H', 0.0, 0.0, -0.2)), (1, ('H', 0.15, -1.6, 0.08), ('H', 0.0, 0.0, -0.22))],
+               ease='out', nv='s1', net=(('H', 0, 0, 0), ('H', 0, 0, 0))),
+    # 1b. chèn cận đồng hồ 02:47
+    's1b': dict(PHONG, n=18, f0=60, tieu_cu=55, den_that=0.35, vien=0.0, muc=-0.9, nhoe=10,
+                may=[(0, (0.30, 3.62, 0.66), (0.06, 4.28, 0.55)), (1, (0.22, 3.72, 0.64), (0.06, 4.28, 0.55))],
+                ease='out', net=((0.06, 4.28, 0.55), (0.06, 4.28, 0.55))),
+    # 2. cận tay bấm: máy ở phía màn hình (nhìn từ mắt nhân vật) đẩy vào màn hình sáng cho tới khi màn hình lấp đầy khung
+    's2': dict(PHONG, n=30, f0=1, tieu_cu=32, may=[(0, (0, 0, 0), (0, 0, 0)), (1, (0, 0, 0), (0, 0, 0))], ease='lin', nv='s2', dt_pov=True,
+               net=((0, 0, 0), (0, 0, 0)), nhoe=10),
+    # 3a. tổng đài trong đầu: máy đẩy nhanh qua sương (nối từ màn hình điện thoại bằng phủ phóng to ở khâu dựng)
+    's3a': dict(gioi='tram_nao', preset='phong-lon-suong', n=38, f0=1, tieu_cu=24,
+                may=[(0, (0.0, -5.2, 2.0), (0.0, 2.8, 1.8)), (1, (0.0, -2.4, 1.75), (0.0, 2.8, 1.8))],
+                ease='out', net=((0.0, 1.8, 1.4), (0.0, 1.8, 1.4)), phat=0.6, den_that=0.6, co=1.6, muc=0.0),
+    # 3b. cận cầu dao lớn
+    's3b': dict(gioi='tram_nao', preset='phong-lon-suong', n=22, f0=40, tieu_cu=50,
+                may=[(0, (2.5, 0.3, 1.25), (3.45, 2.05, 1.25)), (1, (2.85, 0.9, 1.25), (3.45, 2.05, 1.25))],
+                ease='lin', net=((3.5, 2.0, 1.2), (3.5, 2.0, 1.2)), phat=0.6, den_that=0.6, co=1.6, muc=0.0),
+    # 4. bến xe: bảng lật, người đi lại có phản ứng, xe lăn vào, máy trôi
+    's4': dict(gioi='bang_lat', preset='ngoai-troi-dem', n=66, f0=1, tieu_cu=28,
+               may=[(0, (-3.0, -3.2, 1.45), (0.5, 5.5, 2.4)), (1, (0.2, -0.4, 1.8), (1.7, 2.9, 2.6))],
+               ease='out', net=((-1.0, 0.6, 1.0), (1.7, 2.9, 2.6)), net_khung=(10, 50),
+               bien_the=dict(khung_lat=8, do_tre=0.35, thoi_gian_lat=8), phat=0.7, den_that=0.6, co=1.5, muc=0.0, song=True),
+    # 5. bến xe góc thấp sau người đi ngang tiền cảnh
+    's5': dict(gioi='bang_lat', preset='ngoai-troi-dem', n=36, f0=67, tieu_cu=30,
+               may=[(0, (-0.9, -2.2, 0.95), (1.4, 2.9, 2.2)), (1, (0.1, -1.7, 1.0), (1.7, 2.9, 2.4))],
+               ease='lin', net=((1.7, 2.9, 2.6), (1.7, 2.9, 2.6)),
+               bien_the=dict(khung_lat=8, do_tre=0.35, thoi_gian_lat=8), phat=0.7, den_that=0.6, co=1.5, muc=0.0, song=True, nhoe=16),
+    # 6. về phòng ngủ: cận mặt đèn lồng, ngẩng lên, chớp mắt đổi nét mặt, ánh đèn đổi theo cảm xúc
+    's6': dict(PHONG, n=54, f0=1, tieu_cu=50,
+               may=[(0, ('H', 0.2, -2.1, 0.0), ('H', 0.0, 0.0, 0.0)), (1, ('H', 0.1, -1.75, 0.0), ('H', 0.0, 0.0, 0.0))],
+               ease='out', nv='s6', net=(('H', 0, 0, 0), ('H', 0, 0, 0))),
+    # 7. phòng ngủ cỡ trung: thở dài, buồn, đặt điện thoại xuống, ôm gối
+    's7': dict(PHONG, n=42, f0=1, tieu_cu=28,
+               may=[(0, ('H', 0.3, -2.0, 0.12), ('H', 0.0, 0.0, -0.22)), (1, ('H', 0.1, -1.7, 0.1), ('H', 0.0, 0.0, -0.24))],
+               ease='lin', nv='s7', net=(('H', 0, 0, 0), ('H', 0, 0, 0))),
+}
+
+BAC = arg('--bac', 'thu')
+SHOT = arg('--shot')
+CFG = SHOTS[SHOT]
+CFG.update(json.loads(arg('--ghi-de', '{}')))
+
+
+def ease(t, kieu):
+    t = max(0.0, min(1.0, t))
+    if kieu == 'out':
+        return 1 - (1 - t) ** 2.2
+    if kieu == 'in':
+        return t ** 1.7
+    if kieu == 'smooth':
+        return t * t * (3 - 2 * t)
+    return t
+
+
+def gan_tex_dong(ten_vl, loai, ti_le):
+    thu_muc = TEXD / f'{loai}-ham'
+    dau = thu_muc / f'{loai}-ham_0000.png'
+    for m in bpy.data.materials:
+        if not (m.name == ten_vl or m.name.startswith(ten_vl + '.')) or not m.use_nodes:
+            continue
+        for nd in list(m.node_tree.nodes):
+            if nd.type != 'TEX_IMAGE':
+                continue
+            img = bpy.data.images.load(str(dau), check_existing=False)
+            img.source = 'SEQUENCE'
+            img.colorspace_settings.name = 'sRGB'
+            nd.image = img
+            iu = nd.image_user
+            iu.frame_duration = SO_KHUNG_TEX[loai]
+            iu.frame_start = 1
+            iu.frame_offset = -1
+            iu.use_cyclic = True
+            iu.use_auto_refresh = True
+            ti = ti_le / (16 / 9)
+            sx, sy = (min(1.0, ti), min(1.0, 1 / ti))
+            tc = m.node_tree.nodes.new('ShaderNodeTexCoord')
+            mp = m.node_tree.nodes.new('ShaderNodeMapping')
+            mp.inputs['Scale'].default_value = (sx, sy, 1)
+            mp.inputs['Location'].default_value = ((1 - sx) / 2, (1 - sy) / 2, 0)
+            m.node_tree.links.new(tc.outputs['UV'], mp.inputs['Vector'])
+            m.node_tree.links.new(mp.outputs['Vector'], nd.inputs['Vector'])
+
+
+def nhan_phat(he_so):
+    if abs(he_so - 1) < 1e-6:
+        return
+    for m in bpy.data.materials:
+        if m.use_nodes:
+            p = m.node_tree.nodes.get('Principled BSDF')
+            if p and p.inputs['Emission Strength'].default_value > 0:
+                p.inputs['Emission Strength'].default_value *= he_so
+
+
+import nhan_vat as NV  # noqa: E402  (goha-moi đứng trước goha3d trong sys.path)
+
+TEX_DT = TEXD / 'danh-sach-ham-doc'
+CHO_NGOI = (-0.85, 4.0, 0.51)  # mặt ga giường, sát đầu giường, nhìn -Y
+
+
+def rs(v, h):
+    """Điểm (x,y,z) hoặc ('H', dx, dy, dz) tương đối đầu nhân vật tại khung đầu cảnh."""
+    return Vector(h) + Vector(v[1:]) if v and v[0] == 'H' else Vector(v)
+
+
+def tao_nv(c):
+    """Đèn Lồng 3D (phần A) ngồi giường thật của phòng ngủ; tư thế theo cảnh. Trả (rig, đối tượng gối)."""
+    f0, n = c['f0'], c['n']
+    r = NV.tao_nhan_vat('den-long', 'nam', look='xanh', vi_tri=CHO_NGOI, xoay_z=0)
+    goi = next((o for o in bpy.data.objects if o.name.startswith('goi0')), None)
+    k = c['nv']
+    NV.dat_tu_the(r, 'ngoi-cam-dt', f0, dai=0)
+    NV.dat_bieu_cam(r, 'so' if k == 's7' else 'binh-thuong', f0, chop=False)
+    NV.tho(r, f0, f0 + n + 6, chu_ky=3.4)
+    NV.tu_chop(r, f0, f0 + n + 6, seed=5)
+    if k in ('s1', 's2'):
+        NV.bam_dien_thoai(r, f0, f0 + n, seed=3)
+        if k == 's1':
+            NV.dat_tu_the(r, dict(NV.TU_THE_DIEN['ngoi-nhin-len'], dau=(-4, 4, 10)), f0 + 30, dai=8)
+            NV.dat_tu_the(r, 'ngoi-cam-dt', f0 + 44, dai=8)
+    elif k == 's6':
+        NV.bam_dien_thoai(r, f0, f0 + 18, seed=3)
+        NV.dat_tu_the(r, dict(NV.TU_THE_DIEN['ngoi-nhin-len'], dau=(-6, 0, 0)), f0 + 14, dai=8)
+        NV.dat_bieu_cam(r, 'so', f0 + 22)
+        NV.tho_dai(r, f0 + 36, toc=0.62)
+    elif k == 's7':
+        NV.dat_tu_the(r, 'ngoi-nhin-len', f0, dai=0)
+        NV.tho_dai(r, f0 + 2, toc=0.62)
+        NV.dat_bieu_cam(r, 'buon', f0 + 10)
+        NV.dat_tu_the(r, 'ngoi-cam-dt', f0 + 12, dai=14)  # buồn, cúi lại nhìn điện thoại (giữ máy trong tay)
+    bpy.context.scene.frame_set(f0)
+    bpy.context.view_layer.update()
+    return r
+
+
+def bo_dien_thoai_phong():
+    """Bỏ điện thoại đạo cụ trên đùi (thẻ 2D có điện thoại riêng trong tay) và hai đèn của nó."""
+    for o in list(bpy.data.objects):
+        if o.name.startswith('dien-thoai') or o.name.startswith('dt-'):
+            bpy.data.objects.remove(o)
+
+
+def them_den_dt(he_so):
+    """Ánh màn hình điện thoại hắt lên mặt/ngực thẻ: đèn vùng lạnh nhỏ ngay trước ngực thẻ, nghiêng lên mặt."""
+    if he_so <= 0:
+        return
+    sc = bpy.context.scene
+    AS.den(sc, 'dt-sang', 'AREA', (-0.85, 3.72, 0.68), '#BFE8FF', 6.0 * he_so, size=0.14, nhin=(-0.85, 3.98, 1.08), bong=False, vol=0.0)
+    AS.den(sc, 'dt-hat', 'POINT', (-0.85, 3.80, 0.62), '#A8E4FF', 2.0 * he_so, size=0.08, vol=0.0)
+
+
+# ----------------------------------------------------------------------------- nền sống động (bến xe)
+class Song:
+    """Người đứng đổi chân/nghiêng, người đi ngang, xe khách lăn vào. Mọi thứ là hàm của số khung (seed cố định)."""
+
+    def __init__(self, kq):
+        self.nguoi = [o for o in bpy.data.objects if o.name.startswith('nguoi-cho')]
+        self.goc = {o.name: (o.location.copy(), o.rotation_euler.copy(), o.scale.copy()) for o in self.nguoi}
+        self.xe = [o for o in bpy.data.objects if o.name.startswith('xe-') or o.name.startswith('cot-pha-')]
+        self.xe_goc = {o.name: o.location.copy() for o in self.xe if o.name.startswith('xe-')}
+        self.xe = [o for o in self.xe if o.name.startswith('xe-')]
+        mau = (loi.hexrgb('#E8D8A8'), loi.hexrgb('#F08AC0'), loi.hexrgb('#2F6FD8'), loi.hexrgb('#E8323C'), loi.hexrgb('#7ED8A0'), loi.hexrgb('#FFB347'))
+        me = self.nguoi[0].data
+        # người đi ngang: (điểm đầu, điểm cuối, khung bắt đầu, số khung đi, màu); đi dọc tiền cảnh để có thị sai
+        defs = [((-4.8, -1.2), (3.8, -1.7), 0, 150, 0), ((4.2, -0.6), (-3.0, -1.0), 20, 130, 1), ((-2.0, 3.5), (3.0, 3.2), 5, 160, 2),
+                ((3.8, 3.6), (-1.0, 4.0), 30, 120, 3), ((-3.5, 0.0), (-3.0, 3.2), 0, 120, 4), ((-0.2, -2.6), (-1.6, -1.4), 55, 100, 5)]
+        self.walk = []
+        for i, (a, b, f0, dur, c) in enumerate(defs):
+            o = bpy.data.objects.new(f'nguoi-di{i}', me)
+            o.color = mau[c]
+            loi.link(o)
+            o.scale = (1.15, 1.15, 1.15)
+            self.walk.append((o, Vector(a), Vector(b), f0, dur))
+
+    def dat(self, f):
+        for i, o in enumerate(self.nguoi):
+            l0, r0, s0 = self.goc[o.name]
+            ph = f * 0.11 + i * 1.7
+            o.rotation_euler = (r0[0] + 0.02 * math.sin(ph * 1.3), r0[1] + 0.03 * math.sin(ph), r0[2] + math.radians(5) * math.sin(ph * 0.6 + i))
+            o.location = (l0.x + 0.05 * math.sin(ph * 0.5), l0.y, l0.z + 0.006 * abs(math.sin(ph * 2.0)))
+            o.scale = (s0.x, s0.y, s0.z * (1 + 0.012 * math.sin(ph * 1.6)))
+            # phản ứng: định kỳ quay người về phía bảng (đổi hướng đầu/thân), rồi cúi nhìn điện thoại
+            quay = max(0.0, math.sin(f * 0.05 + i * 2.3)) ** 4
+            cui = max(0.0, math.sin(f * 0.033 + i * 1.1 + 1.0)) ** 3
+            o.rotation_euler = (o.rotation_euler[0] + math.radians(16) * cui, o.rotation_euler[1], o.rotation_euler[2] + math.radians(38) * quay * (1 if i % 2 else -1))
+        for o, a, b, f0, dur in self.walk:
+            t = ((f + f0) % (dur + 40)) / dur
+            if t > 1.0:
+                o.hide_render = True
+                continue
+            o.hide_render = False
+            p = a.lerp(b, t)
+            d = b - a
+            o.location = (p.x, p.y, 0.035 * abs(math.sin(f * 0.42 + f0)))
+            o.rotation_euler = (0.03 * math.sin(f * 0.42 + f0), 0.05 * math.sin(f * 0.21 + f0), math.atan2(d.x, -d.y))
+        dx = 3.2 * ease((f - 1) / 110, 'smooth')
+        for o in self.xe:
+            g = self.xe_goc[o.name]
+            o.location = (g.x + dx, g.y, g.z)
+
+
+# ----------------------------------------------------------------------------- chạy
+def goc_quay_z(v, deg):
+    r = math.radians(deg)
+    return Vector((v.x * math.cos(r) - v.y * math.sin(r), v.x * math.sin(r) + v.y * math.cos(r), v.z))
+
+
+def dat_may_keyframe(cam, c):
+    n = c['n']
+    ma = c['may']
+    p0, n0 = Vector(ma[0][1]), Vector(ma[0][2])
+    p1, n1 = Vector(ma[-1][1]), Vector(ma[-1][2])
+    wv = c.get('whip_vao')
+    wr = c.get('whip_ra')
+    sc = bpy.context.scene
+    for i in range(n):
+        t = ease(i / max(1, n - 1), c.get('ease', 'lin'))
+        p = p0.lerp(p1, t)
+        nh = n0.lerp(n1, t)
+        d = nh - p
+        yaw = 0.0
+        if wv and i < wv[0]:
+            u = (wv[0] - i) / wv[0]
+            yaw = wv[1] * (u ** 1.6)
+        if wr and i >= n - wr[0]:
+            u = (i - (n - wr[0]) + 1) / wr[0]
+            yaw = wr[1] * (u ** 1.6)
+        if yaw:
+            d = goc_quay_z(d, yaw)
+        cam.location = p
+        cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+        k = c['f0'] + i
+        cam.keyframe_insert('location', frame=k)
+        cam.keyframe_insert('rotation_euler', frame=k)
+        a, b = Vector(c['net'][0]), Vector(c['net'][1])
+        ka, kb = c.get('net_khung', (0, n - 1))
+        tn = ease((i - ka) / max(1, kb - ka), 'smooth')
+        pn = a.lerp(b, tn)
+        cam.data.dof.focus_distance = (pn - p).length
+        cam.data.dof.keyframe_insert('focus_distance', frame=k)
+
+
+def dat_may_pov(cam, dt, c):
+    """Máy ở phía màn hình điện thoại (mắt nhân vật) đẩy vào màn hình tới khi lấp đầy khung; theo tay từng khung."""
+    sc = bpy.context.scene
+    n = c['n']
+    for i in range(n):
+        k = c['f0'] + i
+        sc.frame_set(k)
+        bpy.context.view_layer.update()
+        mw = dt.matrix_world
+        P = mw.translation
+        nor = (mw.to_quaternion() @ Vector((0, -1, 0))).normalized()
+        t = ease(i / max(1, n - 1), 'in')
+        p0 = P + Vector((0.14, -0.42, 0.28))
+        p1 = P + nor * 0.05
+        cam.location = p0.lerp(p1, t)
+        d = (cam.location - P).length
+        cam.rotation_euler = (P - cam.location).to_track_quat('-Z', 'Y').to_euler()
+        cam.keyframe_insert('location', frame=k)
+        cam.keyframe_insert('rotation_euler', frame=k)
+        cam.data.dof.focus_distance = d
+        cam.data.dof.keyframe_insert('focus_distance', frame=k)
+
+
+def main():
+    for o in list(bpy.data.objects):
+        bpy.data.objects.remove(o)
+    sc = bpy.context.scene
+    c = CFG
+    kw = dict(res=arg('--res', None, int), samples=arg('--samples', None, int))
+    AS.cai_render(sc, BAC, **{k: v for k, v in kw.items() if v})
+    kq = the_gioi.dung(c['gioi'], bien_the=c.get('bien_the'))
+    for vl, (loai, tl) in MAN_HINH.items():
+        gan_tex_dong(vl, loai, tl)
+    nhan_phat(c.get('phat', 1.0))
+    for o in bpy.data.objects:
+        if o.type == 'LIGHT' and o.get('den_that'):
+            o.data.energy *= c.get('den_that', 1.0)
+    loi.bat_dau('cuon-' + SHOT) if False else None
+    if c.get('bo_dt_phong'):
+        bo_dien_thoai_phong()
+    # nhân vật 3D (nếu cảnh có) rồi máy theo vị trí đầu
+    r = tao_nv(c) if c.get('nv') else None
+    H = tuple(r.x['dau_bc'].matrix_world.translation + Vector((0, 0, 0.29))) if r else (0, 0, 0)
+    c = dict(c)
+    c['may'] = [(t, tuple(rs(p, H)), tuple(rs(q, H))) for t, p, q in c['may']]
+    c['net'] = (tuple(rs(c['net'][0], H)), tuple(rs(c['net'][1], H)))
+    ma0 = c['may'][0]
+    g = dict(vi_tri=ma0[1], nhin=ma0[2], tieu_cu=c['tieu_cu'], f=2.8, lay_net=c['net'][0])
+    g.update(json.loads(arg('--cam-j', '{}')))
+    cam = loi.may_theo_goi_y(g, ten='cam-' + SHOT)
+    cam.data.clip_start = 0.01
+    tam = Vector(H) if r else Vector(c['net'][0])
+    dt = None
+    if r:
+        k = c['nv']
+        f0, n = c['f0'], c['n']
+        if k == 's7':
+            vi = (r.x['tay_T'].matrix_world.translation + r.x['tay_P'].matrix_world.translation) / 2
+            dt = NV.gan_dien_thoai(r, f0, f0 + n + 4, tex=TEX_DT, nhin=tuple(cam.location), manh_den=36.0)
+        else:
+            dt = NV.gan_dien_thoai(r, f0, f0 + n + 4, tex=TEX_DT, nhin=None if c.get('dt_pov') else tuple(cam.location), manh_den=36.0)
+    song = Song(kq) if c.get('song') else None
+    kqd = AS.ap_preset(sc, c['preset'], tam=tuple(tam), cam=cam, co=c.get('co', 1.0), muc=c.get('muc', 0.0),
+                       suong=True, vien=c.get('vien', 0.0), vat_vien=[r.x['goc']] if r else None, ghi_de=c.get('ghi_de_preset'))
+    AS.dof(cam, tuple(c['net'][0]), nhoe_px=c.get('nhoe', kqd['cfg']['nhoe_px']))
+    cam.data.dof.use_dof = True
+    if c.get('dt_pov'):
+        dat_may_pov(cam, dt, c)
+    else:
+        dat_may_keyframe(cam, c)
+    if c.get('whip_vao') or c.get('whip_ra'):
+        try:
+            sc.render.use_motion_blur = True
+            sc.render.motion_blur_shutter = c.get('shutter', 0.8)
+        except AttributeError as e:
+            print(f'CANH-BAO motion blur: {e}', flush=True)
+    sc.frame_start, sc.frame_end = c['f0'], c['f0'] + c['n'] - 1
+    tag = arg('--tag', '')
+    d = OUT / (SHOT + tag)
+    d.mkdir(parents=True, exist_ok=True)
+    i0, i1 = arg('--tu', 0, int), arg('--den', c['n'] - 1, int)
+    t0 = time.perf_counter()
+    for i in range(i0, i1 + 1):
+        k = c['f0'] + i
+        sc.frame_set(k)
+        if song:
+            song.dat(k)
+        AS.dat_khung_hat(sc, k)
+        t = AS.render_khung(sc, d / f'f_{i:04d}.png', k)
+        if (i - i0) % 10 == 0:
+            print(f'KHUNG {SHOT} {i}/{c["n"]} {t:.2f}s', flush=True)
+    print(f'THOI-GIAN {SHOT}: {(time.perf_counter() - t0) / (i1 - i0 + 1):.2f}s mỗi khung, {i1 - i0 + 1} khung, tổng {time.perf_counter() - t0:.0f}s '
+          f'({sc.render.resolution_percentage}%, {sc.eevee.taa_render_samples} mẫu)', flush=True)
+
+
+main()

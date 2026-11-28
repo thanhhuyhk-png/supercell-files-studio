@@ -1,0 +1,20 @@
+{
+  "ten": "Supercell Files",
+  "handle": "@supercellfiles",
+  "khau_hieu": "Real tornadoes. Rebuilt minute by minute.",
+  "mau": {
+    "nen_bao": "#0D1F26",
+    "lop_may": "#1E3A44",
+    "radar_teal": "#3FD1C7",
+    "canh_bao_amber": "#F2A93B",
+    "chu_trang": "#F2F5F4"
+  },
+  "font": {
+    "tieu_de": "Montserrat-Black.ttf",
+    "tieu_de_phu": "Montserrat-ExtraBold.ttf",
+    "than": "BeVietnamPro-SemiBold.ttf",
+    "so_lieu_gio": "IBMPlexMono-Medium.ttf",
+    "giay_phep": "OFL (studio/public/fonts)"
+  },
+  "luat_hinh": "Chỉ hình khí tượng (mây supercell, radar, bản đồ); không màu/font/biểu tượng giống hãng game Supercell"
+}

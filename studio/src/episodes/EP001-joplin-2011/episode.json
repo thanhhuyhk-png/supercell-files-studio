@@ -1,0 +1,3364 @@
+{
+ "id": "JoplinEP001",
+ "slug": "EP001-joplin-2011",
+ "fps": 30,
+ "lead": 2,
+ "tail": 3.0,
+ "topic": "Joplin Tornado 2011 — what the buildings told investigators",
+ "title": [
+  "JOPLIN TORNADO 2011",
+  "17 MINUTES OF WARNING"
+ ],
+ "voice": {
+  "id": "Aa6nEBJJMKJwJkCx8VU2",
+  "model": "eleven_v4",
+  "lang": "en",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  },
+  "take": "tap/EP001-joplin-2011/giong (tools/giong/thu-ca-bai.py, 17 khối, (lặng) = 3,0 s)"
+ },
+ "script": [
+  {
+   "beat": "1 mở lạnh",
+   "text": "Sunday, May 22, 2011, about 5:34 p.m. A tornado touched down just west of Joplin, Missouri, and cut a six-mile path across the city. In its way: a large store with heavy concrete walls, and a wood-frame house with a basement. The store's walls gave way. Under the wrecked house, anyone in the basement survived. Why? We'll follow the storm and look straight through the walls."
+  },
+  {
+   "beat": "2 quy mô",
+   "text": "In all, 158 lives were lost to that tornado, and more than a thousand people were injured. It was the first time since 1953 that a single tornado in the United States took more than a hundred lives. And its building damage was the costliest on record for a U.S. tornado. About fifty thousand people lived in Joplin. Roughly four in ten of them lived inside the area the storm was about to damage. Many of them felt safe. A widespread belief was that the way tornadoes moved, and the shape of the land around the city, kept direct hits away from Joplin. Federal engineering investigators later found no scientific basis for that idea. The history seemed to support it. Tornadoes in the U.S. are rated from EF0 to EF5, by the damage they cause. From 1950 until that spring, only one tornado of EF2 strength or higher had struck the city itself, back in 1971. Yet within eighty miles of Joplin, 182 tornadoes that strong had been recorded over the same decades."
+  },
+  {
+   "beat": "2 nguyên lý lực nâng",
+   "text": "To understand what happened next, picture an airplane wing. When fast wind races over a roof, it doesn't just push from the side. It pulls the roof upward, the way air lifts a wing. That pull is where many of the failures in this story began."
+  },
+  {
+   "beat": "3 thang báo động",
+   "text": "Hours earlier, on that Sunday afternoon, conditions over Joplin itself were still relatively calm. At 1:30 p.m., forecasters issued a tornado watch for all of southwest Missouri, meaning tornadoes were possible in the area. At 3:48, an update noted that a single storm could produce repeating tornadoes, one after another. Then, at 5:09, the National Weather Service issued a tornado warning for western Jasper County, including northeast Joplin. A warning is more serious: it means a tornado has been spotted, or detected on radar. At 5:11, the city's outdoor sirens sounded for three minutes. At 5:17, a new warning covered the entire city. From that moment to touchdown, Joplin had seventeen minutes. That was longer than the 2008 U.S. average of about fourteen minutes. So why didn't seventeen minutes get everyone to safety?"
+  },
+  {
+   "beat": "3 vì sao chưa trú",
+   "text": "One reason was a sense of false alarms. Many residents felt that sirens and warnings went off too often for tornadoes that never came, even though the sirens sounded only about once a year on average. A siren can only tell you to pay attention. It cannot tell you where a storm is, or how bad it has become. So people went looking for more information, and conflicting reports from different sources added to the confusion. Even for those ready to act, the options were few. About eighty-two percent of homes in Joplin had no basement. There were no public storm shelters anywhere in the city or the county. Investigators later found that what finally moved people to take cover was rarely a siren on its own. It was seeing the storm, hearing it, or seeing the urgency of the people around them. If you lived in a house like this, with no basement and a warning sounding, where would you go?"
+  },
+  {
+   "beat": "4 chạm đất → 5:38",
+   "text": "At about 5:34, the tornado touched down just west of the city limits. Rain wrapped around it, hiding its shape. From the ground, many people could not tell what was coming until it was close. Around 5:36, it moved through the western outskirts. At 5:38, it crossed into Joplin itself. At almost that exact moment, the sirens sounded a second time, just as the most severe damage was beginning."
+  },
+  {
+   "beat": "4 điểm chậm ① nhà gỗ",
+   "text": "Across the neighborhoods in its path stood rows of wood-frame homes. A wood-frame house works like a single chain: the roof rests on the walls, and the walls rest on the foundation. The wind doesn't have to break every link, only the weakest one. When engineers examined the homes that failed in Joplin, the walls and roofs themselves were rarely what broke. The failures happened at the joints, where roofs pulled away from walls, and walls pulled away from foundations. One wood-frame apartment building held up much better than typical homes. A key difference was strong metal hardware called hurricane connectors, which kept key joints tied together. Connectors like these were typically required only in hurricane-prone regions. For most families here, there was no basement to go to. Official guidance points to the next best option: an interior room on the lowest floor, away from windows."
+  },
+  {
+   "beat": "4 bệnh viện, điểm chậm ②",
+   "text": "As the tornado moved across the city, it tore through neighborhoods, schools, churches, and fire stations. Along its path also stood one of the city's two major hospitals. Its main frame was strong, and it stayed upright. But a building also depends on its outer shell: its windows and exterior walls. Here, ordinary windows shattered and the exterior was breached. Wind and debris forced their way inside, damaging power, water and gas lines, ventilation, and elevators. That damage inside, not the frame, was the main reason the hospital stopped working. On one floor, the hospital had impact-resistant windows. Most of those held, while most of the ordinary windows broke. Gravel swept off roofs across the area became flying debris, and helped break open building shells. At the time, building codes did not require a hospital's outer shell to withstand flying debris from a tornado. The building remained, yet it could no longer function as a hospital. And lives were still lost inside."
+  },
+  {
+   "beat": "4 cửa hàng hộp, điểm chậm ③",
+   "text": "Elsewhere along the path stood large stores like the one from the start. Heavy concrete walls looked strong. But walls this tall did not stand on their own. They relied on the roof above them to hold them steady, while at the bottom, little more than friction held them to the foundation. So the failure began at the top. The wind lifted the light metal roof. Once the roof was gone, the walls had nothing holding them upright, and they toppled at their base. In the stores engineers examined, the roof connections met the wind codes of the time. But most buildings in the damage zone faced winds near or beyond what buildings designed to ordinary wind codes were expected to withstand."
+  },
+  {
+   "beat": "4 rời thành phố",
+   "text": "Many large buildings also had a designated spot where people were told to shelter. But those spots were not always chosen based on how the building was built, and there were no design standards for choosing them. Not every large building failed the same way. Large metal-frame buildings lost much of their outer paneling, yet their main steel frames stayed upright. Around 5:50, the tornado left the city. Along its full path, it stayed on the ground for more than twenty-two miles, at times up to a mile wide."
+  },
+  {
+   "beat": "5 hậu quả",
+   "text": "Across the heavily damaged areas, power, water, and gas failed completely. Crews restored service to critical facilities within twenty-four hours. When federal investigators examined the toll, they found that more than eight out of every ten lives lost were tied to damaged or failing buildings. More than 7,400 homes were damaged, over three thousand of them heavily damaged or destroyed, along with more than 550 other buildings. Ten of the city's twenty public schools were heavily damaged, along with twenty-eight churches and two fire stations. People aged sixty and older faced a far higher risk. Their fatality rate was about four times that of younger residents."
+  },
+  {
+   "beat": "5 đo gió",
+   "text": "Even measuring the storm was difficult. The nearest weather radars were more than sixty miles away, and could only scan the storm from about five thousand feet above the ground. With no direct measurements in the damaged areas, investigators estimated the winds near the ground from the damage itself. The National Weather Service rated the Joplin tornado an EF5, the top of the scale, with estimated winds over 200 miles per hour. Federal investigators later estimated the peak winds at about 175 miles per hour, with an uncertainty of up to twenty-five percent."
+  },
+  {
+   "beat": "5 nghịch lý trường gió",
+   "text": "The wind pattern itself broke expectations. The core of extreme winds, above EF3, was about twice as wide as models predicted for a storm this strong. Even so, up to ninety percent of the tornado's area, and about four in ten of the fatalities, fell in zones rated EF3 or lower. At the time, standard building codes did not account for tornado winds."
+  },
+  {
+   "beat": "5 nơi bảo vệ được người",
+   "text": "Lives were also lost outdoors, in vehicles, and among people still trying to reach shelter. But some places did protect people. Among homes that were completely destroyed, no one who took shelter in a basement lost their life. And in the few cases investigators documented, storm shelters inside homes kept everyone inside safe."
+  },
+  {
+   "beat": "6 di sản",
+   "text": "The federal investigation closed with sixteen recommendations. They targeted three things: understanding tornado winds better, strengthening buildings, shelters, and essential utilities, and improving how warnings reach people and prompt them to act. Years later, that research reshaped major U.S. design standards. For the first time, the main model standards for buildings added requirements for tornado wind loads. And the national standard for storm shelters was updated with the investigators' method for tornado loads."
+  },
+  {
+   "beat": "7 hướng dẫn an toàn",
+   "text": "If a tornado warning is issued where you live, head to a basement, storm shelter, or safe room. If you don't have one, move to an interior room on the lowest floor of a sturdy building, away from windows. And a vehicle is not a safe place during a tornado. Picture your own home. If a warning sounded tonight, where would you go?"
+  },
+  {
+   "beat": "7 tưởng niệm",
+   "text": "On May 22, 2011, Joplin had seventeen minutes of warning before the tornado touched down. What people needed, in the end, was a place that could hold. This film remembers the 158 people who did not come home."
+  }
+ ],
+ "shots": [
+  {
+   "id": "O1",
+   "size": "toàn cảnh chia đôi",
+   "angle": "ngang mắt",
+   "set": "cửa hàng hộp | nhà gỗ có tầng hầm",
+   "y_do": "đặt câu hỏi trung tâm: hai bức tường, hai số phận; đồng hồ 5:34 PM",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O2",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ Joplin 2.5D",
+   "y_do": "cho thấy đường đi 6 dặm qua thành phố, đơn vị song song",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O3",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "cửa hàng hộp (không tên, màu trung tính)",
+   "y_do": "mái nhấc lên, tường đổ — vế 1 của nghịch lý",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O4",
+   "size": "cận",
+   "angle": "mặt cắt ngang",
+   "set": "nhà gỗ mặt cắt, tầng hầm",
+   "y_do": "bóng người \"Bạn\" an toàn dưới tầng hầm — vế 2",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O5",
+   "size": "đặc tả",
+   "angle": "chéo thấp",
+   "set": "lớp soi xuyên tường",
+   "y_do": "lời hứa của phim: nhìn xuyên tường",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q1",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "bản đồ Joplin đêm",
+   "y_do": "158 chấm sáng trang trọng, quy mô ở phút 1",
+   "anh_sang": "chấm sáng ấm trên nền đêm",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q2",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "dòng thời gian 1953 → 2011",
+   "y_do": "lần đầu từ 1953; thiệt hại công trình lớn nhất",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q3",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 30°",
+   "set": "Joplin trước lốc, ban ngày",
+   "y_do": "thành phố 50.000 dân bình thường",
+   "anh_sang": "nắng chiều trong trẻo",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q7",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ vùng sẽ bị đánh",
+   "y_do": "4 trên 10 người sống trong vùng",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q4",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "địa hình quanh Joplin",
+   "y_do": "niềm tin địa hình che chắn (mũi tên giả định mờ)",
+   "anh_sang": "ánh chiều muộn dịu từ phía tây, trời âm u",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q8",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "thẻ chữ trên nền địa hình",
+   "y_do": "\"no scientific basis\" — điều tra bác niềm tin",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q5",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ thành phố 1950–2011",
+   "y_do": "1 lần lốc EF2+ trong thành phố (1971)",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q6",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "thang EF0–EF5",
+   "y_do": "giải thích thang EF cho khán giả quốc tế",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q9",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bán kính 80 dặm quanh Joplin",
+   "y_do": "182 lốc EF2+ quanh thành phố",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "W1",
+   "size": "cận",
+   "angle": "mặt cắt ngang",
+   "set": "cánh máy bay ↔ mái nhà",
+   "y_do": "gieo nguyên lý lực nâng",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "W2",
+   "size": "đặc tả",
+   "angle": "chéo thấp",
+   "set": "mép mái, mũi tên áp lực",
+   "y_do": "lực kéo mái lên — gốc của mọi hư hỏng",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E1",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "trời Joplin buổi chiều",
+   "y_do": "buổi chiều yên ả trước bão",
+   "anh_sang": "nắng chiều, mây cao xa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E2",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ tây nam Missouri",
+   "y_do": "bậc 1 thang báo động: watch 1:30 PM",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E3",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "radar một ô bão",
+   "y_do": "bậc 2: lốc lặp lại, 3:48",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E4",
+   "size": "cận",
+   "angle": "từ trên xuống",
+   "set": "đa giác cảnh báo trên Jasper County",
+   "y_do": "bậc 3: warning 5:09 rồi 5:17 phủ toàn thành phố",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E5",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "cột còi ngoài trời",
+   "y_do": "còi 5:11; còi chỉ báo \"chú ý\"",
+   "anh_sang": "ánh chiều muộn dịu từ phía tây, trời âm u",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E6",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đồng hồ đếm 17 phút",
+   "y_do": "17 phút báo trước",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E7",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "cột so sánh 17 vs 14 phút",
+   "y_do": "nhiều hơn trung bình Mỹ 2008",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E8",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "nhà dân, còi vọng xa",
+   "y_do": "câu hỏi: vì sao 17 phút chưa đủ",
+   "anh_sang": "ánh chiều muộn dịu từ phía tây, trời âm u",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E13",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "lịch năm với 1 lần còi",
+   "y_do": "cảm nhận báo động giả vs thực tế 1 lần/năm",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E9",
+   "size": "cận",
+   "angle": "chéo cao 30°",
+   "set": "các nguồn tin chồng chéo",
+   "y_do": "còi không nói lốc ở đâu; tin trái chiều",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E10",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "khu dân cư tô \"không tầng hầm\"",
+   "y_do": "82% nhà không có tầng hầm",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E14",
+   "size": "đặc tả",
+   "angle": "nghiêng nhẹ 10°",
+   "set": "thẻ chữ",
+   "y_do": "\"No public storm shelters\"",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E12",
+   "size": "toàn cảnh",
+   "angle": "hơi thấp",
+   "set": "bóng người nhìn lên trời",
+   "y_do": "điều thật sự khiến người ta trú: thấy, nghe lốc",
+   "anh_sang": "trời tối dần, chớp xa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E11",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "phòng khách của \"Bạn\"",
+   "y_do": "câu hỏi dự đoán: bạn trú ở đâu",
+   "anh_sang": "đèn trong nhà vàng nhạt, cửa sổ xám bão",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S1",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "bản đồ 2.5D, lốc chạm đất",
+   "y_do": "đồng hồ chạy từ 5:34, không dừng",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S2",
+   "size": "toàn cảnh",
+   "angle": "hơi thấp",
+   "set": "màn mưa bọc phễu, từ mặt đất",
+   "y_do": "không nhìn thấy hình lốc",
+   "anh_sang": "chớp lóe sau màn mưa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S3",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "ranh giới thành phố trên bản đồ",
+   "y_do": "5:36 → 5:38, vòng còi lần 2",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S4",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 30°",
+   "set": "dãy nhà gỗ, soi xuyên mái",
+   "y_do": "đi vào khu nhà gỗ",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S5",
+   "size": "trung cảnh",
+   "angle": "mặt cắt ngang",
+   "set": "bản vẽ đường truyền lực nhà gỗ",
+   "y_do": "ĐIỂM CHẬM ①: hỏng ở mối nối",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "điểm quay chậm 0,2x đã chốt ở kế hoạch (30–35 giây), mối nối bung lần lượt"
+  },
+  {
+   "id": "S6",
+   "size": "đặc tả",
+   "angle": "chéo thấp",
+   "set": "mối nối mái–tường, tường–móng",
+   "y_do": "chi tiết mối nối tuột",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "thuộc điểm chậm ①, chuyển động chậm liên tục"
+  },
+  {
+   "id": "S7",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "chung cư gỗ, đai kim loại sáng",
+   "y_do": "đai chống bão giữ mối nối",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S8",
+   "size": "cận",
+   "angle": "từ trên xuống",
+   "set": "phòng nhỏ giữa nhà, tầng trệt",
+   "y_do": "\"Bạn\" trong phòng trong cùng, mái đã mất",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S9",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ: biểu tượng trường, nhà thờ, trạm cứu hỏa",
+   "y_do": "lốc quét qua thành phố",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S10",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "bệnh viện khu vực (không tên)",
+   "y_do": "bệnh viện đứng nhưng tối dần",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S11",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "mặt đứng vỏ kính bệnh viện",
+   "y_do": "ĐIỂM CHẬM ②: khung đứng, vỏ vỡ",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "điểm quay chậm 0,2x đã chốt ở kế hoạch (30–35 giây), ô kính vỡ dần"
+  },
+  {
+   "id": "S12",
+   "size": "cận",
+   "angle": "mặt cắt ngang",
+   "set": "hệ thống bên trong bệnh viện",
+   "y_do": "điện, nước, gas, thông gió, thang máy hỏng",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "thuộc điểm chậm ②, gió lùa dần qua từng hệ thống"
+  },
+  {
+   "id": "S13",
+   "size": "đặc tả",
+   "angle": "ngang mắt",
+   "set": "tầng có kính chống va đập",
+   "y_do": "kính chống va đập giữ, kính thường vỡ",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S14",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "sỏi mái bay",
+   "y_do": "sỏi thành mảnh vỡ bay",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S22",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "thẻ chữ trên mặt đứng bệnh viện",
+   "y_do": "câu rào: quy chuẩn chưa yêu cầu vỏ chịu mảnh vỡ",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S15",
+   "size": "toàn cảnh",
+   "angle": "chéo thấp",
+   "set": "cửa hàng hộp (như mở phim)",
+   "y_do": "quay lại cửa hàng hộp",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S16",
+   "size": "trung cảnh",
+   "angle": "mặt cắt ngang",
+   "set": "mặt cắt cửa hàng hộp",
+   "y_do": "ĐIỂM CHẬM ③: mất mái → tường mất giằng → đổ",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "điểm quay chậm 0,2x đã chốt ở kế hoạch (30–35 giây), chuỗi đổ theo thứ tự"
+  },
+  {
+   "id": "S17",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "thẻ ngưỡng 115–120 mph | 185–193 km/h",
+   "y_do": "câu rào: kết nối đạt quy chuẩn thời đó",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S18",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "mặt bằng cửa hàng, khu trú định sẵn",
+   "y_do": "khu trú không chọn theo kết cấu",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S19",
+   "size": "trung cảnh",
+   "angle": "chéo cao 30°",
+   "set": "nhà khung thép tiền chế",
+   "y_do": "vỏ rách, khung thép đứng",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S20",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ, lốc rời thành phố",
+   "y_do": "đồng hồ khoảng 5:50",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S21",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "toàn tuyến 22 dặm",
+   "y_do": "quy mô toàn tuyến, rộng tới 1 dặm",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A1",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "thành phố tối, mất điện nước",
+   "y_do": "hạ tầng tê liệt",
+   "anh_sang": "đêm, chỉ còn vài đèn khẩn cấp",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A2",
+   "size": "trung cảnh",
+   "angle": "chéo cao 30°",
+   "set": "cơ sở trọng yếu sáng đèn lại",
+   "y_do": "khôi phục trong 24 giờ",
+   "anh_sang": "đèn khẩn cấp ấm",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A3",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "đồ họa 8/10 trên nền đổ nát mờ",
+   "y_do": "hơn 8/10 ca liên quan công trình",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A4",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "bản đồ biểu tượng nhà hư hại",
+   "y_do": "7.400+ nhà, trường, nhà thờ, trạm cứu hỏa",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A5",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "cột tỷ lệ theo tuổi",
+   "y_do": "người 60+ rủi ro gấp khoảng 4 lần",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A6",
+   "size": "toàn cảnh",
+   "angle": "mặt cắt ngang",
+   "set": "chùm radar quét cao 5.000 ft | 1.500 m",
+   "y_do": "radar không thấy gió sát đất",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A12",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phiếu khảo sát thiệt hại, nhãn EF",
+   "y_do": "ước gió từ thiệt hại",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A7",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "hai cột ước tính gió",
+   "y_do": "NWS >200 mph vs điều tra 175 mph ±25%",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A8",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "trường gió tô màu theo cấp EF",
+   "y_do": "lõi gió rộng gấp đôi; 90% diện tích ≤ EF3",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A9",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "thẻ chữ trên nền trường gió",
+   "y_do": "quy chuẩn khi đó không tính gió lốc",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A10",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "đường phố, xe, người đang tìm chỗ trú (bóng mờ, không thương tích)",
+   "y_do": "rủi ro ngoài trời và trong xe",
+   "anh_sang": "chớp xa, mưa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A11",
+   "size": "cận",
+   "angle": "mặt cắt ngang",
+   "set": "tầng hầm và hầm trú trong nhà",
+   "y_do": "nơi đã bảo vệ được người",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L1",
+   "size": "trung cảnh",
+   "angle": "chính diện",
+   "set": "chồng 16 khuyến nghị",
+   "y_do": "cuộc điều tra kết thúc",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L2",
+   "size": "toàn cảnh",
+   "angle": "chính diện",
+   "set": "ba trụ biểu tượng",
+   "y_do": "gió lốc / công trình / cảnh báo",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L3",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "công trình công cộng trước/sau, nhãn ASCE 7-22 / IBC 2024",
+   "y_do": "quy chuẩn mẫu thêm tải trọng lốc",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L4",
+   "size": "cận",
+   "angle": "chéo cao 30°",
+   "set": "phòng an toàn bê tông, nhãn ICC 500-2023",
+   "y_do": "tiêu chuẩn hầm trú cập nhật",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K1",
+   "size": "trung cảnh",
+   "angle": "mặt cắt ngang",
+   "set": "\"Bạn\" xuống tầng hầm / phòng an toàn",
+   "y_do": "hướng dẫn trú chính thức",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K2",
+   "size": "cận",
+   "angle": "từ trên xuống",
+   "set": "phòng trong cùng tầng thấp nhất",
+   "y_do": "nếu không có tầng hầm",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K3",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "chiếc xe, dấu gạch chéo",
+   "y_do": "xe không phải chỗ an toàn",
+   "anh_sang": "ánh chiều muộn dịu từ phía tây, trời âm u",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K4",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "ngôi nhà của \"Bạn\" chiều tối",
+   "y_do": "câu hỏi cho người xem",
+   "anh_sang": "đèn nhà ấm, trời chạng vạng",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K6",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "đồng hồ 17 phút",
+   "y_do": "quay về câu hỏi trung tâm",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K5",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ Joplin, 158 chấm sáng",
+   "y_do": "tưởng niệm, chấm sáng mờ dần trang trọng",
+   "anh_sang": "chấm sáng ấm trên nền đêm",
+   "giu": "cảnh tưởng niệm cuối, 158 chấm sáng mờ dần chậm theo kế hoạch"
+  },
+  {
+   "id": "O1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "cửa hàng hộp | nhà gỗ có tầng hầm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của O1",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ Joplin 2.5D — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của O2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "O4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nhà gỗ mặt cắt, tầng hầm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của O4",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ Joplin đêm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của Q1",
+   "anh_sang": "chấm sáng ấm trên nền đêm",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "dòng thời gian 1953 → 2011 — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của Q2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "địa hình quanh Joplin — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của Q4",
+   "anh_sang": "ánh chiều muộn dịu từ phía tây, trời âm u",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ thành phố 1950–2011 — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của Q5",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "Q9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bán kính 80 dặm quanh Joplin — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của Q9",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "trời Joplin buổi chiều — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E1",
+   "anh_sang": "nắng chiều, mây cao xa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ tây nam Missouri — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "radar một ô bão — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E3",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đa giác cảnh báo trên Jasper County — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E4",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E13i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "lịch năm với 1 lần còi — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E13",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "các nguồn tin chồng chéo — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E9",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E10i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "khu dân cư tô \"không tầng hầm\" — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E10",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E12i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bóng người nhìn lên trời — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E12",
+   "anh_sang": "trời tối dần, chớp xa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "E11i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phòng khách của \"Bạn\" — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của E11",
+   "anh_sang": "đèn trong nhà vàng nhạt, cửa sổ xám bão",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "màn mưa bọc phễu, từ mặt đất — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S2",
+   "anh_sang": "chớp lóe sau màn mưa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ 2.5D, lốc chạm đất — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S1",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ranh giới thành phố trên bản đồ — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S3",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S7i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "chung cư gỗ, đai kim loại sáng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S7",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phòng nhỏ giữa nhà, tầng trệt — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S8",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ: biểu tượng trường, nhà thờ, trạm cứu hỏa — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S9",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S13i",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "tầng có kính chống va đập — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S13",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S14i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "sỏi mái bay — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S14",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S10i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bệnh viện khu vực (không tên) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S10",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S18i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "mặt bằng cửa hàng, khu trú định sẵn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S18",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S19i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nhà khung thép tiền chế — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S19",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "S21i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "toàn tuyến 22 dặm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S21",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "thành phố tối, mất điện nước — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A1",
+   "anh_sang": "đêm, chỉ còn vài đèn khẩn cấp",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đồ họa 8/10 trên nền đổ nát mờ — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A3",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ biểu tượng nhà hư hại — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A4",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "cột tỷ lệ theo tuổi — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A5",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "chùm radar quét cao 5.000 ft | 1.500 m — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A6",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A12i",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "phiếu khảo sát thiệt hại, nhãn EF — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A12",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A7i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "hai cột ước tính gió — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A7",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "trường gió tô màu theo cấp EF — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A8",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A10i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đường phố, xe, người đang tìm chỗ trú (bóng mờ, không thương tích) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A10",
+   "anh_sang": "chớp xa, mưa",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "A11i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "tầng hầm và hầm trú trong nhà — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A11",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ba trụ biểu tượng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của L2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "L3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "công trình công cộng trước/sau, nhãn ASCE 7-22 / IBC 2024 — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của L3",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "\"Bạn\" xuống tầng hầm / phòng an toàn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của K1",
+   "anh_sang": "ánh sáng bản vẽ kỹ thuật: nền tối, nét trắng, điểm nhấn amber",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ngôi nhà của \"Bạn\" chiều tối — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của K4",
+   "anh_sang": "đèn nhà ấm, trời chạng vạng",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  },
+  {
+   "id": "K6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đồng hồ 17 phút — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của K6",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "O1",
+   "at": "f:0"
+  },
+  {
+   "shot": "O1i",
+   "at": "2011"
+  },
+  {
+   "shot": "O2",
+   "at": "a"
+  },
+  {
+   "shot": "O2i",
+   "at": "missouri"
+  },
+  {
+   "shot": "O1",
+   "at": "in"
+  },
+  {
+   "shot": "O3",
+   "at": "a"
+  },
+  {
+   "shot": "O4",
+   "at": "and"
+  },
+  {
+   "shot": "O3",
+   "at": "the"
+  },
+  {
+   "shot": "O4",
+   "at": "under"
+  },
+  {
+   "shot": "O4i",
+   "at": "anyone"
+  },
+  {
+   "shot": "O5",
+   "at": "why"
+  },
+  {
+   "shot": "Q1",
+   "at": "in"
+  },
+  {
+   "shot": "Q1i",
+   "at": "and"
+  },
+  {
+   "shot": "Q2",
+   "at": "it"
+  },
+  {
+   "shot": "Q2i",
+   "at": "and"
+  },
+  {
+   "shot": "Q2",
+   "at": "tornado"
+  },
+  {
+   "shot": "Q3",
+   "at": "about"
+  },
+  {
+   "shot": "Q7",
+   "at": "roughly"
+  },
+  {
+   "shot": "Q4",
+   "at": "many"
+  },
+  {
+   "shot": "Q4i",
+   "at": "a"
+  },
+  {
+   "shot": "Q4",
+   "at": "and"
+  },
+  {
+   "shot": "Q4i",
+   "at": "kept"
+  },
+  {
+   "shot": "Q8",
+   "at": "federal"
+  },
+  {
+   "shot": "Q5",
+   "at": "the"
+  },
+  {
+   "shot": "Q6",
+   "at": "tornadoes"
+  },
+  {
+   "shot": "Q5",
+   "at": "from#2"
+  },
+  {
+   "shot": "Q5i",
+   "at": "only"
+  },
+  {
+   "shot": "Q5",
+   "at": "back"
+  },
+  {
+   "shot": "Q9",
+   "at": "yet"
+  },
+  {
+   "shot": "Q9i",
+   "at": "182"
+  },
+  {
+   "shot": "W1",
+   "at": "to"
+  },
+  {
+   "shot": "W2",
+   "at": "when"
+  },
+  {
+   "shot": "W1",
+   "at": "it#2"
+  },
+  {
+   "shot": "W2",
+   "at": "that"
+  },
+  {
+   "shot": "E1",
+   "at": "hours"
+  },
+  {
+   "shot": "E1i",
+   "at": "conditions"
+  },
+  {
+   "shot": "E2",
+   "at": "at"
+  },
+  {
+   "shot": "E2i",
+   "at": "meaning"
+  },
+  {
+   "shot": "E3",
+   "at": "at"
+  },
+  {
+   "shot": "E3i",
+   "at": "one"
+  },
+  {
+   "shot": "E4",
+   "at": "then"
+  },
+  {
+   "shot": "E4i",
+   "at": "including"
+  },
+  {
+   "shot": "E3",
+   "at": "it"
+  },
+  {
+   "shot": "E5",
+   "at": "at"
+  },
+  {
+   "shot": "E4",
+   "at": "at"
+  },
+  {
+   "shot": "E6",
+   "at": "from"
+  },
+  {
+   "shot": "E7",
+   "at": "that#2"
+  },
+  {
+   "shot": "E8",
+   "at": "so"
+  },
+  {
+   "shot": "E5",
+   "at": "one"
+  },
+  {
+   "shot": "E13",
+   "at": "many"
+  },
+  {
+   "shot": "E13i",
+   "at": "even"
+  },
+  {
+   "shot": "E5",
+   "at": "a#2"
+  },
+  {
+   "shot": "E9",
+   "at": "it"
+  },
+  {
+   "shot": "E9i",
+   "at": "or"
+  },
+  {
+   "shot": "E9",
+   "at": "and"
+  },
+  {
+   "shot": "E10",
+   "at": "even"
+  },
+  {
+   "shot": "E10i",
+   "at": "about"
+  },
+  {
+   "shot": "E14",
+   "at": "there"
+  },
+  {
+   "shot": "E12",
+   "at": "investigators"
+  },
+  {
+   "shot": "E12i",
+   "at": "it"
+  },
+  {
+   "shot": "E12",
+   "at": "or"
+  },
+  {
+   "shot": "E11",
+   "at": "if"
+  },
+  {
+   "shot": "E11i",
+   "at": "where"
+  },
+  {
+   "shot": "S1",
+   "at": "at"
+  },
+  {
+   "shot": "S2",
+   "at": "rain"
+  },
+  {
+   "shot": "S2i",
+   "at": "from"
+  },
+  {
+   "shot": "S1",
+   "at": "around"
+  },
+  {
+   "shot": "S1i",
+   "at": "it"
+  },
+  {
+   "shot": "S3",
+   "at": "at"
+  },
+  {
+   "shot": "S3i",
+   "at": "it"
+  },
+  {
+   "shot": "S3",
+   "at": "at"
+  },
+  {
+   "shot": "S3i",
+   "at": "the"
+  },
+  {
+   "shot": "S3",
+   "at": "just"
+  },
+  {
+   "shot": "S4",
+   "at": "across"
+  },
+  {
+   "shot": "S5",
+   "at": "a"
+  },
+  {
+   "shot": "S6",
+   "at": "when"
+  },
+  {
+   "shot": "S5",
+   "at": "the#3"
+  },
+  {
+   "shot": "S7",
+   "at": "one"
+  },
+  {
+   "shot": "S7i",
+   "at": "a"
+  },
+  {
+   "shot": "S7",
+   "at": "which"
+  },
+  {
+   "shot": "S7i",
+   "at": "connectors"
+  },
+  {
+   "shot": "S8",
+   "at": "for"
+  },
+  {
+   "shot": "S8i",
+   "at": "official"
+  },
+  {
+   "shot": "S8",
+   "at": "an"
+  },
+  {
+   "shot": "S8i",
+   "at": "away"
+  },
+  {
+   "shot": "S9",
+   "at": "as"
+  },
+  {
+   "shot": "S9i",
+   "at": "it"
+  },
+  {
+   "shot": "S9",
+   "at": "churches"
+  },
+  {
+   "shot": "S10",
+   "at": "along"
+  },
+  {
+   "shot": "S11",
+   "at": "its#2"
+  },
+  {
+   "shot": "S12",
+   "at": "wind"
+  },
+  {
+   "shot": "S11",
+   "at": "that"
+  },
+  {
+   "shot": "S13",
+   "at": "on"
+  },
+  {
+   "shot": "S13i",
+   "at": "most"
+  },
+  {
+   "shot": "S14",
+   "at": "gravel"
+  },
+  {
+   "shot": "S14i",
+   "at": "and"
+  },
+  {
+   "shot": "S22",
+   "at": "at"
+  },
+  {
+   "shot": "S10",
+   "at": "the#2"
+  },
+  {
+   "shot": "S10i",
+   "at": "and"
+  },
+  {
+   "shot": "S15",
+   "at": "elsewhere"
+  },
+  {
+   "shot": "S16",
+   "at": "heavy"
+  },
+  {
+   "shot": "S17",
+   "at": "in"
+  },
+  {
+   "shot": "S15",
+   "at": "but"
+  },
+  {
+   "shot": "S18",
+   "at": "many"
+  },
+  {
+   "shot": "S18i",
+   "at": "but"
+  },
+  {
+   "shot": "S18",
+   "at": "and"
+  },
+  {
+   "shot": "S19",
+   "at": "not"
+  },
+  {
+   "shot": "S19i",
+   "at": "large#2"
+  },
+  {
+   "shot": "S19",
+   "at": "yet"
+  },
+  {
+   "shot": "S20",
+   "at": "around"
+  },
+  {
+   "shot": "S21",
+   "at": "along"
+  },
+  {
+   "shot": "S21i",
+   "at": "at"
+  },
+  {
+   "shot": "A1",
+   "at": "across"
+  },
+  {
+   "shot": "A1i",
+   "at": "power"
+  },
+  {
+   "shot": "A2",
+   "at": "crews"
+  },
+  {
+   "shot": "A3",
+   "at": "when"
+  },
+  {
+   "shot": "A3i",
+   "at": "they"
+  },
+  {
+   "shot": "A4",
+   "at": "more#2"
+  },
+  {
+   "shot": "A4i",
+   "at": "over"
+  },
+  {
+   "shot": "A4",
+   "at": "along"
+  },
+  {
+   "shot": "A4i",
+   "at": "ten"
+  },
+  {
+   "shot": "A4",
+   "at": "along"
+  },
+  {
+   "shot": "A5",
+   "at": "people"
+  },
+  {
+   "shot": "A5i",
+   "at": "their"
+  },
+  {
+   "shot": "A6",
+   "at": "even"
+  },
+  {
+   "shot": "A6i",
+   "at": "the#2"
+  },
+  {
+   "shot": "A6",
+   "at": "and"
+  },
+  {
+   "shot": "A12",
+   "at": "with"
+  },
+  {
+   "shot": "A12i",
+   "at": "investigators"
+  },
+  {
+   "shot": "A7",
+   "at": "the#4"
+  },
+  {
+   "shot": "A7i",
+   "at": "the#2"
+  },
+  {
+   "shot": "A7",
+   "at": "federal"
+  },
+  {
+   "shot": "A7i",
+   "at": "with"
+  },
+  {
+   "shot": "A8",
+   "at": "the"
+  },
+  {
+   "shot": "A8i",
+   "at": "the"
+  },
+  {
+   "shot": "A8",
+   "at": "was"
+  },
+  {
+   "shot": "A8i",
+   "at": "even"
+  },
+  {
+   "shot": "A8",
+   "at": "and"
+  },
+  {
+   "shot": "A8i",
+   "at": "fell"
+  },
+  {
+   "shot": "A9",
+   "at": "at"
+  },
+  {
+   "shot": "A10",
+   "at": "lives"
+  },
+  {
+   "shot": "A10i",
+   "at": "in"
+  },
+  {
+   "shot": "A11",
+   "at": "but"
+  },
+  {
+   "shot": "A11i",
+   "at": "among"
+  },
+  {
+   "shot": "A11",
+   "at": "no"
+  },
+  {
+   "shot": "A11i",
+   "at": "and"
+  },
+  {
+   "shot": "A11",
+   "at": "storm"
+  },
+  {
+   "shot": "L1",
+   "at": "the"
+  },
+  {
+   "shot": "L2",
+   "at": "they"
+  },
+  {
+   "shot": "L2i",
+   "at": "strengthening"
+  },
+  {
+   "shot": "L2",
+   "at": "and#2"
+  },
+  {
+   "shot": "L3",
+   "at": "years"
+  },
+  {
+   "shot": "L3i",
+   "at": "design"
+  },
+  {
+   "shot": "L3",
+   "at": "the#2"
+  },
+  {
+   "shot": "L4",
+   "at": "and"
+  },
+  {
+   "shot": "K1",
+   "at": "if"
+  },
+  {
+   "shot": "K1i",
+   "at": "head"
+  },
+  {
+   "shot": "K2",
+   "at": "if"
+  },
+  {
+   "shot": "K3",
+   "at": "and"
+  },
+  {
+   "shot": "K4",
+   "at": "picture"
+  },
+  {
+   "shot": "K4i",
+   "at": "where"
+  },
+  {
+   "shot": "K6",
+   "at": "on"
+  },
+  {
+   "shot": "K6i",
+   "at": "joplin"
+  },
+  {
+   "shot": "A11",
+   "at": "what"
+  },
+  {
+   "shot": "K5",
+   "at": "this"
+  }
+ ],
+ "science": [
+  {
+   "id": "#1",
+   "claim": "Ngày, nơi: 22/5/2011, Joplin, Missouri",
+   "working": "OK",
+   "source": "NWS-SA tr.1; NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#2",
+   "claim": "Cấp độ: EF-5, gió ước tính trên 200 mph",
+   "working": "OK",
+   "source": "NWS-SA tr.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#3",
+   "claim": "Ước tính gió của NIST: 175 mph, sai số tới 25%; cận trên 210 mph",
+   "working": "OK. Khi đọc phải nói rõ hai nguồn ước tính khác nhau",
+   "source": "NIST Finding 3",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#4",
+   "claim": "Chiều dài đường đi: 22,1 dặm; tới 1 dặm bề rộng",
+   "working": "OK",
+   "source": "NWS-SA tr.1; NIST E.3",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#5",
+   "claim": "Trong thành phố: khoảng 6 dặm (khoảng 9,7 km); NIST ghi \"over the span of 13 minutes\"",
+   "working": "OK. **Lời đọc và tiêu đề không nói \"13 phút\"** (vênh với phép trừ 5:38 → 5:50); đồng hồ chạy 5:34 → khoảng 5:50; chỉ nói \"6 dặm qua thành phố\"",
+   "source": "NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#6",
+   "claim": "Tornado Watch #325: 1:30 chiều CDT, hiệu lực tới 9:00 tối; khoảng 4 giờ báo trước",
+   "working": "OK. **NIST E.3 ghi 3:00 chiều**; dùng mốc NWS vì NWS là cơ quan ban hành",
+   "source": "NWS-SA Bảng 1, tr.~9; NWS-SA: \"issued at 130 pm CDT for all of southwest Missouri\"",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#7",
+   "claim": "SPC nói trước khả năng lốc chu kỳ: Mesoscale Discussion 3:48 chiều",
+   "working": "OK",
+   "source": "NWS-SA",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#8",
+   "claim": "Cảnh báo #30: 5:09 chiều, phía tây Jasper County (gồm đông bắc Joplin)",
+   "working": "OK",
+   "source": "NWS-SA Bảng 1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#9",
+   "claim": "Còi lần 1: 5:11 chiều, kéo dài 3 phút; hệ thống 25 còi của Joplin–Jasper County",
+   "working": "OK",
+   "source": "NWS-SA Bảng 1; NIST Finding 35 & tr.~(\"Joplin's 25-siren system\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#10",
+   "claim": "Cảnh báo #31: 5:17 chiều, gồm toàn Joplin",
+   "working": "OK",
+   "source": "NWS-SA Bảng 1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#11",
+   "claim": "Chạm đất: khoảng 5:34 chiều, **ngay phía tây ranh giới thành phố Joplin** (NWS: cách giao lộ JJ Hwy & Newton Rd nửa dặm về phía tây nam). Vào vùng ngoại ô phía tây khoảng 5:36",
+   "working": "OK. Lời đọc không được nói \"cách thành phố nửa dặm\"",
+   "source": "NWS-SA Bảng 1 & tr.~8; NIST tr.~xlv (\"touched down just to the west of Joplin's city limits at approximately 5:34 p.m.\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#12",
+   "claim": "Còi lần 2: 5:38 chiều, 3 phút; thiệt hại EF-4 bắt đầu gần đại lộ Schifferdecker",
+   "working": "OK",
+   "source": "NWS-SA Bảng 1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#13",
+   "claim": "Thời gian báo trước (tính từ cảnh báo 5:17): **17 phút** tới lúc chạm đất (5:34); NWS tính 19 phút tới lúc vào vùng ngoại ô phía tây (khoảng 5:36); khoảng 21 phút tới ranh giới thành phố khi còi lần 2 vang (5:38)",
+   "working": "OK. Lời đọc chỉ dùng mốc 17 phút",
+   "source": "NWS-SA tr.~8; NIST tr.~xlv",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#14",
+   "claim": "Trung bình toàn quốc: khoảng 14 phút (số của năm 2008)",
+   "working": "OK. Lời đọc phải nói rõ \"trung bình toàn quốc năm 2008\" (Nit phản biện)",
+   "source": "NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#16",
+   "claim": "Rời Joplin: khoảng 5:50 chiều",
+   "working": "OK",
+   "source": "NIST E.3",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#17",
+   "claim": "Số người chết: **Lời đọc dùng 158** (con số trực tiếp chính thức của NWS). NWS-SA ghi 158 trực tiếp + 4 gián tiếp; NIST dùng tổng 161 cho phân tích của mình",
+   "working": "OK. Khi trích tỷ lệ của NIST thì nói phần trăm (\"hơn 8 trên 10 ca tử vong\"), không ghép với số 158. Trang NOAA Storm Events chặn tải tự động, chưa mở được",
+   "source": "NWS-SA chú thích 1; NWS \"Remembering Joplin Tornado\" (weather.gov/news/052212-joplin, mở 2026-11-27, tệp `nguon/nws-052212-joplin.html`); NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#18",
+   "claim": "Bị thương: hơn 1.000",
+   "working": "OK",
+   "source": "NIST E.1; NWS-SA",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#19",
+   "claim": "Dân số Joplin / người sống trong vùng hư hại: 50.175 / 20.820 (khoảng 41%)",
+   "working": "OK",
+   "source": "NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#21",
+   "claim": "Tử vong liên quan tới hư hỏng hoặc sụp đổ công trình (building failure): 83,8% (135/161 theo cách đếm của NIST)",
+   "working": "OK. 83,8% là nguyên văn NIST. Lời đọc nói \"hơn 8 trên 10\", không đặt cạnh số 158",
+   "source": "NIST Finding 9",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#22",
+   "claim": "Nhà hư hại: 7.411 nhà ở, 553 nhà phi dân cư. Toàn bộ 553 nhà phi dân cư và 3.069 nhà ở (khoảng 43%) bị hư nặng hoặc phá hủy",
+   "working": "OK. \"about 43 percent\" là nguyên văn NIST (3.069/7.411 tính ra 41,4%; NIST có thể dùng mẫu khác). **Lời đọc không dùng con số 43%**, chỉ nói 3.069 nhà ở",
+   "source": "NIST Finding 9",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#23",
+   "claim": "Kiểu sụp của cửa hàng hộp (BTS): Mái thép nhẹ (light steel / light-gauge metal roof deck) bật do lực nâng → tường mất giằng → đổ quanh chân; liên kết tường–móng chỉ dựa vào ma sát. Tường là bê tông (tấm bê tông đúc nghiêng tilt-up hoặc tường blốc CMU tùy tòa), nên lời đọc chỉ nói \"concrete walls\"",
+   "working": "OK",
+   "source": "NIST Finding 10–12; NIST chương 3 (Hình 3-23, 3-44, 3-47)",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#24",
+   "claim": "Nhà gỗ: Hỏng ở mối nối (mái–tường, tường–móng), không phải ở cấu kiện",
+   "working": "OK",
+   "source": "NIST Finding 14",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#25",
+   "claim": "Một chung cư gỗ đứng tốt hơn: Nhờ đai chống bão (hurricane connectors) chắc chắn, loại **thường chỉ bắt buộc ở vùng hay có bão** (hurricane-prone regions)",
+   "working": "OK",
+   "source": "NIST Finding 15 (nguyên văn: \"typically only required for residential wood-frame buildings in hurricane-prone regions\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#26",
+   "claim": "Nhà không có tầng hầm: 82% nhà ở Joplin",
+   "working": "OK",
+   "source": "NIST Finding 20",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#27",
+   "claim": "Chỗ trú công cộng: Không có trong Joplin hay Jasper County",
+   "working": "OK",
+   "source": "NIST Finding 20",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#28",
+   "claim": "Tầng hầm: Không ca tử vong nào trong nhà bị phá hủy mà người trú dưới tầng hầm",
+   "working": "OK",
+   "source": "NIST Finding 46",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#29",
+   "claim": "Người từ 60 tuổi trở lên: khoảng 8 ca tử vong/1.000 người, so với 2/1.000 ở người dưới 60",
+   "working": "OK",
+   "source": "NIST Finding 47",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#30",
+   "claim": "Niềm tin \"Joplin không bị lốc đánh trực tiếp\": Do những niềm tin không có cơ sở khoa học **về đường đi của lốc và tác động của địa hình khu vực**",
+   "working": "OK",
+   "source": "NIST Finding 34 (nguyên văn: \"scientifically unfounded beliefs about tornado movements and the effects of regional topography\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#31",
+   "claim": "Lốc EF-2 trở lên đánh vào thành phố từ 1950: 1 lần (5/5/1971); 182 lần trong bán kính 80 dặm",
+   "working": "OK",
+   "source": "NIST Finding 33",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#32",
+   "claim": "Một bệnh viện khu vực (trong phim **không nêu tên**): Khung kết cấu không sập. Vỏ nhà hỏng làm hư hại nặng bên trong: hệ thống điện, ống nước và ống gas, điều hòa thông gió, thang máy; đây là nguyên nhân chính khiến bệnh viện mất toàn bộ chức năng. Có 12 ca tử vong do va đập trong bệnh viện",
+   "working": "OK",
+   "source": "NIST Finding 16, 17, 42 (nguồn ghi tên St. John's Regional Medical Center; tên chỉ lưu ở đây để truy nguồn)",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#33",
+   "claim": "Khuyến nghị: NIST đưa ra 16 khuyến nghị, chia 3 nhóm: đặc tính gió lốc; hiệu năng công trình, chỗ trú và hạ tầng; thông tin cảnh báo và phản ứng của người dân",
+   "working": "OK",
+   "source": "NIST E.5",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#34",
+   "claim": "Di sản quy chuẩn: Lần đầu có yêu cầu tải trọng lốc trong ASCE 7-22 và IBC 2024; ICC 500-2023 dùng phương pháp tải trọng lốc của NIST",
+   "working": "OK",
+   "source": "NIST-24",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#35",
+   "claim": "Lần đầu kể từ Flint 1953, một cơn lốc làm hơn 100 người mất: có",
+   "working": "OK. Lời đọc dùng \"more than 100 lives lost\", không dùng \"killed\"",
+   "source": "NWS-SA tr.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#37",
+   "claim": "Câu rào quy chuẩn: **Cửa hàng hộp:** kết nối mái của các tòa NIST khảo sát đủ cho áp lực gió thiết kế theo quy chuẩn đương thời (Finding 11). **Bệnh viện:** khung chính chịu được và không sập, nhưng quy chuẩn chưa yêu cầu vỏ nhà chịu mảnh vỡ bay do lốc (Finding 8, 16, 17). **Chung:** quy chuẩn khi ấy không tính tải trọng lốc (Finding 8)",
+   "working": "OK. Mỗi loại công trình dùng đúng câu rào của nó",
+   "source": "NIST",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#38",
+   "claim": "Phần lớn diện tích lốc ở mức EF-3 trở xuống: Khoảng 40% ca tử vong và tới 90% diện tích lốc gắn với gió mức EF-3 trở xuống",
+   "working": "OK",
+   "source": "NIST Finding 6",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#39",
+   "claim": "Tử vong ngoài nhà: Có ca tử vong ở ngoài trời, trong xe, trên đường di chuyển tới chỗ trú",
+   "working": "OK. Dùng để không nói sai \"lốc không trực tiếp giết người\"",
+   "source": "NIST Finding 43",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#40",
+   "claim": "Thứ khiến người dân chịu trú: Tín hiệu mạnh: nghe hoặc thấy lốc, thấy người khác hoảng",
+   "working": "OK",
+   "source": "NIST Finding 45",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#41",
+   "claim": "Còi lần 2: 5:38, đúng lúc lốc vào ranh giới thành phố Joplin, khi thiệt hại EF-4 bắt đầu gần đại lộ Schifferdecker (vùng ngoại ô phía tây bị đánh từ khoảng 5:36)",
+   "working": "OK. Nguyên văn NIST",
+   "source": "NWS-SA Bảng 1 & tr.~8; NIST Finding 35 & tr.~xlv (\"almost exactly when the tornado entered the City of Joplin\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#42",
+   "claim": "Công trình phi dân cư hư nặng: Gồm 1 trong 2 bệnh viện lớn của thành phố, 10 trong 20 trường công, 28 nhà thờ, 2 trạm cứu hỏa",
+   "working": "OK. Không nêu tên",
+   "source": "NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#43",
+   "claim": "Thiệt hại công trình đắt nhất từng ghi nhận cho một cơn lốc: Bảo hiểm ước ban đầu tới 3 tỷ USD",
+   "working": "OK",
+   "source": "NIST E.1",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#44",
+   "claim": "Radar gần nhất: Các radar thời tiết gần nhất cách Joplin hơn 60 dặm, chỉ đo được từ độ cao khoảng 5.000 ft trở lên. Không có số đo trực tiếp trong vùng hư hại, nên gió gần mặt đất được ước tính gián tiếp, trong đó có xếp cấp EF theo thiệt hại công trình",
+   "working": "OK",
+   "source": "NIST Finding 1; NIST mục 2.6.2 (\"no direct measurements were available within the damaged areas, indirect methods of estimating the near-surface wind environment were also developed\"; \"The EF Scale was used to rate ... damaged structures\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#45",
+   "claim": "Gió mạnh kéo dài, rộng hơn mô hình: Vùng gió trên mức EF-3 rộng khoảng gấp đôi mức mô hình dự tính cho một cơn EF-5",
+   "working": "OK",
+   "source": "NIST Finding 4",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#46",
+   "claim": "Cửa sổ chống va đập: Phần lớn cửa sổ chống va đập ở tầng 5 một tòa của bệnh viện còn nguyên, trong khi phần lớn cửa kính hai lớp thường bị vỡ",
+   "working": "OK. Không nêu tên bệnh viện",
+   "source": "NIST Finding 18",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#47",
+   "claim": "Sỏi mái: Sỏi phủ mái góp phần làm vỡ vỏ nhà và thành mảnh vỡ bay; không có bằng chứng trực tiếp gây tử vong",
+   "working": "OK",
+   "source": "NIST Finding 19",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#48",
+   "claim": "Khu trú định sẵn trong tòa nhà lớn: Nhiều nơi có khu trú định sẵn, nhưng vị trí không phải lúc nào cũng chọn theo kết cấu; không có chuẩn thiết kế cho việc này",
+   "working": "OK",
+   "source": "NIST Finding 21",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#49",
+   "claim": "Hầm trú trong nhà: Vài trường hợp quan sát được, hầm trú trong nhà hoạt động tốt và giữ được an toàn cho chủ nhà",
+   "working": "OK",
+   "source": "NIST Finding 23",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#50",
+   "claim": "Điện, nước, gas: Mất toàn bộ trong vùng hư hại nặng; cấp lại cho công trình thiết yếu trong 24 giờ",
+   "working": "OK",
+   "source": "NIST Finding 24",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#51",
+   "claim": "Cảm nhận báo động giả: Người dân tin rằng còi và cảnh báo hay báo nhầm, dù trung bình còi chỉ bật khoảng 1 lần mỗi năm",
+   "working": "OK",
+   "source": "NIST Finding 32",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#52",
+   "claim": "Còi chỉ là tín hiệu báo: Còi khiến người dân tìm thêm thông tin; nhiều nguồn thông tin trái nhau làm người dân thêm rối",
+   "working": "OK",
+   "source": "NIST Finding 36, 38",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#53",
+   "claim": "Thời tiết ở Joplin buổi chiều: Tương đối yên ả lúc có tornado watch",
+   "working": "OK",
+   "source": "NIST E.3 (\"conditions in Joplin were relatively quiescent\")",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#54",
+   "claim": "Lốc bị mưa che: \"rain-wrapped\", khó nhận ra cho tới khi rất gần",
+   "working": "OK",
+   "source": "NWS-SA tr.~(dòng 444); NIST Chương 2",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#55",
+   "claim": "Hướng dẫn trú ẩn chính thức (đọc ở cuối phim): Ở nhà khi có cảnh báo lốc: xuống tầng hầm, phòng an toàn, hoặc một phòng ở giữa nhà, tránh xa cửa sổ. Trong xe là không an toàn",
+   "working": "OK. Trang này không ghi \"lowest floor\"; cụm đó lấy từ #60",
+   "source": "NWS \"What to do During a Tornado\" (weather.gov/safety/tornado-during, mở 2026-11-27, tệp `nguon/nws-tornado-safety.html`)",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#56",
+   "claim": "Ngày trong tuần: 22/5/2011 là Chủ nhật",
+   "working": "OK",
+   "source": "Lịch",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#57",
+   "claim": "Ngưỡng gió phá hủy của cửa hàng hộp: Kết nối mái đủ cho áp lực gió thiết kế theo quy chuẩn, nên khó có thể hỏng ở gió dưới khoảng 115–120 mph (mức gió \"cực hạn\" tương ứng quy chuẩn)",
+   "working": "OK",
+   "source": "NIST Finding 11",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#58",
+   "claim": "Nhà khung thép tiền chế (metal building systems): Vỏ bị hư hại nặng, nhưng khung thép chính không sập",
+   "working": "OK",
+   "source": "NIST Finding 13",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#59",
+   "claim": "Gió vượt mức thiết kế: Phần lớn tòa nhà trong vùng hư hại chịu gió gần bằng hoặc cao hơn mức dự kiến sẽ làm sập hoặc hư nặng công trình thiết kế theo quy chuẩn gió thông thường",
+   "working": "OK",
+   "source": "NIST Finding 8",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "#60",
+   "claim": "Định nghĩa watch/warning và nơi trú (NWS): Tornado Watch: \"Tornadoes are possible in and near the watch area\". Tornado Warning: \"A tornado has been sighted or indicated by weather radar\"; \"Move to an interior room on the lowest floor of a sturdy building. Avoid windows.\"",
+   "working": "OK",
+   "source": "NWS \"Understand Tornado Alerts\" (weather.gov/safety/tornado-ww, mở 2026-11-27, tệp `nguon/nws-tornado-ww.html` / `.txt`)",
+   "checked": "2026-11-27"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {
+   "amb_town": [
+    "quiet small American town on a warm Sunday afternoon, distant light traffic, birds, soft breeze, no voices, no speech, no music",
+    20
+   ],
+   "wind_soft": [
+    "steady soft wind before a storm, gentle gusts through trees, no voices, no speech, no music",
+    20
+   ],
+   "wind_rise": [
+    "storm wind rising steadily from calm to strong gusts, leaves and branches rattling, no voices, no speech, no music",
+    12
+   ],
+   "rain_heavy": [
+    "heavy rain on a roof and street, steady downpour, no voices, no speech, no music",
+    20
+   ],
+   "hail_tick": [
+    "small hail stones bouncing on a car roof and pavement, no voices, no speech, no music",
+    8
+   ],
+   "thunder_far": [
+    "distant rolling thunder, low rumble fading slowly, no voices, no speech, no music",
+    8
+   ],
+   "thunder_close": [
+    "close thunder crack followed by a long deep rumble, no voices, no speech, no music",
+    7
+   ],
+   "tornado_roar": [
+    "large tornado approaching, continuous deep roar like a freight train, heavy wind and debris, no voices, no speech, no music",
+    20
+   ],
+   "glass_break": [
+    "house windows shattering in strong wind, glass falling, no voices, no speech, no music",
+    4
+   ],
+   "metal_scrape": [
+    "sheet metal roof panels bending and scraping in wind, no voices, no speech, no music",
+    5
+   ],
+   "store_hum": [
+    "large empty retail store interior, ventilation hum, fluorescent lights buzz, no voices, no speech, no music",
+    15
+   ],
+   "night_crickets": [
+    "calm summer night after a storm, crickets, light dripping water, no voices, no speech, no music",
+    20
+   ],
+   "bed_open": [
+    "file:library/sfx/tong-hop/bed_open.wav",
+    0
+   ],
+   "bed_tension": [
+    "file:library/sfx/tong-hop/bed_tension.wav",
+    0
+   ],
+   "bed_hit": [
+    "file:library/sfx/tong-hop/bed_hit.wav",
+    0
+   ],
+   "bed_human": [
+    "file:library/sfx/tong-hop/bed_human.wav",
+    0
+   ],
+   "bed_memorial": [
+    "file:library/sfx/tong-hop/bed_memorial.wav",
+    0
+   ],
+   "siren": [
+    "file:library/sfx/tong-hop/siren.wav",
+    0
+   ],
+   "wx_beep": [
+    "file:library/sfx/tong-hop/wx_beep.wav",
+    0
+   ],
+   "power_out_tong": [
+    "file:library/sfx/tong-hop/power_out_tong.wav",
+    0
+   ],
+   "es_whoosh": [
+    "file:library/sfx/tong-hop/es_whoosh_gust.wav",
+    0
+   ],
+   "es_sub": [
+    "file:library/sfx/tong-hop/es_sub_drop.wav",
+    0
+   ],
+   "es_hit": [
+    "file:library/sfx/tong-hop/es_rumble_hit.wav",
+    0
+   ],
+   "es_swipe": [
+    "file:library/sfx/tong-hop/es_swipe.wav",
+    0
+   ]
+  },
+  "events": [
+   [
+    "O1i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "O2",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "O2i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "O1#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "O3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "O4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "O3#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "O4#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "O4i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "O5",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q1",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q1i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q2i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q2#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q3",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q7",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q4i",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q4#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q4i#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q8",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q5",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q6",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q5#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q5i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q5#3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "Q9",
+    "es_sub",
+    0.22
+   ],
+   [
+    "Q9i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "W1",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "W2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "W1#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "W2#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E1",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E1i",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E2",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "E2i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E3i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E4i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E3#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E5",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E4#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E6",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E7",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E8",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E5#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E13",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E13i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E5#3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E9",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E9i",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E9#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E10",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E10i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E14",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E12",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E12i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "E12#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E11",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "E11i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S1",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S2i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S1#2",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S1i",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S3",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S3i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S3#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S3i#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S3#3",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S4",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S5",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S6",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S5#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S7",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S7i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S7#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S7i#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S8",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S8i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S8#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S8i#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S9",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S9i",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S9#2",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S10",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S11",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S12",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S11#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S13",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S13i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S14",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S14i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S22",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S10#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S10i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S15",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S16",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S17",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S15#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S18",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S18i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S18#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S19",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S19i",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S19#2",
+    "es_hit",
+    0.2
+   ],
+   [
+    "S20",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "S21",
+    "es_sub",
+    0.22
+   ],
+   [
+    "S21i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A1",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "A1i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A3i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A4",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A4i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A4#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A4i#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A4#3",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A5",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A5i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A6",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A6i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A6#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A12",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A12i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A7",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A7i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A7#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A7i#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8i#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8#3",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A8i#3",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A9",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A10",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A10i",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A11",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A11i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A11#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "A11i#2",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A11#3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L1",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L2i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "L2#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L3i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "L3#2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "L4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K1",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K1i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "K2",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K3",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K4i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "K6",
+    "es_sub",
+    0.22
+   ],
+   [
+    "K6i",
+    "es_sub",
+    0.22
+   ],
+   [
+    "A11#4",
+    "es_whoosh",
+    0.07,
+    "peak"
+   ],
+   [
+    "K5",
+    "es_swipe",
+    0.12
+   ],
+   [
+    "s:0",
+    "wind_soft",
+    0.45,
+    "onset",
+    "Q1",
+    1.2
+   ],
+   [
+    "O1+10",
+    "thunder_far",
+    0.35
+   ],
+   [
+    "O1i",
+    "tornado_roar",
+    0.22,
+    "onset",
+    "O2",
+    1.0
+   ],
+   [
+    "O3",
+    "metal_scrape",
+    0.3
+   ],
+   [
+    "Q3",
+    "amb_town",
+    0.5,
+    "onset",
+    "Q7",
+    1.2
+   ],
+   [
+    "E1",
+    "wind_soft",
+    0.32,
+    "onset",
+    "S1",
+    1.5
+   ],
+   [
+    "E2+20",
+    "thunder_far",
+    0.45
+   ],
+   [
+    "E4",
+    "wx_beep",
+    0.15
+   ],
+   [
+    "sirens",
+    "siren",
+    0.26
+   ],
+   [
+    "S1",
+    "wind_rise",
+    0.35
+   ],
+   [
+    "S1",
+    "rain_heavy",
+    0.2,
+    "onset",
+    "A1",
+    2.5
+   ],
+   [
+    "S1+75",
+    "thunder_close",
+    0.3
+   ],
+   [
+    "S3",
+    "tornado_roar",
+    0.5,
+    "onset",
+    "S21",
+    2.5
+   ],
+   [
+    "sirens#4",
+    "siren",
+    0.17
+   ],
+   [
+    "S7+20",
+    "glass_break",
+    0.3
+   ],
+   [
+    "S14+15",
+    "hail_tick",
+    0.22
+   ],
+   [
+    "s:352.3",
+    "power_out_tong",
+    0.35
+   ],
+   [
+    "A1",
+    "wind_soft",
+    0.22,
+    "onset",
+    "K1",
+    1.5
+   ],
+   [
+    "s:657.3",
+    "night_crickets",
+    0.3,
+    "onset"
+   ]
+  ],
+  "music": {
+   "parts": [
+    {
+     "clip": "bed_open",
+     "until": "W1+45",
+     "fade_in": 2.0,
+     "fade_out": 1.5
+    },
+    {
+     "clip": "bed_tension",
+     "from": "W1",
+     "until": "S1+30",
+     "fade_in": 1.5,
+     "fade_out": 1.0
+    },
+    {
+     "clip": "bed_hit",
+     "from": "S1",
+     "until": "A1+60",
+     "fade_in": 1.0,
+     "fade_out": 2.0
+    },
+    {
+     "clip": "bed_human",
+     "from": "A1",
+     "until": "L1+60",
+     "fade_in": 2.0,
+     "fade_out": 2.0
+    },
+    {
+     "clip": "bed_memorial",
+     "from": "L1",
+     "fade_in": 2.0,
+     "fade_out": 4.0
+    }
+   ]
+  },
+  "levels": {
+   "sfx_lu": -9,
+   "music_lu": -11
+  }
+ }
+}

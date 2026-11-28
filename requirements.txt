@@ -1,0 +1,14 @@
+numpy
+pillow
+opencv-python
+soundfile
+scipy
+requests
+yt-dlp
+openpyxl
+pytest
+fonttools
+playwright
+google-genai
+anthropic
+elevenlabs

@@ -1,0 +1,14 @@
+#!/bin/bash
+# chay-cuon3.sh [bac] — cuộn v3: render lần lượt các cảnh (1 tiến trình Blender mỗi lúc), log thời gian
+BAC=${1:-chot}
+LOG="<THU_MUC_DU_AN>/studio/out/goha-moi/cuon-thu/render/log-v7-$BAC.txt"
+: > "$LOG"
+for sh in s1 s2 s3b s6 s7; do
+  while true; do
+    used=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits | head -1)
+    [ $((11264 - used)) -ge 2048 ] && break
+    sleep 30
+  done
+  <THU_MUC_TOOLS>/Blender/blender.exe -b --factory-startup --python-exit-code 1 -P "<THU_MUC_DU_AN>/tools/blender/goha-moi/cuon_thu/cuon7.py" -- --shot $sh --bac $BAC --tag _v7 2>&1 | grep "THOI-GIAN\|rror\|CANH-BAO\|Traceback" >> "$LOG"
+done
+echo XONG >> "$LOG"

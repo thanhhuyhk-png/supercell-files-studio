@@ -1,0 +1,5 @@
+for _ in range(3): bam(pg, pg.locator("ytcp-button#next-button")); nghi(2,3)
+bam(pg, pg.locator("tp-yt-paper-radio-button[name=PRIVATE]"))
+print("da chon:", pg.evaluate("[...document.querySelectorAll('tp-yt-paper-radio-button[aria-checked=true]')].map(r=>r.getAttribute('name'))"))
+print("lien ket:", pg.locator("a[href*='youtu.be']").first.get_attribute("href"))
+print(pg.locator("ytcp-video-upload-progress").first.inner_text()[:150])

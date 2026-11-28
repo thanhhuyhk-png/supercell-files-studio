@@ -1,0 +1,24 @@
+# QC Review Report — EP001: Joplin Tornado 2011
+
+**Verdict:** PASS WITH CONDITIONS
+
+---
+
+### Table of Findings
+
+| Severity | Where | Finding | Evidence | Suggested Fix |
+|---|---|---|---|---|
+| 🟡 Major | Thumbnail | Meteorological inaccuracy & AI art style mismatch | The thumbnail depicts a classic, narrow cone/rope funnel tornado in clear daylight air. Historically and scientifically (as stated in the film at `04:03`), the Joplin EF5 was a monstrous, multi-vortex, rain-wrapped wedge up to 1 mile wide wrapped in heavy rain and obscured from view. Furthermore, the thumbnail uses a textured 3D painterly/AI CGI style that creates an expectation of 3D disaster footage, contrasting sharply with the film's flat 2.5D minimalist vector style. Additionally, AI generation flaws appear in the cutaway: the basement stairs terminate into an unbroken timber floor with no opening. | Replace the cone tornado with a wide, rain-wrapped, low-visibility wedge silhouette that matches both historical reality and the narration at `04:03`. Fix the AI stairs glitch in the cutaway so the stairwell visibly opens into the ground floor. |
+| 🟡 Major | Video `10:32`–`10:40` | Visual freeze / empty graphic asset | For 8 consecutive seconds, the screen displays only the label `ICC 500-2023` above an entirely blank, dark grey rectangle with zero animation, icons, or internal text while narration discusses the storm shelter standard update. | Add supporting text, an icon, or standard highlights inside the frame (e.g., "Tornado Wind Load Standard for Shelters") rather than leaving a dead empty container. |
+| 🟡 Major | Title vs. Thumbnail | Semantic contradiction in viewer proposition | The title states *"Nowhere to Hide"*, while the thumbnail prominently depicts a person safely sheltered inside a well-reinforced basement under the headline *"17 MIN WARNING"*. While the film resolves this paradox (82% had no basement), a mobile browsing user receives mixed signals: the visual promises a shelter solution while the text claims nowhere to hide. | Align the thumbnail subtext or framing to emphasize the deficit (e.g., "NO BASEMENT", "82% UNPROTECTED", or keep the paradox intentional but ensure the visual doesn't imply basements were universally available in Joplin). |
+| 🟢 Nit | Video `00:58`–`01:07` | Static visual pacing during pre-storm explanation | The city skyline and cloud graphic remain completely motionless for 9 seconds while three dashed trajectory arrows sit statically on screen before the `NO SCIENTIFIC BASIS` text appears. | Add subtle motion (e.g., drifting clouds, wind particle flow, or sequential pulsing of the deflected trajectory lines) to avoid perceived freeze. |
+| 🟢 Nit | Video `05:25` & `08:09` | Unlabeled map acronyms (`S`, `C`, `F`) | Square marker pins labeled `S`, `C`, and `F` appear along the path without an on-screen legend. A viewer must rely entirely on the narrator saying *"schools, churches, and fire stations"* to decipher the letters. | Add small subtitle labels or a compact legend at the corner of the map (`S = Schools`, `C = Churches`, `F = Fire Stations`). |
+| 🟢 Nit | Video `02:22` & `02:40` | Street name contrast degradation under warning overlay | When the red polygon warning overlays are rendered over Joplin, the street labels (`Schifferdecker Ave`, `20th St`, `Main St`) lose contrast against the dark red fill, making them difficult to read on small screens. | Add a dark halo/stroke behind street label typography or bring road labels to the top layer above the colored warning fill. |
+| 🟢 Nit | Video `06:22`–`06:30` | Low visual activity during critical fatality statement | During the hospital segment, the facade grid remains mostly unchanged for 8 seconds with only minor white specks floating while the narrator notes that lives were lost inside. | Animate interior failure markers or blinking alarm/system offline indicators to maintain visual engagement during key conclusions. |
+
+---
+
+### Things I Could Not Check
+1. **1080p Master Gradient Banding:** Checked on a 480p 15 fps proxy. The deep dark vignettes and fog overlays across night/storm sequences (`01:58`, `04:03`, `11:15`) must be verified on the uncompressed 1080p master export to confirm no 8-bit banding artifacts appear on high-end displays.
+2. **Audio True Peak on Master Uncompressed Stream:** The automatic telemetry reports −14.0 LUFS integrated and −1.65 dBTP true peak, which complies with YouTube broadcast specs. Independent DAW re-metering of the master multi-track WAV/stems was not performed.
+3. **Live YouTube Metadata & Card Implementation:** End screens, info cards, and YouTube studio backend flags (e.g., category confirmation as *Education*) can only be verified once the private draft is populated in YouTube Studio.

@@ -1,0 +1,9474 @@
+{
+ "_doc": "Máy đặt tay cho các cảnh chủ lực; animatic.py đọc và đè lên phần đặt máy tự động. Toạ độ theo khung neo của bộ cảnh: x sang phải khung, y ra xa máy (m). az: góc máy lệch khỏi hướng gốc của bộ cảnh (độ). d, h, lens, fstop: khoảng cách, cao hơn điểm ngắm, ống kính, khẩu độ (null = không nhoè). aim: 'dau' | 'nguc' | 'hong' | 'tay' | 'goc' của vai đầu tiên, hoặc [x, y, z] theo khung neo. ba: 1 = chủ thể ở một phần ba bên trái, -1 = bên phải. cam, nhin: toạ độ thế giới tuyệt đối (góc trên cao). nv: đè vị trí, hướng (0 = nhìn máy, 180 = quay lưng, 90 = quay sang phải khung), tư thế, biểu cảm theo thứ tự vai. dd: số người mỗi phe và vùng đứng [x, y, rộng, sâu]. tien_canh: lớp gần máy (la-dua | co | vai). vong_sang: đèn rọi khoanh vai đầu. bien: biển gỗ thêm. chay: chuyển động máy khi render --chay {kieu: day | keo-lui | lia | lia-sang | cau | vong | tinh, bien, huong, rung (rung tay, m), em (vao-ra | ra | deu), cau (cẩu thêm), den (lia-sang: nv1…)}; xem tools/blender/goha3d/may_chay.py. dien: diễn của từng vai trong nv[i] khi render --chay {khoa: [{t, tu, mat, quay, dai}], nen, tu0, mat0, quay0, di: [t0, t1, m, di|chay, biên độ], lap: [{khop, truc, bien, chu_ky, t0, t1, pha}], song}; dd_dien: đám đông dung | bao | xi-xao | ngu; xem tools/blender/goha3d/dien.py. vat_dien: {ten đạo cụ: {di: [dx, dy, dz] m}} cho đạo cụ bay; roi: người rơi khỏi trực thăng {vat, n, t0, cach, phe}; nen_di: người nền đi thật [{phe, n, vung [x, y, rộng, sâu], huong [..], A, cam}]. nen_di[i].dien: người nền đứng diễn tại chỗ (cổ vũ, vẫy, cười, vỗ tay) thay vì đi, mỗi người lệch nhịp một chút. troi_nhin: [dx, dy, dz] điểm nhìn của cảnh bảng đếm trên trời (mặc định [0, 90, 42]; hạ thấp để thấy người ngước nhìn ở đáy khung). Cảnh cận đạo cụ không người (can-vat, CC/CM): d, h, lens, fstop của may-tay đè lên khung tự động theo cỡ đạo cụ (máy thấp cho thấy người đi phía sau). Lúc chạy --chay, animatic.py in TREN-HINH: tỉ lệ khung có đầu trong hình và chiều cao người (px) của mỗi vai diễn. chay.kieu tinh (cảnh máy đứng): máy chạy chậm có chủ đích, biên độ theo khoảng cách tới chủ thể (người hoặc đạo cụ của cảnh), không theo điểm nhìn; tự chọn đẩy vào (cận, cảm xúc), vòng (từ hai người, cảnh tay) hoặc trôi ngang kèm cẩu (cảnh rộng); bỏ qua bien, nhận loai (day | vong | troi) và toc (hệ số tốc độ). Cảnh tay (nv[0].phan = tay, không đặt d/h/aim): máy ngang đầu, lệch 38 độ khỏi mặt, thấy tay làm việc trước thân và mặt phía trên; ben_tay đổi bên. Cảnh đêm và bão: animatic.py tự đặt trăng thấp sau chủ thể và đèn viền sau lưng từng người (vien_sang). lua_sang: hệ số nhân đèn của mọi đống lửa và đuốc trong cảnh (mặt người sát lửa cháy sáng thì hạ); phoi: bù phơi sáng (stop, âm = tối đi). Cảnh ban ngày tự tắt đèn rọi của trực thăng. hieu_ung: danh sách hiệu ứng hạt của lớp Remotion (studio/src/lop-phu/hieu-ung.tsx), chỉ bật khi lời hoặc hình có lý do: cat (cát tung dưới chân người chạy, người rơi chạm đất, gió trực thăng sát đất), bot (bọt và bụi nước ở mép nước gần máy), khoi (khói và tàn từ lửa trại, đuốc), hoi (hơi nước từ ấm nhôm), mua (mưa xiên và lá bay, bão), dom (đom đóm, bụi sáng, đêm), bui (hạt bụi trong nắng, cảnh ngày rộng); điểm phát lấy từ c###-hieu.json mà animatic.py --chay ghi từng khung. Cảnh đêm: mặt biển có gợn nhỏ để bóng trăng thành vệt lấp lánh.",
+ "1": {
+  "az": 70,
+  "aim": "goc",
+  "d": 1.1,
+  "h": 0.05,
+  "lens": 40,
+  "fstop": 1.4,
+  "ba": -1,
+  "nv": [
+   {
+    "tu_the": "di",
+    "huong": 90,
+    "dien": {
+     "di": [
+      0,
+      1.37,
+      null,
+      "di",
+      16
+     ]
+    }
+   }
+  ],
+  "tien_canh": [
+   {
+    "loai": "co",
+    "t": 0.35,
+    "ben": 1,
+    "rong": 0.25,
+    "to": 0.5
+   }
+  ],
+  "chay": {
+   "kieu": "day",
+   "bien": 0.22
+  },
+  "hieu_ung": [
+   "cat"
+  ]
+ },
+ "2": {
+  "az": -12,
+  "aim": [
+   2,
+   10,
+   7
+  ],
+  "d": 20,
+  "h": -5.5,
+  "lens": 24,
+  "fstop": 8,
+  "ba": 1,
+  "nv": [
+   {
+    "dx": -2,
+    "dy": 2,
+    "huong": 160,
+    "dien": {
+     "di": [
+      0,
+      3.43,
+      null,
+      "chay"
+     ]
+    }
+   }
+  ],
+  "dd": {
+   "nam": 80,
+   "nam_o": [
+    0,
+    7,
+    26,
+    10
+   ]
+  },
+  "tien_canh": [
+   {
+    "loai": "la-dua",
+    "t": 0.08,
+    "ben": -1,
+    "rong": 0.12,
+    "cao": 1.6,
+    "nghieng": 35
+   }
+  ],
+  "chay": {
+   "kieu": "keo-lui",
+   "bien": 0.35,
+   "cau": 0.06
+  },
+  "vat_dien": {
+   "truc-thang": {
+    "di": [
+     -6,
+     2,
+     1.2
+    ]
+   }
+  },
+  "roi": {
+   "vat": "truc-thang",
+   "n": 6,
+   "t0": 0.3,
+   "cach": 0.4,
+   "phe": "nam"
+  },
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "cat",
+   "bui"
+  ]
+ },
+ "5": {
+  "cam": [
+   -380,
+   -300,
+   240
+  ],
+  "nhin": [
+   0,
+   160,
+   -10
+  ],
+  "lens": 35,
+  "fstop": null,
+  "chay": {
+   "kieu": "vong",
+   "bien": 10,
+   "huong": 1
+  },
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "7": {
+  "az": 0,
+  "aim": "nguc",
+  "d": 6.5,
+  "h": 2.2,
+  "lens": 35,
+  "fstop": 2.8,
+  "vong_sang": true,
+  "dd": {
+   "nam": 90,
+   "nam_o": [
+    0,
+    1.5,
+    12,
+    8
+   ]
+  },
+  "chay": {
+   "kieu": "day",
+   "bien": 0.3
+  },
+  "nv": [
+   {
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 0.15,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 14,
+       "chu_ky": 0.5,
+       "t0": 0.45,
+       "t1": 1.47,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "9": {
+  "az": 8,
+  "aim": "dau",
+  "d": 1.7,
+  "h": 0.15,
+  "lens": 50,
+  "fstop": 2.0,
+  "ba": 1,
+  "nv": [
+   {
+    "dx": -0.4,
+    "dy": 0,
+    "huong": 165,
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "dau": [
+         -8,
+         0,
+         12
+        ],
+        "lung": [
+         -4,
+         0,
+         0
+        ]
+       },
+       "dai": 0.5
+      }
+     ]
+    }
+   },
+   {
+    "dx": 3.2,
+    "dy": 9,
+    "huong": 180,
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         35
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 2.7,
+       "tu": "dung",
+       "dai": 0.4
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia-sang",
+   "den": "nv1",
+   "bien": 0.85
+  },
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "10": {
+  "az": -15,
+  "aim": "dau",
+  "d": 1.25,
+  "h": -0.45,
+  "lens": 45,
+  "fstop": 1.8,
+  "ba": 1,
+  "chay": {
+   "kieu": "day",
+   "bien": 0.18
+  },
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "dau": [
+       -12,
+       0,
+       0
+      ]
+     },
+     "mat0": "determined",
+     "khoa": [
+      {
+       "t": 0.45,
+       "tu": "ngoc-len",
+       "mat": "shock",
+       "dai": 0.35
+      },
+      {
+       "t": 2.3,
+       "mat": "worried",
+       "tu": {
+        "dau": [
+         14,
+         0,
+         -6
+        ]
+       },
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "11": {
+  "az": 25,
+  "aim": [
+   0,
+   0,
+   0.25
+  ],
+  "d": 1.5,
+  "h": 0.55,
+  "lens": 50,
+  "fstop": 2.0,
+  "ba": -1,
+  "nv": [
+   {
+    "dx": 2.4,
+    "dy": 8,
+    "huong": 180,
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.1,
+       "tu": {
+        "vai.R": [
+         -40,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -95,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.5,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -30
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 3.6,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -30
+        ],
+        "vai.L": [
+         -20,
+         -10,
+         0
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 4.6,
+       "tu": "dung",
+       "dai": 0.6
+      },
+      {
+       "t": 5.4,
+       "mat": "worried"
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.3,
+   "huong": -1
+  }
+ },
+ "13": {
+  "az": 28,
+  "aim": "nguc",
+  "d": 2.4,
+  "h": 0.1,
+  "lens": 40,
+  "fstop": 2.2,
+  "ba": 1,
+  "tien_canh": [
+   {
+    "loai": "co",
+    "t": 0.25,
+    "ben": -1,
+    "rong": 0.3,
+    "to": 0.9
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "nv": [
+   {
+    "dien": {
+     "mat0": "laugh",
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.24,
+       "t0": 0,
+       "t1": 1.8,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.24,
+       "t0": 0,
+       "t1": 1.8,
+       "pha": 0.6
+      }
+     ],
+     "khoa": [
+      {
+       "t": 0.9,
+       "tu": {
+        "vai.R": [
+         -20,
+         100,
+         0
+        ],
+        "khuyu.R": [
+         -5,
+         0,
+         0
+        ],
+        "lung": [
+         8,
+         0,
+         -10
+        ],
+        "dau": [
+         6,
+         0,
+         -24
+        ]
+       },
+       "dai": 0.25
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "18": {
+  "cam": [
+   -34,
+   -62,
+   38
+  ],
+  "nhin": [
+   6,
+   12,
+   0
+  ],
+  "lens": 28,
+  "fstop": null,
+  "dd": {
+   "nam": 0,
+   "nu": 0
+  },
+  "chay": {
+   "kieu": "vong",
+   "bien": 8,
+   "huong": -1
+  },
+  "dd_dien": "ngu",
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "24": {
+  "az": 20,
+  "aim": "goc",
+  "d": 10,
+  "h": 6,
+  "lens": 30,
+  "fstop": 5.6,
+  "nv": [
+   {
+    "dx": -2.4,
+    "dy": 1,
+    "dien": {
+     "di": [
+      0,
+      4.23,
+      null,
+      "di",
+      14
+     ]
+    }
+   },
+   {
+    "dx": 0.2,
+    "dy": 2.5,
+    "dien": {
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 15,
+       "chu_ky": 0.7,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dx": 2.6,
+    "dy": 1.5,
+    "dien": {
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 2.4,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.45,
+       "t0": 0,
+       "t1": 2.4,
+       "pha": 0
+      }
+     ],
+     "khoa": [
+      {
+       "t": 2.5,
+       "tu": "dung",
+       "mat": "smile",
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.35
+  },
+  "hieu_ung": [
+   "khoi",
+   "bui"
+  ]
+ },
+ "28": {
+  "az": 0,
+  "aim": [
+   5,
+   34,
+   18
+  ],
+  "d": 32,
+  "h": -15,
+  "lens": 24,
+  "fstop": null,
+  "nv": [
+   {
+    "dx": 1.5,
+    "dy": 6,
+    "huong": 170,
+    "dien": {
+     "tu0": "dung",
+     "mat0": "worried",
+     "khoa": [
+      {
+       "t": 0.35,
+       "tu": "ban-phao",
+       "mat": "shock",
+       "dai": 0.2
+      },
+      {
+       "t": 1.3,
+       "tu": {
+        "dau": [
+         34,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.2,
+       "tu": {
+        "dau": [
+         22,
+         0,
+         0
+        ],
+        "lung": [
+         6,
+         0,
+         0
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.5
+      },
+      {
+       "t": 2.9,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         8
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "cau",
+   "bien": 0.25
+  },
+  "vat_dien": {
+   "truc-thang": {
+    "di": [
+     2,
+     6,
+     -1.5
+    ]
+   }
+  },
+  "hieu_ung": [
+   "cat",
+   "dom"
+  ]
+ },
+ "45": {
+  "az": -10,
+  "aim": "dau",
+  "d": 2.0,
+  "h": 0.05,
+  "lens": 50,
+  "fstop": 2.0,
+  "ba": -1,
+  "nv": [
+   {
+    "huong": 160,
+    "dien": {
+     "quay0": -120,
+     "mat0": "worried",
+     "khoa": [
+      {
+       "t": 0.7,
+       "mat": "tender"
+      },
+      {
+       "t": 1.0,
+       "quay": 0,
+       "dai": 0.9
+      }
+     ]
+    }
+   }
+  ],
+  "tien_canh": [
+   {
+    "loai": "la-dua",
+    "t": 0.1,
+    "ben": 1,
+    "rong": 0.14,
+    "cao": 0.9,
+    "nghieng": 15
+   }
+  ],
+  "chay": {
+   "kieu": "day",
+   "bien": 0.12
+  }
+ },
+ "98": {
+  "az": 72,
+  "aim": "nguc",
+  "d": 5.5,
+  "h": 0.5,
+  "lens": 35,
+  "fstop": 2.8,
+  "ba": 1,
+  "nv": [
+   {
+    "huong": 90,
+    "tu_the": "dung",
+    "dien": {
+     "nen": "dung",
+     "mat0": "worried",
+     "tu0": {
+      "dau": [
+       -12,
+       0,
+       0
+      ]
+     },
+     "di": [
+      0,
+      7.06,
+      null,
+      "di",
+      12
+     ]
+    }
+   },
+   {
+    "dx": -2.5,
+    "dy": 7,
+    "huong": 60,
+    "dien": {
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 0.6,
+       "t0": 0.3,
+       "t1": 2.5,
+       "pha": 0
+      }
+     ],
+     "khoa": [
+      {
+       "t": 3.0,
+       "tu": "om",
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "dd": {
+   "nam": 30,
+   "nam_o": [
+    -4,
+    8,
+    6,
+    4
+   ]
+  },
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.67,
+   "huong": 1,
+   "em": "deu"
+  },
+  "dd_dien": "xi-xao",
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "117": {
+  "az": 20,
+  "aim": "nguc",
+  "d": 2.8,
+  "h": 0.2,
+  "lens": 40,
+  "fstop": 2.4,
+  "ba": 0,
+  "nv": [
+   {
+    "dx": 0.5,
+    "dy": 0,
+    "huong": -40,
+    "dien": {
+     "nen": "dung",
+     "tu0": "buoc-nut",
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 2.3,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 2.3,
+       "pha": 3.14
+      }
+     ],
+     "khoa": [
+      {
+       "t": 2.4,
+       "tu": "dung",
+       "mat": "smile",
+       "dai": 0.4
+      },
+      {
+       "t": 2.7,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         25
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   },
+   {
+    "dx": -0.7,
+    "dy": 0.6,
+    "huong": 30,
+    "dien": {
+     "khoa": [
+      {
+       "t": 3.0,
+       "mat": "determined",
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 3.35,
+       "tu": {
+        "dau": [
+         2,
+         0,
+         0
+        ]
+       },
+       "dai": 0.25
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "vong",
+   "bien": 14,
+   "huong": 1
+  }
+ },
+ "129": {
+  "az": -8,
+  "aim": [
+   0,
+   12,
+   1.2
+  ],
+  "d": 16,
+  "h": 1.6,
+  "lens": 28,
+  "fstop": 5.6,
+  "dd": {
+   "nam": 40,
+   "nu": 40,
+   "nam_o": [
+    -1.8,
+    14,
+    3,
+    22
+   ],
+   "nu_o": [
+    1.8,
+    16,
+    3,
+    22
+   ]
+  },
+  "chay": {
+   "kieu": "day",
+   "bien": 0.12
+  },
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 8,
+    "vung": [
+     0,
+     9,
+     2.4,
+     6
+    ],
+    "huong": [
+     0,
+     180
+    ],
+    "cam": 0.5
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "130": {
+  "az": -14,
+  "aim": [
+   0,
+   9,
+   1.0
+  ],
+  "d": 13,
+  "h": 3.2,
+  "lens": 28,
+  "fstop": 5.6,
+  "dd": {
+   "nam": 20,
+   "nu": 20,
+   "nam_o": [
+    -1.4,
+    9,
+    2.5,
+    14
+   ],
+   "nu_o": [
+    1.4,
+    11,
+    2.5,
+    14
+   ]
+  },
+  "chay": {
+   "kieu": "keo-lui",
+   "bien": 0.3,
+   "rung": 0.12
+  },
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "137": {
+  "az": 22,
+  "aim": "nguc",
+  "d": 6,
+  "h": 0.8,
+  "lens": 32,
+  "fstop": 3.2,
+  "ba": 1,
+  "nv": [
+   {
+    "dx": -0.7,
+    "dy": 0,
+    "huong": 40,
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.9,
+       "tu": {
+        "lung": [
+         -10,
+         0,
+         0
+        ],
+        "vai.L": [
+         -70,
+         -4,
+         0
+        ],
+        "vai.R": [
+         -70,
+         4,
+         0
+        ],
+        "khuyu.L": [
+         -20,
+         0,
+         14
+        ],
+        "khuyu.R": [
+         -20,
+         0,
+         -14
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 2.4,
+       "tu": "chi-tay",
+       "dai": 0.25
+      }
+     ]
+    }
+   },
+   {
+    "dx": 0.4,
+    "dy": 0.3,
+    "huong": -40,
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.3,
+       "tu": "cam-vat",
+       "mat": "determined",
+       "dai": 0.3
+      }
+     ]
+    }
+   },
+   {
+    "dx": 2.6,
+    "dy": 3.5,
+    "huong": 180,
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.35,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.35,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3
+      }
+     ]
+    }
+   },
+   {
+    "dx": 3.6,
+    "dy": 3.8,
+    "huong": 180,
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.35,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.35,
+       "t0": 0,
+       "t1": 99,
+       "pha": 4
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "day",
+   "bien": 0.18,
+   "rung": 0.06
+  },
+  "hieu_ung": [
+   "khoi",
+   "mua"
+  ]
+ },
+ "141": {
+  "az": -28,
+  "aim": "nguc",
+  "d": 5.5,
+  "h": 0.6,
+  "lens": 35,
+  "fstop": 3.2,
+  "nv": [
+   {
+    "dx": 1.0,
+    "dy": 0,
+    "huong": -60,
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.4
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.4
+      }
+     ]
+    }
+   },
+   {
+    "dx": 0.0,
+    "dy": 1.4,
+    "huong": -50,
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.9
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1.3
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1.3
+      }
+     ]
+    }
+   },
+   {
+    "dx": -1.2,
+    "dy": 2.6,
+    "huong": -40,
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1.8
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2.2
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2.2
+      }
+     ],
+     "khoa": [
+      {
+       "t": 2.0,
+       "mat": "determined"
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.25,
+   "rung": 0.05
+  },
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "147": {
+  "az": 0,
+  "aim": [
+   0,
+   0,
+   0.9
+  ],
+  "d": 5.5,
+  "h": 2.6,
+  "lens": 40,
+  "fstop": 2.8,
+  "nv": [
+   {
+    "dx": -1.5,
+    "dy": 0,
+    "huong": 90,
+    "dien": {
+     "mat0": "determined",
+     "di": [
+      0.3,
+      3.0,
+      1.05,
+      "di",
+      14
+     ],
+     "khoa": [
+      {
+       "t": 3.4,
+       "tu": "ngon-cai",
+       "dai": 0.35
+      },
+      {
+       "t": 4.2,
+       "mat": "tender"
+      },
+      {
+       "t": 4.4,
+       "tu": "dung",
+       "dai": 0.5
+      },
+      {
+       "t": 5.2,
+       "tu": "dua-tay",
+       "dai": 0.6
+      },
+      {
+       "t": 7.0,
+       "mat": "smile"
+      },
+      {
+       "t": 8.8,
+       "tu": {
+        "vai.R": [
+         -58,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -12,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         0,
+         -35
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 10.0,
+       "mat": "laugh"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 7,
+       "chu_ky": 1.6,
+       "t0": 7.0,
+       "t1": 11.04,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dx": 1.5,
+    "dy": 0,
+    "huong": -90,
+    "dien": {
+     "nen": "dung",
+     "mat0": "tender",
+     "di": [
+      0.3,
+      3.0,
+      1.05,
+      "di",
+      14
+     ],
+     "khoa": [
+      {
+       "t": 3.6,
+       "mat": "determined",
+       "tu": {
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 4.5,
+       "mat": "smile",
+       "tu": "dung",
+       "dai": 0.4
+      },
+      {
+       "t": 5.8,
+       "tu": {
+        "vai.L": [
+         -58,
+         -4,
+         0
+        ],
+        "khuyu.L": [
+         -12,
+         0,
+         0
+        ]
+       },
+       "dai": 0.7
+      },
+      {
+       "t": 7.5,
+       "mat": "laugh"
+      },
+      {
+       "t": 9.1,
+       "tu": {
+        "vai.L": [
+         -58,
+         -4,
+         0
+        ],
+        "khuyu.L": [
+         -12,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         0,
+         35
+        ]
+       },
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 7,
+       "chu_ky": 1.6,
+       "t0": 7.0,
+       "t1": 11.04,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "vong",
+   "bien": 30,
+   "huong": 1,
+   "em": "deu"
+  },
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "151": {
+  "az": 0,
+  "aim": [
+   0,
+   6,
+   0.8
+  ],
+  "d": 11,
+  "h": 2.4,
+  "lens": 28,
+  "fstop": 4.0,
+  "bien": [
+   {
+    "chu": "ĐẢO NAM",
+    "dx": -2.2,
+    "dy": -1
+   },
+   {
+    "chu": "ĐẢO NỮ",
+    "dx": 2.2,
+    "dy": 30
+   }
+  ],
+  "chay": {
+   "kieu": "keo-lui",
+   "bien": 0.5,
+   "cau": 0.12,
+   "em": "deu"
+  },
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     16,
+     2.2,
+     8
+    ],
+    "huong": [
+     180
+    ],
+    "cam": 0.4
+   },
+   {
+    "phe": "ca",
+    "n": 4,
+    "vung": [
+     0,
+     40,
+     2.2,
+     16
+    ],
+    "huong": [
+     0
+    ],
+    "cam": 0.4
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "88": {
+  "az": 10,
+  "aim": "tay",
+  "d": 1.8,
+  "h": 0.5,
+  "lens": 45,
+  "fstop": 2.2,
+  "nv": [
+   {
+    "tu_the": "cam-vat",
+    "huong": 0,
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "vai.L": [
+         -48,
+         -4,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.6,
+       "tu": {
+        "vai.L": [
+         -28,
+         -4,
+         0
+        ],
+        "vai.R": [
+         -48,
+         4,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "day",
+   "bien": 0.15
+  },
+  "hieu_ung": [
+   "bot",
+   "dom"
+  ]
+ },
+ "3": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 6,
+    "vung": [
+     0,
+     -3,
+     7,
+     3
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.1,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 14,
+       "chu_ky": 0.4,
+       "t0": 0.3,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "bui"
+  ]
+ },
+ "4": {
+  "nen_di": [
+   {
+    "phe": "nu",
+    "n": 6,
+    "vung": [
+     0,
+     -3,
+     7,
+     3
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.1,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 14,
+       "chu_ky": 0.4,
+       "t0": 0.3,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "bui"
+  ]
+ },
+ "8": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     -2,
+     7,
+     5,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     2.5,
+     7,
+     3,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "vai.R": [
+         -160,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -8,
+         0,
+         0
+        ],
+        "dau": [
+         26,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "12": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 6,
+    "vung": [
+     -2,
+     1,
+     9,
+     3
+    ],
+    "huong": [
+     0,
+     30,
+     -30
+    ],
+    "dien": {
+     "nen": "cuoi",
+     "mat0": "laugh",
+     "khoa": [
+      {
+       "t": 4.2,
+       "tu": "ngon-cai",
+       "mat": "determined",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 0.6,
+       "t1": 4.1,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 0.6,
+       "t1": 4.1,
+       "pha": 0.6
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 4.4,
+       "t1": 9,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     3,
+     5,
+     8,
+     3
+    ],
+    "huong": [
+     0,
+     180
+    ]
+   }
+  ],
+  "d": 8,
+  "h": 1.2,
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "14": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": {
+        "lung": [
+         -20,
+         0,
+         0
+        ],
+        "dau": [
+         -12,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.3,
+       "tu": {
+        "lung": [
+         -6,
+         0,
+         0
+        ],
+        "dau": [
+         6,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 2.5,
+       "tu": {
+        "lung": [
+         -20,
+         0,
+         0
+        ],
+        "dau": [
+         -12,
+         0,
+         0
+        ]
+       },
+       "mat": "determined",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 18,
+       "chu_ky": 0.45,
+       "t0": 0.3,
+       "t1": 1.2,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 18,
+       "chu_ky": 0.45,
+       "t0": 2.6,
+       "t1": 3.2,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi"
+  ]
+ },
+ "15": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.0,
+       "mat": "laugh"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 5,
+       "chu_ky": 1.2,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 1.0,
+       "t1": 2.0,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 1.0,
+       "t1": 2.0,
+       "pha": 0.6
+      }
+     ]
+    }
+   }
+  ],
+  "phoi": -0.7,
+  "lua_sang": 0.45,
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "16": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 6,
+    "vung": [
+     -3,
+     2,
+     7,
+     3
+    ],
+    "huong": [
+     0,
+     40,
+     -40
+    ],
+    "dien": {
+     "nen": "cuoi",
+     "khoa": [
+      {
+       "t": 1.8,
+       "mat": "laugh"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 0,
+       "t1": 3.4,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 0,
+       "t1": 3.4,
+       "pha": 0.6
+      },
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 6,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.2,
+  "hieu_ung": [
+   "khoi",
+   "hoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "17": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": "dua-tay",
+       "mat": "laugh",
+       "dai": 0.3
+      },
+      {
+       "t": 1.3,
+       "tu": "cam-vat",
+       "dai": 0.35
+      },
+      {
+       "t": 1.9,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         25
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.4,
+       "tu": "dua-tay",
+       "mat": "smile",
+       "dai": 0.3
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": "cui",
+       "dai": 0.4
+      },
+      {
+       "t": 1.5,
+       "tu": {
+        "lung": [
+         -10,
+         0,
+         0
+        ],
+        "vai.R": [
+         -40,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -50,
+         0,
+         0
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.4
+      },
+      {
+       "t": 2.6,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "d": 3.4,
+  "h": 0.3,
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "19": {
+  "nv": [
+   {
+    "dien": {
+     "di": [
+      0,
+      2.6,
+      null,
+      "di",
+      14
+     ],
+     "khoa": [
+      {
+       "t": 1.0,
+       "mat": "laugh"
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     4,
+     5,
+     8,
+     4
+    ],
+    "huong": [
+     0,
+     180
+    ],
+    "cam": 1.0
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "khoi",
+   "bui"
+  ]
+ },
+ "20": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.08,
+       "tu": {
+        "khuyu.L": [
+         -62,
+         0,
+         26
+        ],
+        "khuyu.R": [
+         -62,
+         0,
+         -26
+        ]
+       },
+       "dai": 0.08
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.16,
+       "t0": 0.15,
+       "t1": 0.7,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.16,
+       "t0": 0.15,
+       "t1": 0.7,
+       "pha": 1.0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "23": {
+  "nen_di": [
+   {
+    "phe": "nu",
+    "n": 2,
+    "vung": [
+     0,
+     2.8,
+     2.5,
+     0.8
+    ],
+    "huong": [
+     0,
+     180
+    ],
+    "dien": {
+     "nen": "cui",
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 2,
+       "bien": 18,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "nu",
+    "n": 4,
+    "vung": [
+     0,
+     8,
+     14,
+     4
+    ],
+    "huong": [
+     0,
+     180
+    ]
+   }
+  ],
+  "d": 7,
+  "h": 1.2,
+  "hieu_ung": [
+   "hoi",
+   "bot",
+   "bui"
+  ]
+ },
+ "25": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         22
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.4,
+       "tu": {
+        "lung": [
+         -6,
+         0,
+         0
+        ],
+        "dau": [
+         -12,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 2.1,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         -15
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "26": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ },
+ "27": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     8,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ },
+ "29": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 4,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         32,
+         0,
+         0
+        ]
+       },
+       "mat": "shock",
+       "dai": 0.15
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "31": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "mat": "worried"
+      },
+      {
+       "t": 2.6,
+       "tu": {
+        "lung": [
+         -8,
+         0,
+         0
+        ],
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 1.0,
+       "t0": 0,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 16,
+       "chu_ky": 1.0,
+       "t0": 0,
+       "t1": 2.5,
+       "pha": 0.3
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 16,
+       "chu_ky": 1.0,
+       "t0": 0,
+       "t1": 2.5,
+       "pha": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "32": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": {
+        "vai.L": [
+         0,
+         -85,
+         0
+        ],
+        "vai.R": [
+         0,
+         85,
+         0
+        ],
+        "khuyu.L": [
+         0,
+         -100,
+         0
+        ],
+        "khuyu.R": [
+         0,
+         100,
+         0
+        ],
+        "lung": [
+         6,
+         0,
+         0
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.25
+      },
+      {
+       "t": 1.2,
+       "quay": 25,
+       "dai": 0.4
+      },
+      {
+       "t": 1.9,
+       "quay": -10,
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 5,
+       "chu_ky": 0.8,
+       "t0": 0.5,
+       "t1": 2.2,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "36": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     5,
+     6,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 10
+   }
+  ]
+ },
+ "40": {
+  "nv": [
+   {
+    "dien": {
+     "mat0": "smile",
+     "khoa": [
+      {
+       "t": 0.1,
+       "tu": {
+        "vai.R": [
+         -20,
+         140,
+         0
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         -10,
+         0
+        ]
+       },
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.25,
+       "t0": 0.3,
+       "t1": 1.2,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "41": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.05,
+       "tu": {
+        "vai.R": [
+         -40,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -120,
+         0,
+         -30
+        ],
+        "lung": [
+         8,
+         0,
+         0
+        ]
+       },
+       "dai": 0.1
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 9,
+       "chu_ky": 0.25,
+       "t0": 0.15,
+       "t1": 0.86,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "42": {
+  "nv": [
+   {
+    "dien": {
+     "mat0": "laugh",
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 18,
+       "chu_ky": 0.35,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 6,
+    "vung": [
+     0,
+     0,
+     10,
+     3
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "nen": "ban-phao",
+     "mat0": "laugh",
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 20,
+       "chu_ky": 0.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "43": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         0
+        ],
+        "lung": [
+         6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.1,
+       "tu": "ban-phao",
+       "mat": "laugh",
+       "dai": 0.2
+      },
+      {
+       "t": 3.0,
+       "mat": "determined"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 10,
+       "chu_ky": 0.4,
+       "t0": 1.4,
+       "t1": 3.0,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.7,
+       "tu": {
+        "vai.L": [
+         -70,
+         -40,
+         0
+        ],
+        "khuyu.L": [
+         -20,
+         0,
+         0
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.3
+      },
+      {
+       "t": 2.0,
+       "tu": "ban-phao",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 0.35,
+       "t0": 0.9,
+       "t1": 1.8,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.4,
+       "t0": 2.3,
+       "t1": 4.0,
+       "pha": 1
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 20,
+       "chu_ky": 0.4,
+       "t0": 2.3,
+       "t1": 4.0,
+       "pha": 2
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 5,
+    "vung": [
+     0,
+     5,
+     9,
+     3
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.2,
+       "tu": "ban-phao",
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.4,
+       "t0": 1.4,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 20,
+       "chu_ky": 0.4,
+       "t0": 1.4,
+       "t1": 99,
+       "pha": 1
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "44": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "vai.R": [
+         -86,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -2,
+         0,
+         0
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 1.4,
+       "tu": {
+        "vai.R": [
+         -80,
+         14,
+         0
+        ],
+        "khuyu.R": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.6,
+       "t0": 0.6,
+       "t1": 2.4,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "46": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "lung": [
+       -25,
+       0,
+       0
+      ],
+      "dau": [
+       -20,
+       0,
+       0
+      ]
+     },
+     "mat0": "tender",
+     "khoa": [
+      {
+       "t": 0.35,
+       "tu": "ngoc-len",
+       "mat": "shock",
+       "dai": 0.15
+      },
+      {
+       "t": 1.8,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         35
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         35
+        ],
+        "lung": [
+         0,
+         0,
+         8
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 4.1,
+       "tu": {
+        "vai.R": [
+         -20,
+         140,
+         0
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         -10,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.25,
+       "t0": 4.3,
+       "t1": 5.0,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "47": {
+  "d": 1.6,
+  "lens": 22,
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     0,
+     7,
+     5,
+     2
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "nen": "cui",
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": "dung",
+       "mat": "worried",
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 0.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "48": {
+  "vat_dien": {
+   "phao-do": {
+    "di": [
+     2,
+     6,
+     30
+    ]
+   }
+  },
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     -4,
+     3,
+     10,
+     3
+    ],
+    "huong": [
+     0,
+     180
+    ],
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": "ban-phao",
+       "mat": "determined",
+       "dai": 0.2
+      },
+      {
+       "t": 1.6,
+       "tu": "dung",
+       "mat": "worried",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 1.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     3,
+     6,
+     8,
+     3
+    ],
+    "huong": [
+     0,
+     180
+    ]
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "49": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 5,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 2.5,
+       "tu": "dung",
+       "dai": 0.5
+      },
+      {
+       "t": 3.6,
+       "tu": {
+        "vai.L": [
+         0,
+         -30,
+         0
+        ],
+        "vai.R": [
+         0,
+         30,
+         0
+        ],
+        "khuyu.L": [
+         -90,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -90,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 4.6,
+       "tu": "dung",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "50": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         12,
+         0,
+         0
+        ],
+        "lung": [
+         8,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.4
+      },
+      {
+       "t": 1.2,
+       "tu": "chi-tay",
+       "dai": 0.25
+      },
+      {
+       "t": 2.4,
+       "tu": "ngon-cai",
+       "mat": "laugh",
+       "dai": 0.3
+      },
+      {
+       "t": 3.4,
+       "quay": 30,
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 12,
+       "chu_ky": 0.6,
+       "t0": 1.4,
+       "t1": 2.4,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.6,
+       "t0": 1.4,
+       "t1": 2.4,
+       "pha": 1.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "51": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "mat": "smile"
+      },
+      {
+       "t": 2.4,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         15
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 2.3,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 2.3,
+       "pha": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "hoi"
+  ]
+ },
+ "52": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.7,
+       "tu": {
+        "khuyu.R": [
+         -70,
+         0,
+         -30
+        ]
+       },
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 1.6,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -10,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 1.6,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 6,
+       "chu_ky": 0.8,
+       "t0": 1.9,
+       "t1": 3.2,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "53": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.3,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -30
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.3
+      },
+      {
+       "t": 3.5,
+       "tu": "dung",
+       "mat": "tender",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.45,
+       "t0": 0.6,
+       "t1": 2.2,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -10,
+       "chu_ky": 0.45,
+       "t0": 0.6,
+       "t1": 2.2,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "tu0": "dung",
+     "mat0": "smile",
+     "khoa": [
+      {
+       "t": 2.0,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.2
+      },
+      {
+       "t": 3.2,
+       "tu": "dung",
+       "quay": -25,
+       "dai": 0.5
+      },
+      {
+       "t": 4.2,
+       "tu": {
+        "dau": [
+         8,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 20,
+       "chu_ky": 0.3,
+       "t0": 2.2,
+       "t1": 3.0,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 0,
+       "t1": 1.9,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "54": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         10
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.8,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         -6
+        ],
+        "vai.R": [
+         -30,
+         40,
+         0
+        ],
+        "khuyu.R": [
+         -110,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.42,
+       "t0": 2.2,
+       "t1": 3.0,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "55": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.6,
+       "tu": {
+        "vai.L": [
+         -60,
+         -10,
+         -20
+        ],
+        "vai.R": [
+         -60,
+         10,
+         20
+        ],
+        "khuyu.L": [
+         -70,
+         0,
+         20
+        ],
+        "khuyu.R": [
+         -70,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 1.4,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": -4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 2,
+       "chu_ky": 0.09,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": {
+        "vai.L": [
+         -60,
+         -10,
+         -20
+        ],
+        "vai.R": [
+         -60,
+         10,
+         20
+        ],
+        "khuyu.L": [
+         -70,
+         0,
+         20
+        ],
+        "khuyu.R": [
+         -70,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 2.0,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": -4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 2,
+       "chu_ky": 0.09,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "vai.L": [
+         -60,
+         -10,
+         -20
+        ],
+        "vai.R": [
+         -60,
+         10,
+         20
+        ],
+        "khuyu.L": [
+         -70,
+         0,
+         20
+        ],
+        "khuyu.R": [
+         -70,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 2.4,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": -4,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 2,
+       "chu_ky": 0.09,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "56": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": "dung",
+     "mat0": "determined",
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": "vay",
+       "dai": 0.25
+      },
+      {
+       "t": 1.0,
+       "tu": "chi-tay",
+       "dai": 0.2
+      },
+      {
+       "t": 2.3,
+       "tu": {
+        "lung": [
+         16,
+         0,
+         0
+        ],
+        "vai.L": [
+         -20,
+         -90,
+         0
+        ],
+        "vai.R": [
+         -20,
+         90,
+         0
+        ],
+        "dau": [
+         14,
+         0,
+         0
+        ]
+       },
+       "mat": "shock",
+       "dai": 0.15
+      },
+      {
+       "t": 3.2,
+       "tu": "ngoi",
+       "dai": 0.12
+      },
+      {
+       "t": 4.8,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 22,
+       "chu_ky": 0.3,
+       "t0": 2.5,
+       "t1": 3.2,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 22,
+       "chu_ky": 0.3,
+       "t0": 2.5,
+       "t1": 3.2,
+       "pha": 1.5
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 14,
+       "chu_ky": 0.42,
+       "t0": 5.0,
+       "t1": 6.0,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 6.0,
+       "t1": 6.8,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "57": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.4,
+       "tu": {
+        "dau": [
+         -8,
+         0,
+         -20
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 2.8,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 0.42,
+       "t0": 0.3,
+       "t1": 1.0,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.9,
+       "t0": 3.0,
+       "t1": 4.1,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "58": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         18,
+         0,
+         15
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.1,
+       "mat": "worried"
+      },
+      {
+       "t": 1.5,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         5
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "59": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ },
+ "60": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.25,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "dai": 0.12
+      },
+      {
+       "t": 0.55,
+       "tu": {
+        "dau": [
+         4,
+         0,
+         0
+        ]
+       },
+       "dai": 0.15
+      },
+      {
+       "t": 0.85,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.12
+      },
+      {
+       "t": 1.15,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.2
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "61": {
+  "nv": [
+   {
+    "dien": {
+     "di": [
+      0,
+      1.67,
+      null,
+      "di",
+      14
+     ]
+    }
+   }
+  ]
+ },
+ "62": {
+  "nv": [
+   {
+    "dien": {
+     "mat0": "determined",
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": {
+        "lung": [
+         -25,
+         0,
+         0
+        ],
+        "dau": [
+         16,
+         0,
+         0
+        ],
+        "vai.L": [
+         -60,
+         -30,
+         0
+        ],
+        "vai.R": [
+         -60,
+         30,
+         0
+        ]
+       },
+       "mat": "shock",
+       "dai": 0.12
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 12,
+       "chu_ky": 0.3,
+       "t0": 0.4,
+       "t1": 1.57,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 12,
+       "chu_ky": 0.3,
+       "t0": 0.4,
+       "t1": 1.57,
+       "pha": 1.2
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi"
+  ]
+ },
+ "63": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ },
+ "64": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.5,
+       "tu": {
+        "lung": [
+         -14,
+         0,
+         0
+        ],
+        "dau": [
+         -16,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      },
+      {
+       "t": 3.3,
+       "tu": {
+        "vai.R": [
+         -20,
+         140,
+         0
+        ],
+        "khuyu.R": [
+         -110,
+         0,
+         0
+        ],
+        "lung": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 4.6,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         -25
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 1.6,
+       "t0": 0,
+       "t1": 1.4,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 0.4,
+       "t0": 3.5,
+       "t1": 4.4,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "tu0": {
+      "vai.L": [
+       30,
+       -6,
+       0
+      ],
+      "vai.R": [
+       30,
+       6,
+       0
+      ],
+      "khuyu.L": [
+       -30,
+       0,
+       0
+      ],
+      "khuyu.R": [
+       -30,
+       0,
+       0
+      ]
+     },
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": {
+        "vai.L": [
+         30,
+         -6,
+         0
+        ],
+        "vai.R": [
+         30,
+         6,
+         0
+        ],
+        "khuyu.L": [
+         -30,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ],
+        "dau": [
+         -12,
+         0,
+         -15
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 2.0,
+       "tu": {
+        "vai.L": [
+         30,
+         -6,
+         0
+        ],
+        "vai.R": [
+         30,
+         6,
+         0
+        ],
+        "khuyu.L": [
+         -30,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ],
+        "lung": [
+         -4,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "vai.L": [
+         30,
+         -6,
+         0
+        ],
+        "vai.R": [
+         30,
+         6,
+         0
+        ],
+        "khuyu.L": [
+         -30,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         0,
+         10
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 4.6,
+       "tu": {
+        "vai.L": [
+         30,
+         -6,
+         0
+        ],
+        "vai.R": [
+         30,
+         6,
+         0
+        ],
+        "khuyu.L": [
+         -30,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ],
+        "dau": [
+         -8,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "65": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.5
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.6,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1.5
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.7,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2.5
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 1,
+       "bien": 4,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "66": {
+  "az": 0,
+  "vat_dien": {
+   "ga": {
+    "di": [
+     2,
+     0,
+     0
+    ]
+   }
+  },
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 2,
+    "vung": [
+     0,
+     6,
+     8,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "67": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         -18,
+         0,
+         10
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 1.2,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         -6
+        ],
+        "lung": [
+         -5,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      },
+      {
+       "t": 1.8,
+       "mat": "tender"
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bui"
+  ]
+ },
+ "68": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "khuyu.R": [
+         -80,
+         0,
+         -20
+        ],
+        "vai.R": [
+         -35,
+         4,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.2,
+       "tu": {
+        "khuyu.R": [
+         -55,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.4
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.6,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 6,
+       "chu_ky": 0.7,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "69": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "dau": [
+         -8,
+         0,
+         6
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 1.2,
+       "tu": {
+        "dau": [
+         4,
+         0,
+         -4
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": 3,
+       "chu_ky": 0.5,
+       "t0": 1.2,
+       "t1": 1.97,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": -3,
+       "chu_ky": 0.5,
+       "t0": 1.2,
+       "t1": 1.97,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "70": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -50,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -120,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.2,
+       "tu": "ngoi",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.3,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "vai.R": [
+         -50,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -120,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.7,
+       "tu": "ngoi",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.3,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.3,
+       "tu": {
+        "vai.R": [
+         -50,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -120,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.2,
+       "tu": "ngoi",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.3,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.8,
+       "tu": {
+        "vai.R": [
+         -50,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -120,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.7,
+       "tu": "ngoi",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.3,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "71": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": "dua-tay",
+       "dai": 0.4
+      },
+      {
+       "t": 2.4,
+       "tu": "cam-vat",
+       "dai": 0.5
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.4
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": {
+        "dau": [
+         8,
+         0,
+         20
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.6,
+       "tu": {
+        "vai.R": [
+         -55,
+         6,
+         0
+        ],
+        "khuyu.R": [
+         -20,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.5,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ],
+        "vai.R": [
+         -40,
+         6,
+         0
+        ],
+        "khuyu.R": [
+         -70,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.35,
+       "t0": 2.9,
+       "t1": 4.06,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 5,
+  "h": 2.5,
+  "lens": 35,
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "72": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "dau": [
+         18,
+         0,
+         0
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.6
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 6,
+       "chu_ky": 2.8,
+       "t0": 1.5,
+       "t1": 5.77,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "tu0": "dung",
+     "mat0": "tender",
+     "khoa": [
+      {
+       "t": 2.6,
+       "tu": "ngoc-len",
+       "dai": 0.4
+      },
+      {
+       "t": 3.8,
+       "mat": "tender"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 0,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 4,
+       "chu_ky": 1.6,
+       "t0": 3.0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "73": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "vai.L": [
+       -40,
+       -10,
+       -25
+      ],
+      "vai.R": [
+       -40,
+       10,
+       25
+      ],
+      "khuyu.L": [
+       -100,
+       0,
+       35
+      ],
+      "khuyu.R": [
+       -100,
+       0,
+       -35
+      ]
+     },
+     "nen": "dung",
+     "khoa": [
+      {
+       "t": 1.8,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         -8,
+         0,
+         8
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.5
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         0,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 12,
+       "chu_ky": 0.42,
+       "t0": 0.6,
+       "t1": 1.6,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 0.42,
+       "t0": 3.2,
+       "t1": 3.8,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot",
+   "dom"
+  ]
+ },
+ "74": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 12
+   }
+  ]
+ },
+ "75": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.L": [
+         -10,
+         -150,
+         0
+        ],
+        "vai.R": [
+         -10,
+         150,
+         0
+        ],
+        "khuyu.L": [
+         -30,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ],
+        "dau": [
+         10,
+         0,
+         0
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": -14,
+       "chu_ky": 0.35,
+       "t0": 0.5,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 14,
+       "chu_ky": 0.35,
+       "t0": 0.5,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.2,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 2.0,
+       "mat": "worried"
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "76": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "vai.L": [
+       -60,
+       -40,
+       0
+      ],
+      "vai.R": [
+       -60,
+       40,
+       0
+      ],
+      "khuyu.L": [
+       -120,
+       0,
+       0
+      ],
+      "khuyu.R": [
+       -120,
+       0,
+       0
+      ]
+     },
+     "mat0": "tender",
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": "dung",
+       "mat": "determined",
+       "dai": 0.3
+      },
+      {
+       "t": 1.4,
+       "tu": {
+        "dau": [
+         8,
+         0,
+         0
+        ],
+        "lung": [
+         4,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": -10,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 0.9,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 10,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 0.9,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.42,
+       "t0": 0,
+       "t1": 0.8,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "77": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     -2,
+     4,
+     5,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.2,
+       "tu": "chi-tay",
+       "mat": "shock",
+       "dai": 0.3
+      },
+      {
+       "t": 2.8,
+       "tu": "dung",
+       "mat": "tender",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 3,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "78": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     -3,
+     2,
+     2,
+     4
+    ],
+    "huong": [
+     90
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 5,
+       "chu_ky": 2.2,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "nu",
+    "n": 3,
+    "vung": [
+     3,
+     2,
+     2,
+     4
+    ],
+    "huong": [
+     270
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.2,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 5,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "79": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "dui.R": [
+         -12,
+         0,
+         0
+        ],
+        "goi.R": [
+         16,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.1,
+       "tu": "dung",
+       "dai": 0.3
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "dui.L": [
+         -12,
+         0,
+         0
+        ],
+        "goi.L": [
+         16,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.4,
+       "tu": "dung",
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "80": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "81": {
+  "az": 0,
+  "vat_dien": {
+   "ga": {
+    "di": [
+     3,
+     0,
+     0
+    ]
+   }
+  },
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     6,
+     6,
+     2
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": "ngoc-len",
+       "mat": "shock",
+       "dai": 0.15
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 20,
+       "chu_ky": 1.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "82": {
+  "nv": [
+   {
+    "huong": 145,
+    "dien": {
+     "di": [
+      0,
+      3.6,
+      3.2,
+      "chay"
+     ]
+    }
+   }
+  ],
+  "d": 5.0,
+  "h": 1.1,
+  "hieu_ung": [
+   "cat",
+   "dom"
+  ]
+ },
+ "83": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": "dua-tay",
+       "dai": 0.5
+      },
+      {
+       "t": 1.7,
+       "mat": "smile"
+      },
+      {
+       "t": 2.6,
+       "tu": "dung",
+       "dai": 0.5
+      },
+      {
+       "t": 3.4,
+       "tu": {
+        "dau": [
+         -6,
+         0,
+         -12
+        ]
+       },
+       "dai": 0.4
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.6,
+       "tu": {
+        "vai.R": [
+         -50,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.7,
+       "tu": {
+        "dau": [
+         -12,
+         0,
+         0
+        ],
+        "vai.R": [
+         -45,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -50,
+         0,
+         0
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.4
+      },
+      {
+       "t": 2.7,
+       "mat": "shock"
+      },
+      {
+       "t": 3.6,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         10
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.4
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "84": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 2.7,
+       "tu": {
+        "khuyu.L": [
+         -50,
+         0,
+         10
+        ],
+        "khuyu.R": [
+         -50,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 0.8,
+       "t0": 0.3,
+       "t1": 2.6,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -8,
+       "chu_ky": 0.8,
+       "t0": 0.3,
+       "t1": 2.6,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 1.0,
+       "t0": 3.0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 2.8,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "85": {
+  "nv": [
+   {
+    "dien": {
+     "di": [
+      0,
+      1.2,
+      null,
+      "di",
+      16
+     ],
+     "khoa": [
+      {
+       "t": 1.5,
+       "tu": "chi-tay",
+       "mat": "determined",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 1.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "86": {
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     4,
+     6,
+     2
+    ],
+    "huong": [
+     180
+    ]
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "87": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         -16,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.4,
+       "tu": {
+        "dau": [
+         -6,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 2.0,
+       "tu": {
+        "dau": [
+         -16,
+         0,
+         0
+        ]
+       },
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 0,
+       "t1": 2.46,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 2.46,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 8.4,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 2.46,
+       "pha": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.3
+      },
+      {
+       "t": 1.8,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -15
+        ]
+       },
+       "dai": 0.4
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "89": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         8,
+         0,
+         -6
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 0.9,
+       "mat": "smile"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 0.4,
+       "t1": 1.33,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.9,
+       "t0": 0.4,
+       "t1": 1.33,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 3.5999999999999996,
+       "chu_ky": 0.9,
+       "t0": 0.4,
+       "t1": 1.33,
+       "pha": 0.6
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "90": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ],
+        "lung": [
+         -3,
+         0,
+         0
+        ]
+       },
+       "dai": 0.12
+      },
+      {
+       "t": 1.1,
+       "tu": {
+        "dau": [
+         4,
+         0,
+         0
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 1.5,
+       "mat": "worried"
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "91": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 0.8,
+       "mat": "smile"
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "92": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dui.L": [
+         -8,
+         0,
+         0
+        ],
+        "goi.L": [
+         12,
+         0,
+         0
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 0.9,
+       "tu": "dung",
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "93": {
+  "nv": [
+   {
+    "huong": 155,
+    "dien": {
+     "di": [
+      0,
+      2.47,
+      null,
+      "chay"
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "cat",
+   "dom"
+  ]
+ },
+ "94": {
+  "nv": [
+   {
+    "huong": 100,
+    "dien": {
+     "di": [
+      0,
+      1.63,
+      null,
+      "chay"
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "cat",
+   "dom"
+  ]
+ },
+ "95": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "vai.L": [
+       -40,
+       -10,
+       -25
+      ],
+      "vai.R": [
+       -40,
+       10,
+       25
+      ],
+      "khuyu.L": [
+       -100,
+       0,
+       35
+      ],
+      "khuyu.R": [
+       -100,
+       0,
+       -35
+      ]
+     },
+     "khoa": [
+      {
+       "t": 0.25,
+       "tu": {
+        "vai.L": [
+         -30,
+         -60,
+         0
+        ],
+        "vai.R": [
+         -30,
+         60,
+         0
+        ],
+        "khuyu.L": [
+         -60,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -60,
+         0,
+         0
+        ],
+        "lung": [
+         10,
+         0,
+         0
+        ],
+        "dau": [
+         14,
+         0,
+         0
+        ]
+       },
+       "mat": "determined",
+       "dai": 0.15
+      },
+      {
+       "t": 1.6,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.3,
+       "t0": 0.4,
+       "t1": 1.4,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 1.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 4,
+    "vung": [
+     0,
+     4,
+     8,
+     3
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "quay": -160,
+       "dai": 0.6
+      },
+      {
+       "t": 1.2,
+       "mat": "shock"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 1.4,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "96": {
+  "nv": [
+   {
+    "dien": {
+     "di": [
+      7.3,
+      8.16,
+      null,
+      "di",
+      14
+     ],
+     "khoa": [
+      {
+       "t": 0.6,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         30
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.2,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -30
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.2,
+       "tu": {
+        "dau": [
+         -14,
+         0,
+         0
+        ],
+        "lung": [
+         -4,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      },
+      {
+       "t": 3.5,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         -25
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.5
+      },
+      {
+       "t": 5.0,
+       "tu": {
+        "dau": [
+         4,
+         0,
+         25
+        ]
+       },
+       "mat": "shock",
+       "dai": 0.4
+      },
+      {
+       "t": 6.6,
+       "tu": {
+        "dau": [
+         -6,
+         0,
+         0
+        ]
+       },
+       "mat": "determined",
+       "dai": 0.3
+      },
+      {
+       "t": 7.2,
+       "quay": -60,
+       "dai": 0.8
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 6,
+       "chu_ky": 0.9,
+       "t0": 2.2,
+       "t1": 3.4,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "day",
+   "bien": 0.22,
+   "em": "deu"
+  },
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "97": {
+  "nv": [
+   {
+    "huong": 180,
+    "dien": {
+     "di": [
+      0,
+      2.24,
+      null,
+      "di",
+      14
+     ]
+    }
+   },
+   {
+    "huong": 180,
+    "dien": {
+     "di": [
+      0.1,
+      2.24,
+      null,
+      "di",
+      14
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "dom"
+  ]
+ },
+ "99": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -40,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -55,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 4,
+       "chu_ky": 0.7,
+       "t0": 0.8,
+       "t1": 2.37,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "100": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -10,
+         6,
+         0
+        ],
+        "khuyu.R": [
+         -30,
+         0,
+         0
+        ]
+       },
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 4,
+       "chu_ky": 0.8,
+       "t0": 0.6,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "101": {
+  "nv": [
+   {
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 20,
+       "chu_ky": 1.1,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 3.4,
+       "tu": "dua-tay",
+       "dai": 0.3
+      },
+      {
+       "t": 4.4,
+       "tu": "cam-vat",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 2,
+       "bien": 16,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 3.3,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 2,
+       "bien": 16,
+       "chu_ky": 0.9,
+       "t0": 4.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 5.4,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.25
+      },
+      {
+       "t": 6.6,
+       "tu": "dung",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 20,
+       "chu_ky": 3.0,
+       "t0": 0,
+       "t1": 5.3,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.45,
+       "t0": 5.6,
+       "t1": 6.4,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 16,
+       "chu_ky": 2.8,
+       "t0": 6.8,
+       "t1": 9,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 4.2,
+  "h": 0.45,
+  "lua_sang": 0.3,
+  "hieu_ung": [
+   "khoi"
+  ]
+ },
+ "103": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.9,
+       "tu": {
+        "vai.L": [
+         -20,
+         -20,
+         0
+        ],
+        "khuyu.L": [
+         -40,
+         0,
+         0
+        ]
+       },
+       "dai": 0.6
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "104": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ],
+  "hieu_ung": [
+   "bot"
+  ]
+ },
+ "105": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 3,
+    "vung": [
+     1,
+     3,
+     4,
+     2
+    ],
+    "huong": [
+     180
+    ]
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "khoi",
+   "bot",
+   "dom"
+  ]
+ },
+ "106": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.4,
+       "tu": {
+        "lung": [
+         -10,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         0,
+         20
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.0,
+       "tu": "cui",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.35,
+       "t0": 0.2,
+       "t1": 1.3,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.35,
+       "t0": 2.1,
+       "t1": 2.6,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "hoi",
+   "bui"
+  ]
+ },
+ "107": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ },
+ "108": {
+  "nv": [
+   {
+    "dien": {
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 5,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -5,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "109": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.9,
+       "tu": {
+        "khuyu.L": [
+         -40,
+         0,
+         10
+        ],
+        "khuyu.R": [
+         -40,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 2.3,
+       "tu": "buoc-nut",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 1.8,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -10,
+       "chu_ky": 0.5,
+       "t0": 0,
+       "t1": 1.8,
+       "pha": 1.5
+      },
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.5,
+       "t0": 2.5,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -10,
+       "chu_ky": 0.5,
+       "t0": 2.5,
+       "t1": 99,
+       "pha": 1.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "110": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "lung": [
+         -40,
+         0,
+         0
+        ],
+        "dau": [
+         -20,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      },
+      {
+       "t": 1.4,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         20
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.0,
+       "tu": {
+        "lung": [
+         -30,
+         0,
+         0
+        ],
+        "dau": [
+         -10,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 2,
+    "vung": [
+     3,
+     4,
+     6,
+     2
+    ],
+    "huong": [
+     0,
+     180
+    ],
+    "cam": 1.0
+   }
+  ]
+ },
+ "111": {
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 3,
+    "vung": [
+     0,
+     5,
+     6,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ],
+  "fstop": 5.6,
+  "aim": [
+   0,
+   5,
+   1.1
+  ],
+  "d": 4.0,
+  "h": 0.25,
+  "lens": 40,
+  "bien": [
+   {
+    "chu": "ĐỔI",
+    "dx": -1.0,
+    "dy": 7.0
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "112": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 4,
+    "vung": [
+     -3,
+     7,
+     4,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 2.8,
+       "tu": {
+        "dau": [
+         -10,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.6
+      },
+      {
+       "t": 5.0,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         -30
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 7.5,
+       "tu": "ngoc-len",
+       "dai": 0.6
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "phe": "nu",
+    "n": 3,
+    "vung": [
+     3,
+     7,
+     4,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 3.5,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 6.5,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         10,
+         0,
+         30
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 8.2,
+       "tu": "ngoc-len",
+       "dai": 0.6
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.05,
+   "em": "deu"
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "113": {
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 2,
+    "vung": [
+     0,
+     6,
+     6,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 10
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "114": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 10
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "115": {
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 4,
+    "vung": [
+     0,
+     2,
+     10,
+     4
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "dien": {
+     "tu0": {
+      "vai.R": [
+       -120,
+       10,
+       0
+      ],
+      "khuyu.R": [
+       -40,
+       0,
+       0
+      ],
+      "lung": [
+       -10,
+       0,
+       0
+      ]
+     },
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 40,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "116": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "quay": -20,
+       "dai": 0.4
+      },
+      {
+       "t": 1.0,
+       "tu": {
+        "vai.R": [
+         -60,
+         30,
+         0
+        ],
+        "khuyu.R": [
+         -6,
+         0,
+         0
+        ],
+        "dau": [
+         -10,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.4,
+       "mat": "smile"
+      },
+      {
+       "t": 1.9,
+       "tu": "chi-tay",
+       "quay": 20,
+       "dai": 0.4
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "118": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.5,
+       "tu": {
+        "lung": [
+         -16,
+         0,
+         0
+        ],
+        "dau": [
+         -18,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.6
+      },
+      {
+       "t": 1.6,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         25
+        ]
+       },
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 2.0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "vai.R": [
+         -20,
+         140,
+         0
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         0
+        ],
+        "dau": [
+         0,
+         -10,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 1.9,
+       "tu": {
+        "lung": [
+         -12,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.5
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 0.3,
+       "t0": 1.0,
+       "t1": 1.8,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 1,
+    "vung": [
+     3,
+     5,
+     2,
+     2
+    ],
+    "huong": [
+     0
+    ],
+    "cam": 1.0,
+    "A": 10
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "119": {
+  "nv": [
+   {
+    "dien": {
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 30,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 20,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 2.0,
+       "mat": "smile"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 30,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.7
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 20,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.7
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 4,
+    "vung": [
+     0,
+     5,
+     10,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "dien": {
+     "nen": "cam-vat",
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 2,
+       "bien": 30,
+       "chu_ky": 1.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "120": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.2,
+       "tu": {
+        "dau": [
+         -8,
+         0,
+         10
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 2.0,
+       "tu": {
+        "dau": [
+         4,
+         0,
+         -6
+        ]
+       },
+       "mat": "determined",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.9,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.4
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "121": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -120,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -90,
+         0,
+         0
+        ],
+        "dau": [
+         20,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.2,
+       "tu": "dung",
+       "mat": "laugh",
+       "dai": 0.4
+      },
+      {
+       "t": 1.5,
+       "tu": {
+        "lung": [
+         8,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 4,
+    "vung": [
+     0,
+     3,
+     10,
+     4
+    ],
+    "huong": [
+     0,
+     180
+    ]
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "122": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -25
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 2.4,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 3.2,
+       "tu": {
+        "dau": [
+         -4,
+         0,
+         -25
+        ]
+       },
+       "dai": 0.2
+      },
+      {
+       "t": 3.8,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 3,
+       "chu_ky": 0.32,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 0.8,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 0.9,
+       "t0": 0.8,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 4.8,
+       "chu_ky": 0.9,
+       "t0": 0.8,
+       "t1": 2.5,
+       "pha": 0.6
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "123": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 0.4,
+       "tu": {
+        "vai.R": [
+         -55,
+         20,
+         0
+        ],
+        "khuyu.R": [
+         -25,
+         0,
+         0
+        ],
+        "dau": [
+         -4,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.4
+      },
+      {
+       "t": 2.2,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         30
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 3.0,
+       "tu": {
+        "vai.R": [
+         -55,
+         20,
+         0
+        ],
+        "khuyu.R": [
+         -25,
+         0,
+         0
+        ],
+        "dau": [
+         -4,
+         0,
+         0
+        ]
+       },
+       "mat": "tender",
+       "dai": 0.4
+      },
+      {
+       "t": 4.4,
+       "tu": {
+        "vai.R": [
+         -55,
+         20,
+         0
+        ],
+        "khuyu.R": [
+         -25,
+         0,
+         0
+        ],
+        "dau": [
+         -6,
+         0,
+         -10
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 0.6,
+       "t1": 2.0,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.9,
+       "t0": 0.6,
+       "t1": 2.0,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 8.4,
+       "chu_ky": 0.9,
+       "t0": 0.6,
+       "t1": 2.0,
+       "pha": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 2.6,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         0,
+         0,
+         15
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 4.2,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ]
+       },
+       "mat": "determined",
+       "quay": 120,
+       "dai": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "124": {
+  "nv": [
+   {
+    "dien": {
+     "tu0": {
+      "vai.L": [
+       -40,
+       -10,
+       -25
+      ],
+      "vai.R": [
+       -40,
+       10,
+       25
+      ],
+      "khuyu.L": [
+       -100,
+       0,
+       35
+      ],
+      "khuyu.R": [
+       -100,
+       0,
+       -35
+      ]
+     },
+     "khoa": [
+      {
+       "t": 3.0,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         0,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 4.4,
+       "tu": {
+        "vai.L": [
+         -40,
+         -10,
+         -25
+        ],
+        "vai.R": [
+         -40,
+         10,
+         25
+        ],
+        "khuyu.L": [
+         -100,
+         0,
+         35
+        ],
+        "khuyu.R": [
+         -100,
+         0,
+         -35
+        ],
+        "dau": [
+         8,
+         0,
+         0
+        ]
+       },
+       "mat": "smile",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 6,
+       "chu_ky": 2.8,
+       "t0": 0,
+       "t1": 2.8,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 4.4,
+       "t1": 5.73,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.9,
+       "t0": 4.4,
+       "t1": 5.73,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 3.5999999999999996,
+       "chu_ky": 0.9,
+       "t0": 4.4,
+       "t1": 5.73,
+       "pha": 0.6
+      }
+     ]
+    },
+    "dx": 1.2,
+    "dy": 2.6,
+    "huong": -30
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 2.0,
+       "mat": "laugh"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.8,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    },
+    "dx": -1.5,
+    "dy": 3.0,
+    "huong": 20
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "tu": "chi-tay",
+       "dai": 0.3
+      },
+      {
+       "t": 3.0,
+       "mat": "shock"
+      },
+      {
+       "t": 4.6,
+       "tu": {
+        "vai.L": [
+         0,
+         -30,
+         0
+        ],
+        "vai.R": [
+         0,
+         30,
+         0
+        ],
+        "khuyu.L": [
+         -90,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -90,
+         0,
+         0
+        ]
+       },
+       "mat": "worried",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.35,
+       "t0": 0.9,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 4.9,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    },
+    "dx": -0.2,
+    "dy": 1.4,
+    "huong": 35
+   }
+  ],
+  "d": 6.0,
+  "h": 0.8,
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "125": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.L": [
+         10,
+         -30,
+         0
+        ],
+        "vai.R": [
+         10,
+         30,
+         0
+        ],
+        "khuyu.L": [
+         -90,
+         0,
+         0
+        ],
+        "khuyu.R": [
+         -90,
+         0,
+         0
+        ]
+       },
+       "dai": 0.4
+      },
+      {
+       "t": 2.6,
+       "tu": "vay",
+       "mat": "laugh",
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 8,
+       "chu_ky": 0.6,
+       "t0": 0.5,
+       "t1": 2.5,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.45,
+       "t0": 2.8,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nu",
+    "n": 3,
+    "vung": [
+     3,
+     3,
+     6,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "cam": 1.0
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "126": {
+  "nen_di": [
+   {
+    "phe": "nu",
+    "n": 3,
+    "vung": [
+     0,
+     2,
+     8,
+     3
+    ],
+    "huong": [
+     0
+    ],
+    "dien": {
+     "di": [
+      1.9,
+      3.6,
+      null,
+      "chay"
+     ],
+     "khoa": [
+      {
+       "t": 1.6,
+       "tu": "ngoc-len",
+       "mat": "shock",
+       "dai": 0.15
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 15,
+       "chu_ky": 0.8,
+       "t0": 1.8,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 1.8,
+       "t0": 0,
+       "t1": 1.6,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bot",
+   "cat",
+   "bui"
+  ]
+ },
+ "127": {
+  "vat_dien": {
+   "phao-do": {
+    "di": [
+     1,
+     4,
+     25
+    ]
+   }
+  },
+  "nv": [
+   {
+    "dien": {
+     "di": [
+      1.0,
+      6.27,
+      null,
+      "di",
+      14
+     ],
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "dau": [
+         20,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 1.0,
+       "tu": "vac",
+       "dai": 0.3
+      },
+      {
+       "t": 5.3,
+       "mat": "laugh"
+      }
+     ]
+    },
+    "huong": 160
+   }
+  ],
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 4,
+    "vung": [
+     1,
+     5,
+     4,
+     6
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "vac",
+     "di": [
+      0,
+      7.3,
+      null,
+      "di",
+      14
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "dom"
+  ]
+ },
+ "128": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 5,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 2.0,
+       "tu": {
+        "vai.R": [
+         -160,
+         10,
+         0
+        ],
+        "khuyu.R": [
+         -8,
+         0,
+         0
+        ],
+        "dau": [
+         26,
+         0,
+         0
+        ]
+       },
+       "dai": 0.3
+      },
+      {
+       "t": 2.6,
+       "tu": "ngoc-len",
+       "mat": "worried",
+       "dai": 0.4
+      },
+      {
+       "t": 3.4,
+       "tu": {
+        "dau": [
+         16,
+         0,
+         10
+        ]
+       },
+       "dai": 0.4
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "131": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     5.5,
+     6,
+     2
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 10
+   }
+  ],
+  "dd_dien": "bao",
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "132": {
+  "nv": [
+   {
+    "dien": {
+     "mat0": "worried",
+     "khoa": [
+      {
+       "t": 0.2,
+       "tu": {
+        "dau": [
+         6,
+         0,
+         0
+        ]
+       },
+       "mat": "shock",
+       "dai": 0.12
+      },
+      {
+       "t": 0.8,
+       "tu": {
+        "dau": [
+         2,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "133": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ],
+    "A": 10
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "134": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.6,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.8,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.0,
+       "mat": "worried"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 2
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 6,
+       "chu_ky": 0.25,
+       "t0": 0,
+       "t1": 99,
+       "pha": 3
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "khoi",
+   "mua"
+  ]
+ },
+ "135": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.1,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         30
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 0.7,
+       "tu": {
+        "dau": [
+         0,
+         0,
+         -30
+        ]
+       },
+       "dai": 0.25
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "136": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "khuyu.R": [
+         -70,
+         0,
+         -20
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 1.5,
+       "tu": {
+        "khuyu.L": [
+         -70,
+         0,
+         20
+        ],
+        "khuyu.R": [
+         -62,
+         0,
+         -14
+        ]
+       },
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.L",
+       "truc": 1,
+       "bien": 2,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": -2,
+       "chu_ky": 0.12,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "138": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -40,
+         4,
+         0
+        ],
+        "khuyu.R": [
+         -40,
+         0,
+         0
+        ]
+       },
+       "dai": 0.35
+      },
+      {
+       "t": 1.0,
+       "tu": "buoc-nut",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 0.5,
+       "t0": 1.3,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -8,
+       "chu_ky": 0.5,
+       "t0": 1.3,
+       "t1": 99,
+       "pha": 1.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "139": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 1.6,
+       "mat": "worried"
+      },
+      {
+       "t": 2.5,
+       "mat": "determined"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 10,
+       "chu_ky": 0.7,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.L",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.7,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.4
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.7,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0.4
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "140": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": {
+        "vai.R": [
+         -60,
+         20,
+         0
+        ],
+        "khuyu.R": [
+         -6,
+         0,
+         0
+        ],
+        "dau": [
+         -10,
+         0,
+         10
+        ]
+       },
+       "dai": 0.25
+      },
+      {
+       "t": 2.2,
+       "tu": "chi-tay",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 4,
+       "chu_ky": 0.45,
+       "t0": 0.5,
+       "t1": 2.0,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 0,
+       "bien": 14,
+       "chu_ky": 0.9,
+       "t0": 0.5,
+       "t1": 2.0,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 0,
+       "bien": 8.4,
+       "chu_ky": 0.9,
+       "t0": 0.5,
+       "t1": 2.0,
+       "pha": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 2.7,
+       "tu": {
+        "khuyu.L": [
+         -40,
+         0,
+         10
+        ],
+        "khuyu.R": [
+         -40,
+         0,
+         -10
+        ]
+       },
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 0.5,
+       "t0": 0.3,
+       "t1": 2.6,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -8,
+       "chu_ky": 0.5,
+       "t0": 0.3,
+       "t1": 2.6,
+       "pha": 1.5
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "mua"
+  ]
+ },
+ "142": {
+  "az": 0,
+  "vat_dien": {
+   "truc-thang": {
+    "di": [
+     -10,
+     8,
+     6
+    ]
+   }
+  },
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 6,
+    "vung": [
+     0,
+     0,
+     10,
+     3
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "khoa": [
+      {
+       "t": 0.3,
+       "tu": "vay",
+       "dai": 0.25
+      }
+     ],
+     "lap": [
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 18,
+       "chu_ky": 0.45,
+       "t0": 0.5,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bot",
+   "cat",
+   "bui"
+  ]
+ },
+ "143": {
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 5,
+    "vung": [
+     0,
+     6,
+     3,
+     20
+    ],
+    "huong": [
+     180
+    ]
+   }
+  ],
+  "d": 8,
+  "h": 1.5,
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "144": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 6,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 1.5,
+       "tu": {
+        "dau": [
+         30,
+         0,
+         0
+        ]
+       },
+       "dai": 0.5
+      },
+      {
+       "t": 2.8,
+       "mat": "tender"
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 10,
+       "chu_ky": 2.4,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "dd": {
+   "nam": 40,
+   "nam_o": [
+    -6,
+    12,
+    10,
+    6
+   ],
+   "nu": 40,
+   "nu_o": [
+    6,
+    12,
+    10,
+    6
+   ]
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "145": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "nam",
+    "n": 6,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 2.5,
+       "tu": {
+        "dau": [
+         10,
+         0,
+         0
+        ]
+       },
+       "dai": 0.6
+      },
+      {
+       "t": 4.9,
+       "tu": {
+        "vai.L": [
+         -48,
+         -4,
+         0
+        ],
+        "vai.R": [
+         -48,
+         4,
+         0
+        ],
+        "khuyu.L": [
+         -60,
+         0,
+         30
+        ],
+        "khuyu.R": [
+         -60,
+         0,
+         -30
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 0,
+       "t1": 4.5,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 16,
+       "chu_ky": 0.3,
+       "t0": 5.1,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": -16,
+       "chu_ky": 0.3,
+       "t0": 5.1,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "lia",
+   "bien": 0.05,
+   "em": "deu"
+  },
+  "dd": {
+   "nam": 60,
+   "nam_o": [
+    0,
+    13,
+    16,
+    6
+   ]
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "146": {
+  "az": 0,
+  "troi_nhin": [
+   0,
+   90,
+   16
+  ],
+  "lens": 24,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 6,
+    "vung": [
+     0,
+     7,
+     8,
+     2
+    ],
+    "huong": [
+     180
+    ],
+    "dien": {
+     "nen": "ngoc-len",
+     "khoa": [
+      {
+       "t": 2.2,
+       "tu": {
+        "vai.R": [
+         -10,
+         150,
+         0
+        ],
+        "khuyu.R": [
+         -35,
+         0,
+         0
+        ]
+       },
+       "mat": "laugh",
+       "dai": 0.3
+      }
+     ],
+     "lap": [
+      {
+       "khop": "dau",
+       "truc": 2,
+       "bien": 8,
+       "chu_ky": 2.8,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "vai.R",
+       "truc": 1,
+       "bien": 16,
+       "chu_ky": 0.45,
+       "t0": 2.5,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   }
+  ],
+  "chay": {
+   "kieu": "tinh"
+  },
+  "dd": {
+   "nam": 40,
+   "nam_o": [
+    -6,
+    12,
+    10,
+    6
+   ],
+   "nu": 40,
+   "nu_o": [
+    6,
+    12,
+    10,
+    6
+   ]
+  },
+  "hieu_ung": [
+   "bot",
+   "bui"
+  ]
+ },
+ "148": {
+  "nv": [
+   {
+    "dien": {
+     "khoa": [
+      {
+       "t": 3.0,
+       "tu": {
+        "khuyu.R": [
+         -66,
+         0,
+         -18
+        ]
+       },
+       "dai": 0.6
+      }
+     ],
+     "lap": [
+      {
+       "khop": "khuyu.R",
+       "truc": 2,
+       "bien": 4,
+       "chu_ky": 1.6,
+       "t0": 0,
+       "t1": 99,
+       "pha": 0
+      }
+     ]
+    }
+   },
+   {
+    "dien": {
+     "lap": [
+      {
+       "khop": "khuyu.L",
+       "truc": 2,
+       "bien": 4,
+       "chu_ky": 1.8,
+       "t0": 0,
+       "t1": 99,
+       "pha": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "149": {
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 6,
+    "vung": [
+     0,
+     3,
+     8,
+     4
+    ],
+    "huong": [
+     0,
+     180,
+     90
+    ],
+    "dien": {
+     "tu0": "dung",
+     "khoa": [
+      {
+       "t": 1.0,
+       "tu": "cuoi",
+       "mat": "laugh",
+       "dai": 0.2
+      }
+     ],
+     "lap": [
+      {
+       "khop": "lung",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 1.1,
+       "t1": 99,
+       "pha": 0
+      },
+      {
+       "khop": "dau",
+       "truc": 0,
+       "bien": 5,
+       "chu_ky": 0.26,
+       "t0": 1.1,
+       "t1": 99,
+       "pha": 0.6
+      }
+     ]
+    }
+   }
+  ],
+  "hieu_ung": [
+   "bui"
+  ]
+ },
+ "150": {
+  "h": 0.05,
+  "lens": 30,
+  "nen_di": [
+   {
+    "phe": "ca",
+    "n": 2,
+    "vung": [
+     0,
+     9,
+     10,
+     3
+    ],
+    "huong": [
+     90,
+     270
+    ]
+   }
+  ]
+ }
+}

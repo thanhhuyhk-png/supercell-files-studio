@@ -1,0 +1,2401 @@
+{
+ "slug": "EP001-joplin-2011",
+ "title": "JOPLIN TORNADO 2011 17 MINUTES OF WARNING",
+ "fps": 30,
+ "total": 20497,
+ "segments": [
+  {
+   "shot": "O1",
+   "a": 0,
+   "b": 57,
+   "t0": 0,
+   "t1": 57,
+   "line": "Sunday, May 22,"
+  },
+  {
+   "shot": "O1i",
+   "a": 57,
+   "b": 161,
+   "t0": 0,
+   "t1": 104,
+   "line": "2011, about 5:34 p.m."
+  },
+  {
+   "shot": "O2",
+   "a": 161,
+   "b": 238,
+   "t0": 0,
+   "t1": 77,
+   "line": "A tornado touched down just west of Joplin,"
+  },
+  {
+   "shot": "O2i",
+   "a": 238,
+   "b": 348,
+   "t0": 0,
+   "t1": 110,
+   "line": "Missouri, and cut a six-mile path across the city."
+  },
+  {
+   "shot": "O1",
+   "a": 348,
+   "b": 381,
+   "t0": 0,
+   "t1": 33,
+   "line": "In its way:"
+  },
+  {
+   "shot": "O3",
+   "a": 381,
+   "b": 458,
+   "t0": 0,
+   "t1": 77,
+   "line": "a large store with heavy concrete walls,"
+  },
+  {
+   "shot": "O4",
+   "a": 458,
+   "b": 528,
+   "t0": 0,
+   "t1": 70,
+   "line": "and a wood-frame house with a basement."
+  },
+  {
+   "shot": "O3",
+   "a": 528,
+   "b": 593,
+   "t0": 0,
+   "t1": 65,
+   "line": "The store's walls gave way."
+  },
+  {
+   "shot": "O4",
+   "a": 593,
+   "b": 639,
+   "t0": 0,
+   "t1": 46,
+   "line": "Under the wrecked house,"
+  },
+  {
+   "shot": "O4i",
+   "a": 639,
+   "b": 704,
+   "t0": 0,
+   "t1": 65,
+   "line": "anyone in the basement survived."
+  },
+  {
+   "shot": "O5",
+   "a": 704,
+   "b": 914,
+   "t0": 0,
+   "t1": 210,
+   "line": "Why? We'll follow the storm and look straight through the walls."
+  },
+  {
+   "shot": "Q1",
+   "a": 914,
+   "b": 1046,
+   "t0": 0,
+   "t1": 132,
+   "line": "In all, 158 lives were lost to that tornado,"
+  },
+  {
+   "shot": "Q1i",
+   "a": 1046,
+   "b": 1122,
+   "t0": 0,
+   "t1": 76,
+   "line": "and more than a thousand people were injured."
+  },
+  {
+   "shot": "Q2",
+   "a": 1122,
+   "b": 1338,
+   "t0": 0,
+   "t1": 216,
+   "line": "It was the first time since 1953 that a single tornado in the United States took more than a hundred lives."
+  },
+  {
+   "shot": "Q2i",
+   "a": 1338,
+   "b": 1437,
+   "t0": 0,
+   "t1": 99,
+   "line": "And its building damage was the costliest on record for a U.S."
+  },
+  {
+   "shot": "Q2",
+   "a": 1437,
+   "b": 1482,
+   "t0": 0,
+   "t1": 45,
+   "line": "tornado."
+  },
+  {
+   "shot": "Q3",
+   "a": 1482,
+   "b": 1576,
+   "t0": 0,
+   "t1": 94,
+   "line": "About fifty thousand people lived in Joplin."
+  },
+  {
+   "shot": "Q7",
+   "a": 1576,
+   "b": 1724,
+   "t0": 0,
+   "t1": 148,
+   "line": "Roughly four in ten of them lived inside the area the storm was about to damage."
+  },
+  {
+   "shot": "Q4",
+   "a": 1724,
+   "b": 1774,
+   "t0": 0,
+   "t1": 50,
+   "line": "Many of them felt safe."
+  },
+  {
+   "shot": "Q4i",
+   "a": 1774,
+   "b": 1866,
+   "t0": 0,
+   "t1": 92,
+   "line": "A widespread belief was that the way tornadoes moved,"
+  },
+  {
+   "shot": "Q4",
+   "a": 1866,
+   "b": 1934,
+   "t0": 0,
+   "t1": 68,
+   "line": "and the shape of the land around the city,"
+  },
+  {
+   "shot": "Q4i",
+   "a": 1934,
+   "b": 2008,
+   "t0": 0,
+   "t1": 74,
+   "line": "kept direct hits away from Joplin."
+  },
+  {
+   "shot": "Q8",
+   "a": 2008,
+   "b": 2175,
+   "t0": 0,
+   "t1": 167,
+   "line": "Federal engineering investigators later found no scientific basis for that idea."
+  },
+  {
+   "shot": "Q5",
+   "a": 2175,
+   "b": 2234,
+   "t0": 0,
+   "t1": 59,
+   "line": "The history seemed to support it."
+  },
+  {
+   "shot": "Q6",
+   "a": 2234,
+   "b": 2404,
+   "t0": 0,
+   "t1": 170,
+   "line": "Tornadoes in the U.S. are rated from EF0 to EF5, by the damage they cause."
+  },
+  {
+   "shot": "Q5",
+   "a": 2404,
+   "b": 2474,
+   "t0": 0,
+   "t1": 70,
+   "line": "From 1950 until that spring,"
+  },
+  {
+   "shot": "Q5i",
+   "a": 2474,
+   "b": 2615,
+   "t0": 0,
+   "t1": 141,
+   "line": "only one tornado of EF2 strength or higher had struck the city itself,"
+  },
+  {
+   "shot": "Q5",
+   "a": 2615,
+   "b": 2670,
+   "t0": 0,
+   "t1": 55,
+   "line": "back in 1971."
+  },
+  {
+   "shot": "Q9",
+   "a": 2670,
+   "b": 2738,
+   "t0": 0,
+   "t1": 68,
+   "line": "Yet within eighty miles of Joplin,"
+  },
+  {
+   "shot": "Q9i",
+   "a": 2738,
+   "b": 2976,
+   "t0": 0,
+   "t1": 238,
+   "line": "182 tornadoes that strong had been recorded over the same decades."
+  },
+  {
+   "shot": "W1",
+   "a": 2976,
+   "b": 3104,
+   "t0": 0,
+   "t1": 128,
+   "line": "To understand what happened next, picture an airplane wing."
+  },
+  {
+   "shot": "W2",
+   "a": 3104,
+   "b": 3243,
+   "t0": 0,
+   "t1": 139,
+   "line": "When fast wind races over a roof, it doesn't just push from the side."
+  },
+  {
+   "shot": "W1",
+   "a": 3243,
+   "b": 3360,
+   "t0": 0,
+   "t1": 117,
+   "line": "It pulls the roof upward, the way air lifts a wing."
+  },
+  {
+   "shot": "W2",
+   "a": 3360,
+   "b": 3561,
+   "t0": 0,
+   "t1": 201,
+   "line": "That pull is where many of the failures in this story began."
+  },
+  {
+   "shot": "E1",
+   "a": 3561,
+   "b": 3647,
+   "t0": 0,
+   "t1": 86,
+   "line": "Hours earlier, on that Sunday afternoon,"
+  },
+  {
+   "shot": "E1i",
+   "a": 3647,
+   "b": 3770,
+   "t0": 0,
+   "t1": 123,
+   "line": "conditions over Joplin itself were still relatively calm."
+  },
+  {
+   "shot": "E2",
+   "a": 3770,
+   "b": 3933,
+   "t0": 0,
+   "t1": 163,
+   "line": "At 1:30 p.m., forecasters issued a tornado watch for all of southwest Missouri,"
+  },
+  {
+   "shot": "E2i",
+   "a": 3933,
+   "b": 4022,
+   "t0": 0,
+   "t1": 89,
+   "line": "meaning tornadoes were possible in the area."
+  },
+  {
+   "shot": "E3",
+   "a": 4022,
+   "b": 4187,
+   "t0": 0,
+   "t1": 165,
+   "line": "At 3:48, an update noted that a single storm could produce repeating tornadoes,"
+  },
+  {
+   "shot": "E3i",
+   "a": 4187,
+   "b": 4242,
+   "t0": 0,
+   "t1": 55,
+   "line": "one after another."
+  },
+  {
+   "shot": "E4",
+   "a": 4242,
+   "b": 4418,
+   "t0": 0,
+   "t1": 176,
+   "line": "Then, at 5:09, the National Weather Service issued a tornado warning for western Jasper County,"
+  },
+  {
+   "shot": "E4i",
+   "a": 4418,
+   "b": 4542,
+   "t0": 0,
+   "t1": 124,
+   "line": "including northeast Joplin. A warning is more serious:"
+  },
+  {
+   "shot": "E3",
+   "a": 4542,
+   "b": 4658,
+   "t0": 0,
+   "t1": 116,
+   "line": "it means a tornado has been spotted, or detected on radar."
+  },
+  {
+   "shot": "E5",
+   "a": 4658,
+   "b": 4794,
+   "t0": 0,
+   "t1": 136,
+   "line": "At 5:11, the city's outdoor sirens sounded for three minutes."
+  },
+  {
+   "shot": "E4",
+   "a": 4794,
+   "b": 4924,
+   "t0": 0,
+   "t1": 130,
+   "line": "At 5:17, a new warning covered the entire city."
+  },
+  {
+   "shot": "E6",
+   "a": 4924,
+   "b": 5054,
+   "t0": 0,
+   "t1": 130,
+   "line": "From that moment to touchdown, Joplin had seventeen minutes."
+  },
+  {
+   "shot": "E7",
+   "a": 5054,
+   "b": 5193,
+   "t0": 0,
+   "t1": 139,
+   "line": "That was longer than the 2008 U.S. average of about fourteen minutes."
+  },
+  {
+   "shot": "E8",
+   "a": 5193,
+   "b": 5386,
+   "t0": 0,
+   "t1": 193,
+   "line": "So why didn't seventeen minutes get everyone to safety?"
+  },
+  {
+   "shot": "E5",
+   "a": 5386,
+   "b": 5480,
+   "t0": 0,
+   "t1": 94,
+   "line": "One reason was a sense of false alarms."
+  },
+  {
+   "shot": "E13",
+   "a": 5480,
+   "b": 5648,
+   "t0": 0,
+   "t1": 168,
+   "line": "Many residents felt that sirens and warnings went off too often for tornadoes that never came,"
+  },
+  {
+   "shot": "E13i",
+   "a": 5648,
+   "b": 5765,
+   "t0": 0,
+   "t1": 117,
+   "line": "even though the sirens sounded only about once a year on average."
+  },
+  {
+   "shot": "E5",
+   "a": 5765,
+   "b": 5854,
+   "t0": 0,
+   "t1": 89,
+   "line": "A siren can only tell you to pay attention."
+  },
+  {
+   "shot": "E9",
+   "a": 5854,
+   "b": 5921,
+   "t0": 0,
+   "t1": 67,
+   "line": "It cannot tell you where a storm is,"
+  },
+  {
+   "shot": "E9i",
+   "a": 5921,
+   "b": 6056,
+   "t0": 0,
+   "t1": 135,
+   "line": "or how bad it has become. So people went looking for more information,"
+  },
+  {
+   "shot": "E9",
+   "a": 6056,
+   "b": 6178,
+   "t0": 0,
+   "t1": 122,
+   "line": "and conflicting reports from different sources added to the confusion."
+  },
+  {
+   "shot": "E10",
+   "a": 6178,
+   "b": 6290,
+   "t0": 0,
+   "t1": 112,
+   "line": "Even for those ready to act, the options were few."
+  },
+  {
+   "shot": "E10i",
+   "a": 6290,
+   "b": 6402,
+   "t0": 0,
+   "t1": 112,
+   "line": "About eighty-two percent of homes in Joplin had no basement."
+  },
+  {
+   "shot": "E14",
+   "a": 6402,
+   "b": 6538,
+   "t0": 0,
+   "t1": 136,
+   "line": "There were no public storm shelters anywhere in the city or the county."
+  },
+  {
+   "shot": "E12",
+   "a": 6538,
+   "b": 6708,
+   "t0": 0,
+   "t1": 170,
+   "line": "Investigators later found that what finally moved people to take cover was rarely a siren on its own."
+  },
+  {
+   "shot": "E12i",
+   "a": 6708,
+   "b": 6785,
+   "t0": 0,
+   "t1": 77,
+   "line": "It was seeing the storm, hearing it,"
+  },
+  {
+   "shot": "E12",
+   "a": 6785,
+   "b": 6876,
+   "t0": 0,
+   "t1": 91,
+   "line": "or seeing the urgency of the people around them."
+  },
+  {
+   "shot": "E11",
+   "a": 6876,
+   "b": 7008,
+   "t0": 0,
+   "t1": 132,
+   "line": "If you lived in a house like this, with no basement and a warning sounding,"
+  },
+  {
+   "shot": "E11i",
+   "a": 7008,
+   "b": 7127,
+   "t0": 0,
+   "t1": 119,
+   "line": "where would you go?"
+  },
+  {
+   "shot": "S1",
+   "a": 7127,
+   "b": 7283,
+   "t0": 0,
+   "t1": 156,
+   "line": "At about 5:34, the tornado touched down just west of the city limits."
+  },
+  {
+   "shot": "S2",
+   "a": 7283,
+   "b": 7372,
+   "t0": 0,
+   "t1": 89,
+   "line": "Rain wrapped around it, hiding its shape."
+  },
+  {
+   "shot": "S2i",
+   "a": 7372,
+   "b": 7510,
+   "t0": 0,
+   "t1": 138,
+   "line": "From the ground, many people could not tell what was coming until it was close."
+  },
+  {
+   "shot": "S1",
+   "a": 7510,
+   "b": 7554,
+   "t0": 0,
+   "t1": 44,
+   "line": "Around 5:36,"
+  },
+  {
+   "shot": "S1i",
+   "a": 7554,
+   "b": 7624,
+   "t0": 0,
+   "t1": 70,
+   "line": "it moved through the western outskirts."
+  },
+  {
+   "shot": "S3",
+   "a": 7624,
+   "b": 7662,
+   "t0": 0,
+   "t1": 38,
+   "line": "At 5:38,"
+  },
+  {
+   "shot": "S3i",
+   "a": 7662,
+   "b": 7733,
+   "t0": 0,
+   "t1": 71,
+   "line": "it crossed into Joplin itself."
+  },
+  {
+   "shot": "S3",
+   "a": 7733,
+   "b": 7794,
+   "t0": 0,
+   "t1": 61,
+   "line": "At almost that exact moment,"
+  },
+  {
+   "shot": "S3i",
+   "a": 7794,
+   "b": 7864,
+   "t0": 0,
+   "t1": 70,
+   "line": "the sirens sounded a second time,"
+  },
+  {
+   "shot": "S3",
+   "a": 7864,
+   "b": 8028,
+   "t0": 0,
+   "t1": 164,
+   "line": "just as the most severe damage was beginning."
+  },
+  {
+   "shot": "S4",
+   "a": 8028,
+   "b": 8171,
+   "t0": 0,
+   "t1": 143,
+   "line": "Across the neighborhoods in its path stood rows of wood-frame homes."
+  },
+  {
+   "shot": "S5",
+   "a": 8171,
+   "b": 8520,
+   "t0": 0,
+   "t1": 349,
+   "line": "A wood-frame house works like a single chain: the roof rests on the walls, and the walls rest on the foundation. The wind doesn't have to break every link, only the weakest one."
+  },
+  {
+   "shot": "S6",
+   "a": 8520,
+   "b": 8716,
+   "t0": 0,
+   "t1": 196,
+   "line": "When engineers examined the homes that failed in Joplin, the walls and roofs themselves were rarely what broke."
+  },
+  {
+   "shot": "S5",
+   "a": 8716,
+   "b": 8919,
+   "t0": 0,
+   "t1": 203,
+   "line": "The failures happened at the joints, where roofs pulled away from walls, and walls pulled away from foundations."
+  },
+  {
+   "shot": "S7",
+   "a": 8919,
+   "b": 9044,
+   "t0": 0,
+   "t1": 125,
+   "line": "One wood-frame apartment building held up much better than typical homes."
+  },
+  {
+   "shot": "S7i",
+   "a": 9044,
+   "b": 9169,
+   "t0": 0,
+   "t1": 125,
+   "line": "A key difference was strong metal hardware called hurricane connectors,"
+  },
+  {
+   "shot": "S7",
+   "a": 9169,
+   "b": 9236,
+   "t0": 0,
+   "t1": 67,
+   "line": "which kept key joints tied together."
+  },
+  {
+   "shot": "S7i",
+   "a": 9236,
+   "b": 9373,
+   "t0": 0,
+   "t1": 137,
+   "line": "Connectors like these were typically required only in hurricane-prone regions."
+  },
+  {
+   "shot": "S8",
+   "a": 9373,
+   "b": 9473,
+   "t0": 0,
+   "t1": 100,
+   "line": "For most families here, there was no basement to go to."
+  },
+  {
+   "shot": "S8i",
+   "a": 9473,
+   "b": 9561,
+   "t0": 0,
+   "t1": 88,
+   "line": "Official guidance points to the next best option:"
+  },
+  {
+   "shot": "S8",
+   "a": 9561,
+   "b": 9636,
+   "t0": 0,
+   "t1": 75,
+   "line": "an interior room on the lowest floor,"
+  },
+  {
+   "shot": "S8i",
+   "a": 9636,
+   "b": 9755,
+   "t0": 0,
+   "t1": 119,
+   "line": "away from windows."
+  },
+  {
+   "shot": "S9",
+   "a": 9755,
+   "b": 9826,
+   "t0": 0,
+   "t1": 71,
+   "line": "As the tornado moved across the city,"
+  },
+  {
+   "shot": "S9i",
+   "a": 9826,
+   "b": 9909,
+   "t0": 0,
+   "t1": 83,
+   "line": "it tore through neighborhoods, schools,"
+  },
+  {
+   "shot": "S9",
+   "a": 9909,
+   "b": 9976,
+   "t0": 0,
+   "t1": 67,
+   "line": "churches, and fire stations."
+  },
+  {
+   "shot": "S10",
+   "a": 9976,
+   "b": 10103,
+   "t0": 0,
+   "t1": 127,
+   "line": "Along its path also stood one of the city's two major hospitals."
+  },
+  {
+   "shot": "S11",
+   "a": 10103,
+   "b": 10473,
+   "t0": 0,
+   "t1": 370,
+   "line": "Its main frame was strong, and it stayed upright. But a building also depends on its outer shell: its windows and exterior walls. Here, ordinary windows shattered and the exterior was breached."
+  },
+  {
+   "shot": "S12",
+   "a": 10473,
+   "b": 10697,
+   "t0": 0,
+   "t1": 224,
+   "line": "Wind and debris forced their way inside, damaging power, water and gas lines, ventilation, and elevators."
+  },
+  {
+   "shot": "S11",
+   "a": 10697,
+   "b": 10857,
+   "t0": 0,
+   "t1": 160,
+   "line": "That damage inside, not the frame, was the main reason the hospital stopped working."
+  },
+  {
+   "shot": "S13",
+   "a": 10857,
+   "b": 10965,
+   "t0": 0,
+   "t1": 108,
+   "line": "On one floor, the hospital had impact-resistant windows."
+  },
+  {
+   "shot": "S13i",
+   "a": 10965,
+   "b": 11073,
+   "t0": 0,
+   "t1": 108,
+   "line": "Most of those held, while most of the ordinary windows broke."
+  },
+  {
+   "shot": "S14",
+   "a": 11073,
+   "b": 11191,
+   "t0": 0,
+   "t1": 118,
+   "line": "Gravel swept off roofs across the area became flying debris,"
+  },
+  {
+   "shot": "S14i",
+   "a": 11191,
+   "b": 11258,
+   "t0": 0,
+   "t1": 67,
+   "line": "and helped break open building shells."
+  },
+  {
+   "shot": "S22",
+   "a": 11258,
+   "b": 11457,
+   "t0": 0,
+   "t1": 199,
+   "line": "At the time, building codes did not require a hospital's outer shell to withstand flying debris from a tornado."
+  },
+  {
+   "shot": "S10",
+   "a": 11457,
+   "b": 11577,
+   "t0": 0,
+   "t1": 120,
+   "line": "The building remained, yet it could no longer function as a hospital."
+  },
+  {
+   "shot": "S10i",
+   "a": 11577,
+   "b": 11732,
+   "t0": 0,
+   "t1": 155,
+   "line": "And lives were still lost inside."
+  },
+  {
+   "shot": "S15",
+   "a": 11732,
+   "b": 11866,
+   "t0": 0,
+   "t1": 134,
+   "line": "Elsewhere along the path stood large stores like the one from the start."
+  },
+  {
+   "shot": "S16",
+   "a": 11866,
+   "b": 12574,
+   "t0": 0,
+   "t1": 708,
+   "line": "Heavy concrete walls looked strong. But walls this tall did not stand on their own. They relied on the roof above them to hold them steady, while at the bottom, little more than friction held them to the foundation. So the failure began at the top. The wind lifted the light metal roof. Once the roof was gone, the walls had nothing holding them upright, and they toppled at their base."
+  },
+  {
+   "shot": "S17",
+   "a": 12574,
+   "b": 12720,
+   "t0": 0,
+   "t1": 146,
+   "line": "In the stores engineers examined, the roof connections met the wind codes of the time."
+  },
+  {
+   "shot": "S15",
+   "a": 12720,
+   "b": 13041,
+   "t0": 0,
+   "t1": 321,
+   "line": "But most buildings in the damage zone faced winds near or beyond what buildings designed to ordinary wind codes were expected to withstand."
+  },
+  {
+   "shot": "S18",
+   "a": 13041,
+   "b": 13190,
+   "t0": 0,
+   "t1": 149,
+   "line": "Many large buildings also had a designated spot where people were told to shelter."
+  },
+  {
+   "shot": "S18i",
+   "a": 13190,
+   "b": 13311,
+   "t0": 0,
+   "t1": 121,
+   "line": "But those spots were not always chosen based on how the building was built,"
+  },
+  {
+   "shot": "S18",
+   "a": 13311,
+   "b": 13396,
+   "t0": 0,
+   "t1": 85,
+   "line": "and there were no design standards for choosing them."
+  },
+  {
+   "shot": "S19",
+   "a": 13396,
+   "b": 13485,
+   "t0": 0,
+   "t1": 89,
+   "line": "Not every large building failed the same way."
+  },
+  {
+   "shot": "S19i",
+   "a": 13485,
+   "b": 13593,
+   "t0": 0,
+   "t1": 108,
+   "line": "Large metal-frame buildings lost much of their outer paneling,"
+  },
+  {
+   "shot": "S19",
+   "a": 13593,
+   "b": 13679,
+   "t0": 0,
+   "t1": 86,
+   "line": "yet their main steel frames stayed upright."
+  },
+  {
+   "shot": "S20",
+   "a": 13679,
+   "b": 13778,
+   "t0": 0,
+   "t1": 99,
+   "line": "Around 5:50, the tornado left the city."
+  },
+  {
+   "shot": "S21",
+   "a": 13778,
+   "b": 13912,
+   "t0": 0,
+   "t1": 134,
+   "line": "Along its full path, it stayed on the ground for more than twenty-two miles,"
+  },
+  {
+   "shot": "S21i",
+   "a": 13912,
+   "b": 14069,
+   "t0": 0,
+   "t1": 157,
+   "line": "at times up to a mile wide."
+  },
+  {
+   "shot": "A1",
+   "a": 14069,
+   "b": 14136,
+   "t0": 0,
+   "t1": 67,
+   "line": "Across the heavily damaged areas,"
+  },
+  {
+   "shot": "A1i",
+   "a": 14136,
+   "b": 14254,
+   "t0": 0,
+   "t1": 118,
+   "line": "power, water, and gas failed completely."
+  },
+  {
+   "shot": "A2",
+   "a": 14254,
+   "b": 14391,
+   "t0": 0,
+   "t1": 137,
+   "line": "Crews restored service to critical facilities within twenty-four hours."
+  },
+  {
+   "shot": "A3",
+   "a": 14391,
+   "b": 14472,
+   "t0": 0,
+   "t1": 81,
+   "line": "When federal investigators examined the toll,"
+  },
+  {
+   "shot": "A3i",
+   "a": 14472,
+   "b": 14657,
+   "t0": 0,
+   "t1": 185,
+   "line": "they found that more than eight out of every ten lives lost were tied to damaged or failing buildings."
+  },
+  {
+   "shot": "A4",
+   "a": 14657,
+   "b": 14760,
+   "t0": 0,
+   "t1": 103,
+   "line": "More than 7,400 homes were damaged,"
+  },
+  {
+   "shot": "A4i",
+   "a": 14760,
+   "b": 14866,
+   "t0": 0,
+   "t1": 106,
+   "line": "over three thousand of them heavily damaged or destroyed,"
+  },
+  {
+   "shot": "A4",
+   "a": 14866,
+   "b": 14960,
+   "t0": 0,
+   "t1": 94,
+   "line": "along with more than 550 other buildings."
+  },
+  {
+   "shot": "A4i",
+   "a": 14960,
+   "b": 15068,
+   "t0": 0,
+   "t1": 108,
+   "line": "Ten of the city's twenty public schools were heavily damaged,"
+  },
+  {
+   "shot": "A4",
+   "a": 15068,
+   "b": 15180,
+   "t0": 0,
+   "t1": 112,
+   "line": "along with twenty-eight churches and two fire stations."
+  },
+  {
+   "shot": "A5",
+   "a": 15180,
+   "b": 15296,
+   "t0": 0,
+   "t1": 116,
+   "line": "People aged sixty and older faced a far higher risk."
+  },
+  {
+   "shot": "A5i",
+   "a": 15296,
+   "b": 15501,
+   "t0": 0,
+   "t1": 205,
+   "line": "Their fatality rate was about four times that of younger residents."
+  },
+  {
+   "shot": "A6",
+   "a": 15501,
+   "b": 15578,
+   "t0": 0,
+   "t1": 77,
+   "line": "Even measuring the storm was difficult."
+  },
+  {
+   "shot": "A6i",
+   "a": 15578,
+   "b": 15676,
+   "t0": 0,
+   "t1": 98,
+   "line": "The nearest weather radars were more than sixty miles away,"
+  },
+  {
+   "shot": "A6",
+   "a": 15676,
+   "b": 15802,
+   "t0": 0,
+   "t1": 126,
+   "line": "and could only scan the storm from about five thousand feet above the ground."
+  },
+  {
+   "shot": "A12",
+   "a": 15802,
+   "b": 15884,
+   "t0": 0,
+   "t1": 82,
+   "line": "With no direct measurements in the damaged areas,"
+  },
+  {
+   "shot": "A12i",
+   "a": 15884,
+   "b": 16010,
+   "t0": 0,
+   "t1": 126,
+   "line": "investigators estimated the winds near the ground from the damage itself."
+  },
+  {
+   "shot": "A7",
+   "a": 16010,
+   "b": 16137,
+   "t0": 0,
+   "t1": 127,
+   "line": "The National Weather Service rated the Joplin tornado an EF5,"
+  },
+  {
+   "shot": "A7i",
+   "a": 16137,
+   "b": 16288,
+   "t0": 0,
+   "t1": 151,
+   "line": "the top of the scale, with estimated winds over 200 miles per hour."
+  },
+  {
+   "shot": "A7",
+   "a": 16288,
+   "b": 16456,
+   "t0": 0,
+   "t1": 168,
+   "line": "Federal investigators later estimated the peak winds at about 175 miles per hour,"
+  },
+  {
+   "shot": "A7i",
+   "a": 16456,
+   "b": 16625,
+   "t0": 0,
+   "t1": 169,
+   "line": "with an uncertainty of up to twenty-five percent."
+  },
+  {
+   "shot": "A8",
+   "a": 16625,
+   "b": 16719,
+   "t0": 0,
+   "t1": 94,
+   "line": "The wind pattern itself broke expectations."
+  },
+  {
+   "shot": "A8i",
+   "a": 16719,
+   "b": 16812,
+   "t0": 0,
+   "t1": 93,
+   "line": "The core of extreme winds, above EF3,"
+  },
+  {
+   "shot": "A8",
+   "a": 16812,
+   "b": 16937,
+   "t0": 0,
+   "t1": 125,
+   "line": "was about twice as wide as models predicted for a storm this strong."
+  },
+  {
+   "shot": "A8i",
+   "a": 16937,
+   "b": 17042,
+   "t0": 0,
+   "t1": 105,
+   "line": "Even so, up to ninety percent of the tornado's area,"
+  },
+  {
+   "shot": "A8",
+   "a": 17042,
+   "b": 17116,
+   "t0": 0,
+   "t1": 74,
+   "line": "and about four in ten of the fatalities,"
+  },
+  {
+   "shot": "A8i",
+   "a": 17116,
+   "b": 17204,
+   "t0": 0,
+   "t1": 88,
+   "line": "fell in zones rated EF3 or lower."
+  },
+  {
+   "shot": "A9",
+   "a": 17204,
+   "b": 17416,
+   "t0": 0,
+   "t1": 212,
+   "line": "At the time, standard building codes did not account for tornado winds."
+  },
+  {
+   "shot": "A10",
+   "a": 17416,
+   "b": 17490,
+   "t0": 0,
+   "t1": 74,
+   "line": "Lives were also lost outdoors,"
+  },
+  {
+   "shot": "A10i",
+   "a": 17490,
+   "b": 17608,
+   "t0": 0,
+   "t1": 118,
+   "line": "in vehicles, and among people still trying to reach shelter."
+  },
+  {
+   "shot": "A11",
+   "a": 17608,
+   "b": 17682,
+   "t0": 0,
+   "t1": 74,
+   "line": "But some places did protect people."
+  },
+  {
+   "shot": "A11i",
+   "a": 17682,
+   "b": 17759,
+   "t0": 0,
+   "t1": 77,
+   "line": "Among homes that were completely destroyed,"
+  },
+  {
+   "shot": "A11",
+   "a": 17759,
+   "b": 17850,
+   "t0": 0,
+   "t1": 91,
+   "line": "no one who took shelter in a basement lost their life."
+  },
+  {
+   "shot": "A11i",
+   "a": 17850,
+   "b": 17932,
+   "t0": 0,
+   "t1": 82,
+   "line": "And in the few cases investigators documented,"
+  },
+  {
+   "shot": "A11",
+   "a": 17932,
+   "b": 18135,
+   "t0": 0,
+   "t1": 203,
+   "line": "storm shelters inside homes kept everyone inside safe."
+  },
+  {
+   "shot": "L1",
+   "a": 18135,
+   "b": 18262,
+   "t0": 0,
+   "t1": 127,
+   "line": "The federal investigation closed with sixteen recommendations."
+  },
+  {
+   "shot": "L2",
+   "a": 18262,
+   "b": 18387,
+   "t0": 0,
+   "t1": 125,
+   "line": "They targeted three things: understanding tornado winds better,"
+  },
+  {
+   "shot": "L2i",
+   "a": 18387,
+   "b": 18495,
+   "t0": 0,
+   "t1": 108,
+   "line": "strengthening buildings, shelters, and essential utilities,"
+  },
+  {
+   "shot": "L2",
+   "a": 18495,
+   "b": 18634,
+   "t0": 0,
+   "t1": 139,
+   "line": "and improving how warnings reach people and prompt them to act."
+  },
+  {
+   "shot": "L3",
+   "a": 18634,
+   "b": 18732,
+   "t0": 0,
+   "t1": 98,
+   "line": "Years later, that research reshaped major U.S."
+  },
+  {
+   "shot": "L3i",
+   "a": 18732,
+   "b": 18810,
+   "t0": 0,
+   "t1": 78,
+   "line": "design standards. For the first time,"
+  },
+  {
+   "shot": "L3",
+   "a": 18810,
+   "b": 18951,
+   "t0": 0,
+   "t1": 141,
+   "line": "the main model standards for buildings added requirements for tornado wind loads."
+  },
+  {
+   "shot": "L4",
+   "a": 18951,
+   "b": 19218,
+   "t0": 0,
+   "t1": 267,
+   "line": "And the national standard for storm shelters was updated with the investigators' method for tornado loads."
+  },
+  {
+   "shot": "K1",
+   "a": 19218,
+   "b": 19302,
+   "t0": 0,
+   "t1": 84,
+   "line": "If a tornado warning is issued where you live,"
+  },
+  {
+   "shot": "K1i",
+   "a": 19302,
+   "b": 19406,
+   "t0": 0,
+   "t1": 104,
+   "line": "head to a basement, storm shelter, or safe room."
+  },
+  {
+   "shot": "K2",
+   "a": 19406,
+   "b": 19605,
+   "t0": 0,
+   "t1": 199,
+   "line": "If you don't have one, move to an interior room on the lowest floor of a sturdy building, away from windows."
+  },
+  {
+   "shot": "K3",
+   "a": 19605,
+   "b": 19718,
+   "t0": 0,
+   "t1": 113,
+   "line": "And a vehicle is not a safe place during a tornado."
+  },
+  {
+   "shot": "K4",
+   "a": 19718,
+   "b": 19818,
+   "t0": 0,
+   "t1": 100,
+   "line": "Picture your own home. If a warning sounded tonight,"
+  },
+  {
+   "shot": "K4i",
+   "a": 19818,
+   "b": 19935,
+   "t0": 0,
+   "t1": 117,
+   "line": "where would you go?"
+  },
+  {
+   "shot": "K6",
+   "a": 19935,
+   "b": 20012,
+   "t0": 0,
+   "t1": 77,
+   "line": "On May 22, 2011,"
+  },
+  {
+   "shot": "K6i",
+   "a": 20012,
+   "b": 20153,
+   "t0": 0,
+   "t1": 141,
+   "line": "Joplin had seventeen minutes of warning before the tornado touched down."
+  },
+  {
+   "shot": "A11",
+   "a": 20153,
+   "b": 20276,
+   "t0": 0,
+   "t1": 123,
+   "line": "What people needed, in the end, was a place that could hold."
+  },
+  {
+   "shot": "K5",
+   "a": 20276,
+   "b": 20497,
+   "t0": 0,
+   "t1": 221,
+   "line": "This film remembers the 158 people who did not come home."
+  }
+ ],
+ "shots": [
+  {
+   "id": "O1",
+   "size": "toàn cảnh chia đôi",
+   "key": 28,
+   "len": 57,
+   "first": 0,
+   "line": "Sunday, May 22,",
+   "note": ""
+  },
+  {
+   "id": "O1i",
+   "size": "đặc tả",
+   "key": 52,
+   "len": 104,
+   "first": 57,
+   "line": "2011, about 5:34 p.m.",
+   "note": ""
+  },
+  {
+   "id": "O2",
+   "size": "toàn cảnh",
+   "key": 38,
+   "len": 77,
+   "first": 161,
+   "line": "A tornado touched down just west of Joplin,",
+   "note": ""
+  },
+  {
+   "id": "O2i",
+   "size": "đặc tả",
+   "key": 55,
+   "len": 110,
+   "first": 238,
+   "line": "Missouri, and cut a six-mile path across the city.",
+   "note": ""
+  },
+  {
+   "id": "O3",
+   "size": "trung cảnh",
+   "key": 38,
+   "len": 77,
+   "first": 381,
+   "line": "a large store with heavy concrete walls,",
+   "note": ""
+  },
+  {
+   "id": "O4",
+   "size": "cận",
+   "key": 35,
+   "len": 70,
+   "first": 458,
+   "line": "and a wood-frame house with a basement.",
+   "note": ""
+  },
+  {
+   "id": "O4i",
+   "size": "đặc tả",
+   "key": 32,
+   "len": 65,
+   "first": 639,
+   "line": "anyone in the basement survived.",
+   "note": ""
+  },
+  {
+   "id": "O5",
+   "size": "đặc tả",
+   "key": 105,
+   "len": 210,
+   "first": 704,
+   "line": "Why? We'll follow the storm and look straight through the walls.",
+   "note": ""
+  },
+  {
+   "id": "Q1",
+   "size": "toàn cảnh",
+   "key": 66,
+   "len": 132,
+   "first": 914,
+   "line": "In all, 158 lives were lost to that tornado,",
+   "note": ""
+  },
+  {
+   "id": "Q1i",
+   "size": "đặc tả",
+   "key": 38,
+   "len": 76,
+   "first": 1046,
+   "line": "and more than a thousand people were injured.",
+   "note": ""
+  },
+  {
+   "id": "Q2",
+   "size": "trung cảnh",
+   "key": 108,
+   "len": 216,
+   "first": 1122,
+   "line": "It was the first time since 1953 that a single tornado in the United States took more than a hundred lives.",
+   "note": ""
+  },
+  {
+   "id": "Q2i",
+   "size": "đặc tả",
+   "key": 49,
+   "len": 99,
+   "first": 1338,
+   "line": "And its building damage was the costliest on record for a U.S.",
+   "note": ""
+  },
+  {
+   "id": "Q3",
+   "size": "toàn cảnh",
+   "key": 47,
+   "len": 94,
+   "first": 1482,
+   "line": "About fifty thousand people lived in Joplin.",
+   "note": ""
+  },
+  {
+   "id": "Q7",
+   "size": "trung cảnh",
+   "key": 74,
+   "len": 148,
+   "first": 1576,
+   "line": "Roughly four in ten of them lived inside the area the storm was about to damage.",
+   "note": ""
+  },
+  {
+   "id": "Q4",
+   "size": "trung cảnh",
+   "key": 25,
+   "len": 68,
+   "first": 1724,
+   "line": "Many of them felt safe.",
+   "note": ""
+  },
+  {
+   "id": "Q4i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 92,
+   "first": 1774,
+   "line": "A widespread belief was that the way tornadoes moved,",
+   "note": ""
+  },
+  {
+   "id": "Q8",
+   "size": "cận",
+   "key": 83,
+   "len": 167,
+   "first": 2008,
+   "line": "Federal engineering investigators later found no scientific basis for that idea.",
+   "note": ""
+  },
+  {
+   "id": "Q5",
+   "size": "trung cảnh",
+   "key": 29,
+   "len": 70,
+   "first": 2175,
+   "line": "The history seemed to support it.",
+   "note": ""
+  },
+  {
+   "id": "Q6",
+   "size": "trung cảnh",
+   "key": 85,
+   "len": 170,
+   "first": 2234,
+   "line": "Tornadoes in the U.S. are rated from EF0 to EF5, by the damage they cause.",
+   "note": ""
+  },
+  {
+   "id": "Q5i",
+   "size": "đặc tả",
+   "key": 70,
+   "len": 141,
+   "first": 2474,
+   "line": "only one tornado of EF2 strength or higher had struck the city itself,",
+   "note": ""
+  },
+  {
+   "id": "Q9",
+   "size": "toàn cảnh",
+   "key": 34,
+   "len": 68,
+   "first": 2670,
+   "line": "Yet within eighty miles of Joplin,",
+   "note": ""
+  },
+  {
+   "id": "Q9i",
+   "size": "đặc tả",
+   "key": 119,
+   "len": 238,
+   "first": 2738,
+   "line": "182 tornadoes that strong had been recorded over the same decades.",
+   "note": ""
+  },
+  {
+   "id": "W1",
+   "size": "cận",
+   "key": 64,
+   "len": 128,
+   "first": 2976,
+   "line": "To understand what happened next, picture an airplane wing.",
+   "note": ""
+  },
+  {
+   "id": "W2",
+   "size": "đặc tả",
+   "key": 69,
+   "len": 201,
+   "first": 3104,
+   "line": "When fast wind races over a roof, it doesn't just push from the side.",
+   "note": ""
+  },
+  {
+   "id": "E1",
+   "size": "toàn cảnh",
+   "key": 43,
+   "len": 86,
+   "first": 3561,
+   "line": "Hours earlier, on that Sunday afternoon,",
+   "note": ""
+  },
+  {
+   "id": "E1i",
+   "size": "đặc tả",
+   "key": 61,
+   "len": 123,
+   "first": 3647,
+   "line": "conditions over Joplin itself were still relatively calm.",
+   "note": ""
+  },
+  {
+   "id": "E2",
+   "size": "toàn cảnh",
+   "key": 81,
+   "len": 163,
+   "first": 3770,
+   "line": "At 1:30 p.m., forecasters issued a tornado watch for all of southwest Missouri,",
+   "note": ""
+  },
+  {
+   "id": "E2i",
+   "size": "đặc tả",
+   "key": 44,
+   "len": 89,
+   "first": 3933,
+   "line": "meaning tornadoes were possible in the area.",
+   "note": ""
+  },
+  {
+   "id": "E3",
+   "size": "trung cảnh",
+   "key": 82,
+   "len": 165,
+   "first": 4022,
+   "line": "At 3:48, an update noted that a single storm could produce repeating tornadoes,",
+   "note": ""
+  },
+  {
+   "id": "E3i",
+   "size": "đặc tả",
+   "key": 27,
+   "len": 55,
+   "first": 4187,
+   "line": "one after another.",
+   "note": ""
+  },
+  {
+   "id": "E4",
+   "size": "cận",
+   "key": 88,
+   "len": 176,
+   "first": 4242,
+   "line": "Then, at 5:09, the National Weather Service issued a tornado warning for western Jasper County,",
+   "note": ""
+  },
+  {
+   "id": "E4i",
+   "size": "đặc tả",
+   "key": 62,
+   "len": 124,
+   "first": 4418,
+   "line": "including northeast Joplin. A warning is more serious:",
+   "note": ""
+  },
+  {
+   "id": "E5",
+   "size": "trung cảnh",
+   "key": 68,
+   "len": 136,
+   "first": 4658,
+   "line": "At 5:11, the city's outdoor sirens sounded for three minutes.",
+   "note": ""
+  },
+  {
+   "id": "E6",
+   "size": "đặc tả",
+   "key": 65,
+   "len": 130,
+   "first": 4924,
+   "line": "From that moment to touchdown, Joplin had seventeen minutes.",
+   "note": ""
+  },
+  {
+   "id": "E7",
+   "size": "trung cảnh",
+   "key": 69,
+   "len": 139,
+   "first": 5054,
+   "line": "That was longer than the 2008 U.S. average of about fourteen minutes.",
+   "note": ""
+  },
+  {
+   "id": "E8",
+   "size": "trung cảnh",
+   "key": 96,
+   "len": 193,
+   "first": 5193,
+   "line": "So why didn't seventeen minutes get everyone to safety?",
+   "note": ""
+  },
+  {
+   "id": "E13",
+   "size": "cận",
+   "key": 84,
+   "len": 168,
+   "first": 5480,
+   "line": "Many residents felt that sirens and warnings went off too often for tornadoes that never came,",
+   "note": ""
+  },
+  {
+   "id": "E13i",
+   "size": "đặc tả",
+   "key": 58,
+   "len": 117,
+   "first": 5648,
+   "line": "even though the sirens sounded only about once a year on average.",
+   "note": ""
+  },
+  {
+   "id": "E9",
+   "size": "cận",
+   "key": 33,
+   "len": 122,
+   "first": 5854,
+   "line": "It cannot tell you where a storm is,",
+   "note": ""
+  },
+  {
+   "id": "E9i",
+   "size": "đặc tả",
+   "key": 67,
+   "len": 135,
+   "first": 5921,
+   "line": "or how bad it has become. So people went looking for more information,",
+   "note": ""
+  },
+  {
+   "id": "E10",
+   "size": "toàn cảnh",
+   "key": 56,
+   "len": 112,
+   "first": 6178,
+   "line": "Even for those ready to act, the options were few.",
+   "note": ""
+  },
+  {
+   "id": "E10i",
+   "size": "đặc tả",
+   "key": 56,
+   "len": 112,
+   "first": 6290,
+   "line": "About eighty-two percent of homes in Joplin had no basement.",
+   "note": ""
+  },
+  {
+   "id": "E14",
+   "size": "đặc tả",
+   "key": 68,
+   "len": 136,
+   "first": 6402,
+   "line": "There were no public storm shelters anywhere in the city or the county.",
+   "note": ""
+  },
+  {
+   "id": "E12",
+   "size": "toàn cảnh",
+   "key": 85,
+   "len": 170,
+   "first": 6538,
+   "line": "Investigators later found that what finally moved people to take cover was rarely a siren on its own.",
+   "note": ""
+  },
+  {
+   "id": "E12i",
+   "size": "đặc tả",
+   "key": 38,
+   "len": 77,
+   "first": 6708,
+   "line": "It was seeing the storm, hearing it,",
+   "note": ""
+  },
+  {
+   "id": "E11",
+   "size": "trung cảnh",
+   "key": 66,
+   "len": 132,
+   "first": 6876,
+   "line": "If you lived in a house like this, with no basement and a warning sounding,",
+   "note": ""
+  },
+  {
+   "id": "E11i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 119,
+   "first": 7008,
+   "line": "where would you go?",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "size": "toàn cảnh",
+   "key": 78,
+   "len": 156,
+   "first": 7127,
+   "line": "At about 5:34, the tornado touched down just west of the city limits.",
+   "note": ""
+  },
+  {
+   "id": "S2",
+   "size": "toàn cảnh",
+   "key": 44,
+   "len": 89,
+   "first": 7283,
+   "line": "Rain wrapped around it, hiding its shape.",
+   "note": ""
+  },
+  {
+   "id": "S2i",
+   "size": "đặc tả",
+   "key": 69,
+   "len": 138,
+   "first": 7372,
+   "line": "From the ground, many people could not tell what was coming until it was close.",
+   "note": ""
+  },
+  {
+   "id": "S1i",
+   "size": "đặc tả",
+   "key": 35,
+   "len": 70,
+   "first": 7554,
+   "line": "it moved through the western outskirts.",
+   "note": ""
+  },
+  {
+   "id": "S3",
+   "size": "trung cảnh",
+   "key": 19,
+   "len": 164,
+   "first": 7624,
+   "line": "At 5:38,",
+   "note": ""
+  },
+  {
+   "id": "S3i",
+   "size": "đặc tả",
+   "key": 35,
+   "len": 71,
+   "first": 7662,
+   "line": "it crossed into Joplin itself.",
+   "note": ""
+  },
+  {
+   "id": "S4",
+   "size": "toàn cảnh",
+   "key": 71,
+   "len": 143,
+   "first": 8028,
+   "line": "Across the neighborhoods in its path stood rows of wood-frame homes.",
+   "note": ""
+  },
+  {
+   "id": "S5",
+   "size": "trung cảnh",
+   "key": 174,
+   "len": 349,
+   "first": 8171,
+   "line": "A wood-frame house works like a single chain: the roof rests on the walls, and the walls rest on the foundation. The wind doesn't have to break every link, only the weakest one.",
+   "note": ""
+  },
+  {
+   "id": "S6",
+   "size": "đặc tả",
+   "key": 98,
+   "len": 196,
+   "first": 8520,
+   "line": "When engineers examined the homes that failed in Joplin, the walls and roofs themselves were rarely what broke.",
+   "note": ""
+  },
+  {
+   "id": "S7",
+   "size": "trung cảnh",
+   "key": 62,
+   "len": 125,
+   "first": 8919,
+   "line": "One wood-frame apartment building held up much better than typical homes.",
+   "note": ""
+  },
+  {
+   "id": "S7i",
+   "size": "đặc tả",
+   "key": 62,
+   "len": 137,
+   "first": 9044,
+   "line": "A key difference was strong metal hardware called hurricane connectors,",
+   "note": ""
+  },
+  {
+   "id": "S8",
+   "size": "cận",
+   "key": 50,
+   "len": 100,
+   "first": 9373,
+   "line": "For most families here, there was no basement to go to.",
+   "note": ""
+  },
+  {
+   "id": "S8i",
+   "size": "đặc tả",
+   "key": 44,
+   "len": 119,
+   "first": 9473,
+   "line": "Official guidance points to the next best option:",
+   "note": ""
+  },
+  {
+   "id": "S9",
+   "size": "toàn cảnh",
+   "key": 35,
+   "len": 71,
+   "first": 9755,
+   "line": "As the tornado moved across the city,",
+   "note": ""
+  },
+  {
+   "id": "S9i",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 83,
+   "first": 9826,
+   "line": "it tore through neighborhoods, schools,",
+   "note": ""
+  },
+  {
+   "id": "S10",
+   "size": "toàn cảnh",
+   "key": 63,
+   "len": 127,
+   "first": 9976,
+   "line": "Along its path also stood one of the city's two major hospitals.",
+   "note": ""
+  },
+  {
+   "id": "S11",
+   "size": "trung cảnh",
+   "key": 185,
+   "len": 370,
+   "first": 10103,
+   "line": "Its main frame was strong, and it stayed upright. But a building also depends on its outer shell: its windows and exterior walls. Here, ordinary windows shattered and the exterior was breached.",
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "size": "cận",
+   "key": 112,
+   "len": 224,
+   "first": 10473,
+   "line": "Wind and debris forced their way inside, damaging power, water and gas lines, ventilation, and elevators.",
+   "note": ""
+  },
+  {
+   "id": "S13",
+   "size": "đặc tả",
+   "key": 54,
+   "len": 108,
+   "first": 10857,
+   "line": "On one floor, the hospital had impact-resistant windows.",
+   "note": ""
+  },
+  {
+   "id": "S13i",
+   "size": "cận",
+   "key": 54,
+   "len": 108,
+   "first": 10965,
+   "line": "Most of those held, while most of the ordinary windows broke.",
+   "note": ""
+  },
+  {
+   "id": "S14",
+   "size": "trung cảnh",
+   "key": 59,
+   "len": 118,
+   "first": 11073,
+   "line": "Gravel swept off roofs across the area became flying debris,",
+   "note": ""
+  },
+  {
+   "id": "S14i",
+   "size": "đặc tả",
+   "key": 33,
+   "len": 67,
+   "first": 11191,
+   "line": "and helped break open building shells.",
+   "note": ""
+  },
+  {
+   "id": "S22",
+   "size": "cận",
+   "key": 99,
+   "len": 199,
+   "first": 11258,
+   "line": "At the time, building codes did not require a hospital's outer shell to withstand flying debris from a tornado.",
+   "note": ""
+  },
+  {
+   "id": "S10i",
+   "size": "đặc tả",
+   "key": 77,
+   "len": 155,
+   "first": 11577,
+   "line": "And lives were still lost inside.",
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "size": "toàn cảnh",
+   "key": 67,
+   "len": 321,
+   "first": 11732,
+   "line": "Elsewhere along the path stood large stores like the one from the start.",
+   "note": ""
+  },
+  {
+   "id": "S16",
+   "size": "trung cảnh",
+   "key": 354,
+   "len": 708,
+   "first": 11866,
+   "line": "Heavy concrete walls looked strong. But walls this tall did not stand on their own. They relied on the roof above them to hold them steady, while at the bottom, little more than friction held them to the foundation. So the failure began at the top. The wind lifted the light metal roof. Once the roof was gone, the walls had nothing holding them upright, and they toppled at their base.",
+   "note": ""
+  },
+  {
+   "id": "S17",
+   "size": "cận",
+   "key": 73,
+   "len": 146,
+   "first": 12574,
+   "line": "In the stores engineers examined, the roof connections met the wind codes of the time.",
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "size": "trung cảnh",
+   "key": 74,
+   "len": 149,
+   "first": 13041,
+   "line": "Many large buildings also had a designated spot where people were told to shelter.",
+   "note": ""
+  },
+  {
+   "id": "S18i",
+   "size": "đặc tả",
+   "key": 60,
+   "len": 121,
+   "first": 13190,
+   "line": "But those spots were not always chosen based on how the building was built,",
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "size": "trung cảnh",
+   "key": 44,
+   "len": 89,
+   "first": 13396,
+   "line": "Not every large building failed the same way.",
+   "note": ""
+  },
+  {
+   "id": "S19i",
+   "size": "đặc tả",
+   "key": 54,
+   "len": 108,
+   "first": 13485,
+   "line": "Large metal-frame buildings lost much of their outer paneling,",
+   "note": ""
+  },
+  {
+   "id": "S20",
+   "size": "toàn cảnh",
+   "key": 49,
+   "len": 99,
+   "first": 13679,
+   "line": "Around 5:50, the tornado left the city.",
+   "note": ""
+  },
+  {
+   "id": "S21",
+   "size": "toàn cảnh",
+   "key": 67,
+   "len": 134,
+   "first": 13778,
+   "line": "Along its full path, it stayed on the ground for more than twenty-two miles,",
+   "note": ""
+  },
+  {
+   "id": "S21i",
+   "size": "đặc tả",
+   "key": 78,
+   "len": 157,
+   "first": 13912,
+   "line": "at times up to a mile wide.",
+   "note": ""
+  },
+  {
+   "id": "A1",
+   "size": "toàn cảnh",
+   "key": 33,
+   "len": 67,
+   "first": 14069,
+   "line": "Across the heavily damaged areas,",
+   "note": ""
+  },
+  {
+   "id": "A1i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 118,
+   "first": 14136,
+   "line": "power, water, and gas failed completely.",
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "size": "trung cảnh",
+   "key": 68,
+   "len": 137,
+   "first": 14254,
+   "line": "Crews restored service to critical facilities within twenty-four hours.",
+   "note": ""
+  },
+  {
+   "id": "A3",
+   "size": "cận",
+   "key": 40,
+   "len": 81,
+   "first": 14391,
+   "line": "When federal investigators examined the toll,",
+   "note": ""
+  },
+  {
+   "id": "A3i",
+   "size": "đặc tả",
+   "key": 92,
+   "len": 185,
+   "first": 14472,
+   "line": "they found that more than eight out of every ten lives lost were tied to damaged or failing buildings.",
+   "note": ""
+  },
+  {
+   "id": "A4",
+   "size": "toàn cảnh",
+   "key": 51,
+   "len": 112,
+   "first": 14657,
+   "line": "More than 7,400 homes were damaged,",
+   "note": ""
+  },
+  {
+   "id": "A4i",
+   "size": "đặc tả",
+   "key": 53,
+   "len": 108,
+   "first": 14760,
+   "line": "over three thousand of them heavily damaged or destroyed,",
+   "note": ""
+  },
+  {
+   "id": "A5",
+   "size": "trung cảnh",
+   "key": 58,
+   "len": 116,
+   "first": 15180,
+   "line": "People aged sixty and older faced a far higher risk.",
+   "note": ""
+  },
+  {
+   "id": "A5i",
+   "size": "đặc tả",
+   "key": 102,
+   "len": 205,
+   "first": 15296,
+   "line": "Their fatality rate was about four times that of younger residents.",
+   "note": ""
+  },
+  {
+   "id": "A6",
+   "size": "toàn cảnh",
+   "key": 38,
+   "len": 126,
+   "first": 15501,
+   "line": "Even measuring the storm was difficult.",
+   "note": ""
+  },
+  {
+   "id": "A6i",
+   "size": "đặc tả",
+   "key": 49,
+   "len": 98,
+   "first": 15578,
+   "line": "The nearest weather radars were more than sixty miles away,",
+   "note": ""
+  },
+  {
+   "id": "A12",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 82,
+   "first": 15802,
+   "line": "With no direct measurements in the damaged areas,",
+   "note": ""
+  },
+  {
+   "id": "A12i",
+   "size": "cận",
+   "key": 63,
+   "len": 126,
+   "first": 15884,
+   "line": "investigators estimated the winds near the ground from the damage itself.",
+   "note": ""
+  },
+  {
+   "id": "A7",
+   "size": "trung cảnh",
+   "key": 63,
+   "len": 168,
+   "first": 16010,
+   "line": "The National Weather Service rated the Joplin tornado an EF5,",
+   "note": ""
+  },
+  {
+   "id": "A7i",
+   "size": "đặc tả",
+   "key": 75,
+   "len": 169,
+   "first": 16137,
+   "line": "the top of the scale, with estimated winds over 200 miles per hour.",
+   "note": ""
+  },
+  {
+   "id": "A8",
+   "size": "toàn cảnh",
+   "key": 47,
+   "len": 125,
+   "first": 16625,
+   "line": "The wind pattern itself broke expectations.",
+   "note": ""
+  },
+  {
+   "id": "A8i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 105,
+   "first": 16719,
+   "line": "The core of extreme winds, above EF3,",
+   "note": ""
+  },
+  {
+   "id": "A9",
+   "size": "cận",
+   "key": 106,
+   "len": 212,
+   "first": 17204,
+   "line": "At the time, standard building codes did not account for tornado winds.",
+   "note": ""
+  },
+  {
+   "id": "A10",
+   "size": "trung cảnh",
+   "key": 37,
+   "len": 74,
+   "first": 17416,
+   "line": "Lives were also lost outdoors,",
+   "note": ""
+  },
+  {
+   "id": "A10i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 118,
+   "first": 17490,
+   "line": "in vehicles, and among people still trying to reach shelter.",
+   "note": ""
+  },
+  {
+   "id": "A11",
+   "size": "cận",
+   "key": 37,
+   "len": 203,
+   "first": 17608,
+   "line": "But some places did protect people.",
+   "note": ""
+  },
+  {
+   "id": "A11i",
+   "size": "đặc tả",
+   "key": 38,
+   "len": 82,
+   "first": 17682,
+   "line": "Among homes that were completely destroyed,",
+   "note": ""
+  },
+  {
+   "id": "L1",
+   "size": "trung cảnh",
+   "key": 63,
+   "len": 127,
+   "first": 18135,
+   "line": "The federal investigation closed with sixteen recommendations.",
+   "note": ""
+  },
+  {
+   "id": "L2",
+   "size": "toàn cảnh",
+   "key": 62,
+   "len": 139,
+   "first": 18262,
+   "line": "They targeted three things: understanding tornado winds better,",
+   "note": ""
+  },
+  {
+   "id": "L2i",
+   "size": "đặc tả",
+   "key": 54,
+   "len": 108,
+   "first": 18387,
+   "line": "strengthening buildings, shelters, and essential utilities,",
+   "note": ""
+  },
+  {
+   "id": "L3",
+   "size": "trung cảnh",
+   "key": 49,
+   "len": 141,
+   "first": 18634,
+   "line": "Years later, that research reshaped major U.S.",
+   "note": ""
+  },
+  {
+   "id": "L3i",
+   "size": "đặc tả",
+   "key": 39,
+   "len": 78,
+   "first": 18732,
+   "line": "design standards. For the first time,",
+   "note": ""
+  },
+  {
+   "id": "L4",
+   "size": "cận",
+   "key": 133,
+   "len": 267,
+   "first": 18951,
+   "line": "And the national standard for storm shelters was updated with the investigators' method for tornado loads.",
+   "note": ""
+  },
+  {
+   "id": "K1",
+   "size": "trung cảnh",
+   "key": 42,
+   "len": 84,
+   "first": 19218,
+   "line": "If a tornado warning is issued where you live,",
+   "note": ""
+  },
+  {
+   "id": "K1i",
+   "size": "đặc tả",
+   "key": 52,
+   "len": 104,
+   "first": 19302,
+   "line": "head to a basement, storm shelter, or safe room.",
+   "note": ""
+  },
+  {
+   "id": "K2",
+   "size": "cận",
+   "key": 99,
+   "len": 199,
+   "first": 19406,
+   "line": "If you don't have one, move to an interior room on the lowest floor of a sturdy building, away from windows.",
+   "note": ""
+  },
+  {
+   "id": "K3",
+   "size": "trung cảnh",
+   "key": 56,
+   "len": 113,
+   "first": 19605,
+   "line": "And a vehicle is not a safe place during a tornado.",
+   "note": ""
+  },
+  {
+   "id": "K4",
+   "size": "toàn cảnh",
+   "key": 50,
+   "len": 100,
+   "first": 19718,
+   "line": "Picture your own home. If a warning sounded tonight,",
+   "note": ""
+  },
+  {
+   "id": "K4i",
+   "size": "đặc tả",
+   "key": 58,
+   "len": 117,
+   "first": 19818,
+   "line": "where would you go?",
+   "note": ""
+  },
+  {
+   "id": "K6",
+   "size": "cận",
+   "key": 38,
+   "len": 77,
+   "first": 19935,
+   "line": "On May 22, 2011,",
+   "note": ""
+  },
+  {
+   "id": "K6i",
+   "size": "đặc tả",
+   "key": 70,
+   "len": 141,
+   "first": 20012,
+   "line": "Joplin had seventeen minutes of warning before the tornado touched down.",
+   "note": ""
+  },
+  {
+   "id": "K5",
+   "size": "toàn cảnh",
+   "key": 110,
+   "len": 221,
+   "first": 20276,
+   "line": "This film remembers the 158 people who did not come home.",
+   "note": ""
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "EP001-joplin-2011/voice.wav",
+  "sfx": "EP001-joplin-2011/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.1652,
+  "music": "EP001-joplin-2011/music.wav",
+  "musicVol": 0.094
+ }
+}

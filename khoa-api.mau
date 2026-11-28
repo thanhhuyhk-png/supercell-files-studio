@@ -1,0 +1,28 @@
+# Sao chép tệp này thành `.env` ngay tại thư mục gốc của kit rồi điền khóa API của riêng bạn.
+# TUYỆT ĐỐI không gửi tệp `.env` cho ai và không đẩy lên GitHub (đã nằm trong .gitignore và .claude/settings.json).
+
+# Google AI Studio (Gemini 4 Argon / Carbon / Hydrogen): phản biện chéo B1, QC âm thanh & hình ảnh B4/B8.
+# Lấy khóa: https://aistudio.google.com/apikey
+GEMINI_API_KEY=
+
+# ElevenLabs: thu giọng đọc tiếng Anh (eleven_v4), xuất mốc từng chữ (words.json) và tạo tiếng động SFX.
+# Lấy khóa: https://elevenlabs.io -> Developers -> API Keys -> Create API Key
+ELEVENLABS_API_KEY=
+
+# Tùy chọn xoay 2 khóa ElevenLabs (tools/kelano/wi.py tự chuyển sang khóa _2 khi khóa _1 hết credit):
+# ELEVENLABS_API_KEY_1=
+# ELEVENLABS_API_KEY_2=
+
+# Anthropic Claude API (tùy chọn khi chạy script phản biện độc lập ngoài phiên chat):
+# Lấy khóa: https://console.anthropic.com/settings/keys
+ANTHROPIC_API_KEY=
+
+# RunPod API (khuyến nghị khi render tập 12-20 phút bằng Remotion/Blender trên GPU đám mây ~0,50 USD/tập):
+# Lấy khóa: https://www.runpod.io/console/user/settings
+RUNPOD_API_KEY=
+
+# X API Bearer Token (tùy chọn nếu dùng tools/nghien-cuu/x-dem-song.py đo sóng chủ đề):
+X_BEARER_TOKEN=
+
+# GPM Login API cục bộ (tùy chọn nếu dùng tools/gpm/ hỗ trợ tải lên chế độ Riêng tư):
+GPM_API_BASE=http://127.0.0.1:19995

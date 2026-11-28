@@ -1,0 +1,26 @@
+# Khóa API và cấu hình riêng từng máy: KHÔNG BAO GIỜ commit
+.env
+*.env
+khoa-api.env
+*key*
+cookies/
+kiem-may.md
+
+# Thư viện & bộ nhớ đệm
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Media nặng & đầu ra render
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.m4a
+*.mp3
+*.log
+studio/out/
+studio/sheet-*.jpg
+_tam/
