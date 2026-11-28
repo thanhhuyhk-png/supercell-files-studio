@@ -103,3 +103,25 @@ Còn 1 vòng phản biện (trần 5) sau khi chủ kênh quyết.
 | 🟡 Địa danh OKC/Moore gây rối | DECLINE | Bản đồ góc khung ở B4 xử lý |
 
 **Trạng thái phản biện:** đã chạm **trần 5 vòng** (`swarm-phan-bien-egm`) mà **chưa có vòng sạch**. Không có Churn (mỗi vòng lỗi mới, càng về sau càng nhỏ; vòng 4–5 do giám khảo được đọc nguồn). Bản 8 đã sửa cả 2 lỗi chặn vòng 5 nhưng **chưa được phản biện lại** → báo chủ kênh quyết: chốt B1 hay mở thêm 1 vòng ngoài trần.
+
+## Vòng 6 — ngoài trần, chủ kênh cho chạy (2026-11-28) · Gemini 4 Neon XHigh qua agy, được đọc `nguon/*.txt`
+Biên bản: `b1-phan-bien-vong6-neon-xhigh-co-nguon.md`. Kết luận giám khảo: **ĐẠT CÓ ĐIỀU KIỆN** (1 🔴, 8 🟡, 10 🟢). Mọi mục đã đối chiếu lại với nguồn trước khi sửa → **bản 9**.
+
+| Mục | Phân xử | Sửa |
+|---|---|---|
+| 🔴 Trường thứ nhất "Teachers moved the rest…" — sai NIST 4.3 (phần lớn trú theo kế hoạch ở hành lang, chỉ khu 400 chuyển phút chót) và ngụ ý trường 1 làm tốt hơn trường 2 (NIST 4.2: trường 2 cũng đón sớm, cũng chuyển vào nhà vệ sinh phút chót) | PROPOSE FIX — đúng | "At both schools…" kể chung cho cả hai; #69 sửa thành "cả hai trường" |
+| 🟡 Email "hundreds of local leaders" ngay sau dân số Moore; thứ tự đón sớm/quyết định; "buses out into the storm" khi 1:00–1:30 chưa có dông | PROPOSE FIX | "about four hundred… across the region"; "Between one and one-thirty… not to run the buses"; "some kept coming" |
+| 🟡 "was a choice" + "there was none" → ngụ ý đổ lỗi | PROPOSE FIX | "left entirely voluntary"; bỏ vế nhắc lại trường/bệnh viện (đã nói ở câu NIST) |
+| 🟡 Newcastle "two pieces" — FEMA chỉ thấy 1, số 2 do hàng xóm kể | PROPOSE FIX | "flying metal punched through" |
+| 🟡 Câu kết "The question that remains" ngụ ý Moore nay chưa đổi (#36 TREO) | PROPOSE FIX | "For any town in a tornado's path, the question is still…" |
+| 🟡 "its second Tornado Emergency" không gắn NIST | PROPOSE FIX | "another Tornado Emergency"; 1999 "a Tornado Emergency" |
+| 🟡 Mở phim nhắc 13 người mất ở nhà + cửa hàng/cơ sở kinh doanh nhưng Đoạn 5 không khép | PROPOSE FIX | Thêm: quy chuẩn nhà chỉ cỡ EF1 (#39); nhiều người mất ở nhà đã trú trong tủ/bồn tắm (#70, NWS-SA Phụ lục C — không nêu số vì bản trích PDF lẫn dòng); 4 người ở cửa hàng tiện lợi và cơ sở kinh doanh |
+| 🟡 Bỏ mất câu hỏi số 1 của khán giả "Why Moore?" | PROPOSE FIX (giới hạn) | Một câu: các báo cáo chính thức không trả lời, chỉ ghi số lần bị đánh (#71). Không đọc giả thuyết địa hình/"nam châm" (#35 vẫn TREO), không theo khung đối thủ |
+| 🟡 Tài liệu kế hoạch 00/01 còn 318 mph, 3:15, "không có hầm", đoạn 31/5 | PROPOSE FIX | Đồng bộ với bản 9 |
+| 🟢 1999 "largest the state had recorded"; thiếu Del City/Midwest City; "western end"; "shelter areas"; "engineers"; "right next to"; ngữ pháp "which"; "had had"; "Early that afternoon" lặp | PROPOSE FIX | Sửa hết |
+| 🟢 Bảng dữ kiện #33 (47 gồm cả lũ), #41 (chú thích 17), #58 (bồn 10 tấn rỗng), #59 (EF 2007), #37 (dông 2:00 PM) | PROPOSE FIX | Sửa bảng |
+| 🟢 Dời câu 2010 xuống sau đoạn phòng an toàn | DECLINE | Giữ thứ tự thời gian 1999 → 2003 → 2010 rồi mới tới chương trình phòng an toàn |
+
+**Churn:** có **một chỗ lặp vùng** — đoạn trường thứ nhất sửa ở vòng 5 (thêm #69) bị vòng 6 bắt lại vì kể lệch giữa hai trường. Bản 9 kể chung cho cả hai trường đúng NIST 4.2 + 4.3, nên vùng này đóng. Các mục khác là lỗi mới, nhỏ dần.
+
+**Bản 9:** ~1.548 chữ (~10,4 phút); quét chính sách 0 CHẶN / 0 CẢNH BÁO; 0 câu lặp; câu "Why Moore" gắn #71 (không dùng dòng TREO).

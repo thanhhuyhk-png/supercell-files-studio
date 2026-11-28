@@ -14,13 +14,13 @@ Bình luận top của 2 video đối thủ cùng đề (yt-dlp, 2026-11-28; Alf
 → Cầu cảm xúc: **"vì sao một nơi bị đánh mãi"** + **"trẻ em và trường học"** + **"trốn ở đâu thì sống"**. Cảnh báo/còi gần như không ai bàn → khoảng trống để kể (giá trị mới).
 
 ## Câu hỏi trung tâm (một câu)
-**Moore có cảnh báo sớm và hàng nghìn hầm trú gia đình — nhưng 3:15 chiều thứ Hai, trẻ em ở trường và nhiều người không ở nhà; nơi họ đang ở không có chỗ trú.** → **sau vòng 4 (giám khảo đọc nguồn):** 13/24 người mất ở trong nhà không có hầm; trục chủ kênh chốt: **khoảng trống chỗ trú** (hầm gia đình chưa phủ hết + trường/bệnh viện/cửa hàng không có phòng an toàn)
+**Moore có cảnh báo sớm và hàng nghìn hầm trú gia đình — nhưng 3:15 chiều thứ Hai, trẻ em ở trường và nhiều người không ở nhà; nơi họ đang ở không có chỗ trú.** → **sau vòng 4 (giám khảo đọc nguồn):** 13/24 người mất ở trong nhà (nguồn không nói nhà đó có hầm hay không; nhiều người đã trú trong tủ/bồn tắm — NWS-SA Phụ lục C); trục chủ kênh chốt: **khoảng trống chỗ trú** (hầm gia đình chưa phủ hết + trường/bệnh viện/cửa hàng không có phòng an toàn)
 
 ## Mạch cảm xúc (không ép số phần)
 1. **Mở lạnh — sợ hãi có trật tự:** màn hình đồng hồ 3:01 PM, ba chữ TORNADO EMERGENCY. "The National Weather Service office in Norman had issued this warning only twice before. Both times, for the same city." → tò mò + ớn lạnh.
-2. **Quá khứ — ký ức của thành phố:** 1999 (F5, 36 người, radar đo 318 mph) → 2003 (F4, 21 phút báo trước, 0 người mất). Cảm giác: *thành phố đã học được* — hy vọng.
+2. **Quá khứ — ký ức của thành phố:** 1999 (F5, 36 người, radar đo trên 300 mph) → 2003 (F4, 21 phút báo trước, 0 người mất). Cảm giác: *thành phố đã học được* — hy vọng.
 3. **Chuẩn bị — tự tin:** gần 10.000 phòng an toàn khắp bang, hướng dẫn liên bang viết lại sau lốc Moore. Người xem nghĩ "lần này sẽ ổn".
-4. **20/5/2013 theo phút — căng:** 2:40 cảnh báo (16 phút, dài hơn trung bình toàn quốc), 2:56 chạm đất, 3:01 Tornado Emergency, 3:15 vào Moore, còi 6 lần.
+4. **20/5/2013 theo phút — căng:** 2:40 cảnh báo (16 phút, dài hơn trung bình toàn quốc), 2:56 chạm đất, 3:01 Tornado Emergency, 3:16 vào Moore (NIST 3.2), còi 6 lần.
 5. **Cú đánh — vỡ kỳ vọng:** hai trường tiểu học và bệnh viện duy nhất **không có phòng an toàn**; khu trú định sẵn không giữ được. Ẩn dụ: 7 chấm sáng nhỏ tắt — không hình người, không tên.
 6. **Điều đã giữ người — nhẹ lại:** trường thứ hai bị phá hủy trong giờ học, không ai thiệt mạng; phòng nhỏ tường gạch cốt thép đứng vững hơn hành lang; phòng an toàn đúng chuẩn đều giữ người.
 7. **Bài học + tưởng niệm:** khoảng trống không nằm ở cảnh báo mà ở **nơi trú của những tòa nhà công cộng**; lời khuyên trú ẩn chính thức; 24 chấm sáng.

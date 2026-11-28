@@ -26,7 +26,7 @@
 |---|---|---|
 | Câu hỏi trung tâm | "Vì sao Moore bị đánh mãi" (lời nguyền, địa hình) | **"Cảnh báo sớm, hàng nghìn hầm trú — vì sao vẫn mất người?" → trục chốt: khoảng trống chỗ trú (hầm là tự nguyện)** |
 | Trục kể | 2013 là chính, 1999 làm nền | **Ba lần Tornado Emergency** (1999 → 2003 → 2013): mỗi lần thành phố học được gì |
-| Dữ kiện khai thác | cảnh quay, bản tin | NIST SP 1164 (16 phút báo trước, còi 6 lần, không công trình nào có phòng an toàn), FEMA P-1020 (gần 10.000 phòng an toàn sau 1999/2003, hướng dẫn liên bang viết lại sau Moore) — **3/3 video đối thủ không nhắc 16 phút và 10.000** |
+| Dữ kiện khai thác | cảnh quay, bản tin | NIST SP 1164 (16 phút báo trước, còi 6 lần, cả 3 công trình NIST khảo sát — hai trường, bệnh viện — không có phòng an toàn), FEMA P-1020 (gần 10.000 phòng an toàn sau 1999/2003, hướng dẫn liên bang viết lại sau Moore) — **3/3 video đối thủ không nhắc 16 phút và 10.000** |
 | Trực quan Remotion | cảnh quay thật | Bảng "ba cảnh báo" xếp chồng theo năm; bản đồ ba đường lốc chồng lên Moore; phố Mỹ 2D có hư hại liền mạch (thư viện đợt 1–2); bản đồ phủ chỗ trú (không dùng mặt cắt tường kiểu EP001) |
 | Bài học | trú khi nghe còi | Cảnh báo đã tới sớm (36 phút tới Moore); **hầm trú là tự nguyện ở mọi loại công trình** (NIST) — trường, cơ sở kinh doanh, nhà ở; phòng an toàn xây đúng thì giữ người |
 
@@ -49,10 +49,10 @@
 
 ## 4. Khung sườn (bản 3, sau phản biện; ~1.440 chữ ≈ 10 phút)
 1. **0–6 % Mở lạnh:** 3:01 PM Tornado Emergency; theo điều tra liên bang, Norman mới dùng 2 lần trước đó, cả hai cho Moore; 24 người mất.
-2. **6–24 % 1999 + 2003 (gộp):** F5 1999 (6:23 PM, 318 mph gần Bridge Creek, 36 người, ~583 bị thương); F4 2003 (21 phút, 0 người mất); gần 10.000 phòng an toàn, hơn 3.000 hầm trú gia đình ở Moore.
+2. **6–24 % 1999 + 2003 (gộp):** F5 1999 (6:23 PM, trên 300 mph gần Bridge Creek, 36 người, ~583 bị thương); F4 2003 (21 phút, 0 người mất); gần 10.000 phòng an toàn, hơn 3.000 hầm trú gia đình ở Moore.
 3. **24–44 % 20/5/2013 trước cú đánh:** Shawnee 19/5; dryline; 2:40 cảnh báo; tỉ lệ báo nhầm 25 % vs 74 %; 2:56 chạm đất (16 phút; còn hơn nửa giờ tới Moore); 3:01; còi 6 lần; Moore không có hầm trú công cộng.
 4. **44–68 % Cú đánh:** 3:15; bồn 10 tấn; ba đường lốc gần trùng (trả lời "vì sao Moore" bằng hồ sơ); hai trường trong đường lốc, không trường nào có phòng an toàn; 7 chấm sáng; bệnh viện duy nhất; I-35; 3:35; số liệu.
-5. **68–86 % Chỗ trú nói gì:** NIST (không phòng an toàn, khu trú định sẵn hỏng, phòng nhỏ tường gạch cốt thép tốt hơn); FEMA (hơn 100 phòng an toàn trong/gần đường lốc giữ người; điểm yếu cửa cũ, hầm gara, chưa đăng ký); **31/5: nỗi sợ đẩy người ra đường** (7 % → 18,3 %); kết luận "nơi có chỗ trú thật thì giữ được người".
+5. **68–86 % Chỗ trú nói gì:** NIST (không phòng an toàn, khu trú định sẵn hỏng, phòng nhỏ tường gạch cốt thép tốt hơn); FEMA (hơn 100 phòng an toàn trong/gần đường lốc giữ người; điểm yếu cửa cũ, hầm gara, chưa đăng ký) (đoạn 31/5 đã cắt sau phản biện vòng 2); kết luận "nơi có chỗ trú thật thì giữ được người".
 6. **86–100 % Bài học + tưởng niệm:** hướng dẫn trú ẩn; đăng ký hầm; hỏi chỗ trú ở trường/nơi làm; 36 + 24 chấm sáng.
 (Thẻ/bản đồ đoạn 44–68 % ≤ 35 % thời lượng.)
 
