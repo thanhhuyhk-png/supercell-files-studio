@@ -55,3 +55,6 @@ Dựng một bộ 5 bản nhạc nền không lời phủ trọn mạch cảm x�
 ## 5. Thư viện 3D bão (Blender, 0 credit)
 - `tools/blender/thu-vien-bao/` (xem README cùng thư mục): 4 dạng lốc, 5 kiểu công trình × 3 mức hư hại, đạo cụ phố, sa bàn cắt ngang + bóng người, 4 kiểu ánh sáng, máy quay có chuyển động, khuôn cảnh động `canh_mau.py`. Dựng 2026-11-28 từ EP001.
 - Tra ở đây trước khi dựng cảnh 3D mới; tập mới chỉ viết script sắp đặt, không chép lại hàm.
+
+## 6. Thư viện 2D vector + bộ hiệu ứng không khí (Remotion, 0 credit)
+- `studio/src/thu-vien-2d/` (xem README cùng thư mục): nhà thuộc địa, cây, xe, mây, lốc, nền phố; hiệu ứng sương lớp, vân hạt, chớp ngược sáng, quầng đèn, đèn chập chờn/mất điện, dây điện lắc, lá bay, mưa bắn, rèm mưa. Khuôn cảnh: `ThuPhoTruocBaoV2.tsx`. Dựng 2026-11-28.
