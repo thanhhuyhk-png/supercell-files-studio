@@ -25,15 +25,18 @@ export const rnd = (seed: number, i: number) => {
 };
 
 // ------------------------------------------------------------------ bầu trời, mây, lốc, mưa
-export const TroiBao: React.FC = () => (
+export type MauTroi = { tren: string; giua: string; chan: string; sang: string };
+export const TROI_BAO: MauTroi = { tren: M.troiTren, giua: '#1C3A40', chan: '#4A6C6A', sang: '#8A9C8A' };
+/** Trời 4 dải màu (đỉnh -> giữa -> gần chân trời -> sát chân trời). Mặc định: trời bão; đổi theo bảng màu đoạn phim. */
+export const TroiBao: React.FC<{ mau?: MauTroi }> = ({ mau = TROI_BAO }) => (
   <g>
     <defs>
       <linearGradient id="tb-troi" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor={M.troiTren} />
-        <stop offset="0.3" stopColor="#1C3A40" />
-        <stop offset="0.55" stopColor="#4A6C6A" />
-        <stop offset="0.66" stopColor="#8A9C8A" />
-        <stop offset="1" stopColor="#8A9C8A" />
+        <stop offset="0" stopColor={mau.tren} />
+        <stop offset="0.3" stopColor={mau.giua} />
+        <stop offset="0.55" stopColor={mau.chan} />
+        <stop offset="0.66" stopColor={mau.sang} />
+        <stop offset="1" stopColor={mau.sang} />
       </linearGradient>
     </defs>
     <rect width={1920} height={1080} fill="url(#tb-troi)" />
@@ -155,8 +158,8 @@ export const Bui: React.FC<{ x: number; y: number; w?: number; seed?: number }> 
 
 // ------------------------------------------------------------------ nhà
 /** Cửa sổ khung trắng, kính sáng ấm (hoặc tối), song chia 4 ô, cửa chớp hai bên. */
-export const CuaSo: React.FC<{ x: number; y: number; w?: number; h?: number; sang?: number; chop?: string }> = ({
-  x, y, w = 56, h = 78, sang = 1, chop = '#26323A',
+export const CuaSo: React.FC<{ x: number; y: number; w?: number; h?: number; sang?: number; chop?: string; vo?: boolean }> = ({
+  x, y, w = 56, h = 78, sang = 1, chop = '#26323A', vo = false,
 }) => (
   <g>
     <rect x={x - w / 2 - 22} y={y} width={18} height={h} fill={chop} stroke={M.vien} strokeWidth={2} />
@@ -166,6 +169,11 @@ export const CuaSo: React.FC<{ x: number; y: number; w?: number; h?: number; san
     {sang > 0.5 && <rect x={x - w / 2} y={y + h * 0.55} width={w} height={h * 0.45} fill={M.denCua2} />}
     <path d={`M ${x} ${y} V ${y + h} M ${x - w / 2} ${y + h / 2} H ${x + w / 2}`} stroke={M.trang} strokeWidth={4} />
     <rect x={x - w / 2 - 8} y={y + h + 2} width={w + 16} height={7} fill={M.trangToi} stroke={M.vien} strokeWidth={2} />
+    {vo && <g>
+      <rect x={x - w / 2} y={y} width={w} height={h} fill="#141C21" />
+      <path d={`M ${x - w / 2} ${y + h * 0.3} L ${x - 4} ${y + h * 0.45} L ${x + w / 2} ${y + h * 0.2} M ${x - 4} ${y + h * 0.45} L ${x + 6} ${y + h}
+        M ${x - w / 2} ${y} L ${x - w * 0.2} ${y + h * 0.25} L ${x - w / 2} ${y + h * 0.55}`} stroke="#9CB4BE" strokeWidth={2} fill="none" opacity={0.7} />
+    </g>}
   </g>
 );
 
@@ -177,12 +185,19 @@ export const MAU_NHA: KieuNha[] = [
 ];
 
 /** Nhà hai tầng kiểu thuộc địa Mỹ: thân chính + cánh gara, mái ngói tối, ống khói gạch, hiên cột có mái tam giác,
- *  cửa sổ sáng ấm có cửa chớp, vách gỗ ngang, bóng dưới mái. y = mặt đất. */
-export const NhaThuocDia: React.FC<{ x: number; y: number; s?: number; kieu?: number; gara?: 'phai' | 'trai' | null; den?: number }> = ({
-  x, y, s = 1, kieu = 0, gara = 'phai', den = 1,
+ *  cửa sổ sáng ấm có cửa chớp, vách gỗ ngang, bóng dưới mái. y = mặt đất.
+ *  hu (0..2, liên tục, làm hoạt hình được): 0 nguyên -> 0..1 kính vỡ, mái nhấc lên, xoay, bay khỏi khung (lộ kèo gãy)
+ *  -> 1..2 tường sụp từ trên xuống, đống vụn lớn dần ở chân. Thứ tự hỏng NIST ghi cho nhà gỗ: mái trước, tường sau. */
+export const NhaThuocDia: React.FC<{ x: number; y: number; s?: number; kieu?: number; gara?: 'phai' | 'trai' | null; den?: number; hu?: number }> = ({
+  x, y, s = 1, kieu = 0, gara = 'phai', den = 1, hu = 0,
 }) => {
   const K = MAU_NHA[kieu % MAU_NHA.length];
   const W = 320, H = 240;
+  const k1 = Math.min(1, Math.max(0, hu));
+  const k2 = Math.min(1, Math.max(0, hu - 1));
+  const vo = hu > 0.2;
+  const sang = vo ? 0 : den;
+  const id = `nha-${Math.round(x)}-${kieu}`;
   const tuong = (x0: number, y0: number, w: number, h: number, k: string) => (
     <g key={k}>
       <rect x={x0} y={y0} width={w} height={h} fill={K.tuong} stroke={M.vien} strokeWidth={3} />
@@ -192,43 +207,71 @@ export const NhaThuocDia: React.FC<{ x: number; y: number; s?: number; kieu?: nu
     </g>
   );
   const gx = gara === 'phai' ? W / 2 - 6 : -W / 2 - 200 + 6;
+  // mép sụp: đường răng cưa hạ dần từ trên đỉnh nhà xuống còn ~30 px trên mặt đất
+  const yCat = -H - 200 + k2 * (H + 170);
+  let cat = `M -700 20 L -700 ${yCat}`;
+  for (let i = 0; i <= 28; i++) cat += ` L ${-700 + i * 50} ${yCat + (k2 > 0 ? (rnd(kieu + 7, i) - 0.3) * 60 * k2 : 0)}`;
+  cat += ' L 700 20 Z';
+  const maiTf = `translate(${-k1 * 90} ${-k1 * k1 * 520}) rotate(${-k1 * 38} 0 ${-H})`;
+  const maiO = k1 < 0.75 ? 1 : Math.max(0, 1 - (k1 - 0.75) / 0.25);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      {/* cánh gara (sau thân chính) */}
-      {gara && (
-        <g>
-          {tuong(gx, -150, 200, 150, 'g')}
-          <path d={`M ${gx - 12} -150 L ${gx + 20} -196 L ${gx + 180} -196 L ${gx + 212} -150 Z`} fill={K.mai} stroke={M.vien} strokeWidth={3} />
-          <rect x={gx} y={-150} width={200} height={12} fill={K.maiToi} opacity={0.7} />
-          <rect x={gx + 28} y={-110} width={150} height={110} fill={M.trang} stroke={M.vien} strokeWidth={3} />
-          {[0, 1, 2, 3].map((i) => <line key={i} x1={gx + 30} x2={gx + 176} y1={-84 + i * 26} y2={-84 + i * 26} stroke={M.trangToi} strokeWidth={3} />)}
-          {[0, 1, 2, 3].map((i) => <rect key={i} x={gx + 40 + i * 34} y={-102} width={24} height={12} fill={den ? M.denCua2 : '#22313A'} opacity={0.9} />)}
+      <defs><clipPath id={id}><path d={cat} /></clipPath></defs>
+      <g clipPath={k2 > 0 ? `url(#${id})` : undefined}>
+        {gara && (
+          <g>
+            {tuong(gx, -150, 200, 150, 'g')}
+            <rect x={gx + 28} y={-110} width={150} height={110} fill={M.trang} stroke={M.vien} strokeWidth={3} />
+            {[0, 1, 2, 3].map((i) => <line key={i} x1={gx + 30} x2={gx + 176} y1={-84 + i * 26} y2={-84 + i * 26} stroke={M.trangToi} strokeWidth={3} />)}
+            {[0, 1, 2, 3].map((i) => <rect key={i} x={gx + 40 + i * 34} y={-102} width={24} height={12} fill={sang ? M.denCua2 : '#22313A'} opacity={0.9} />)}
+          </g>
+        )}
+        {tuong(-W / 2, -H, W, H, 'c')}
+        <rect x={-W / 2} y={-H + 6} width={W} height={14} fill={K.tuongToi} opacity={0.8} />
+        {[-100, 0, 100].map((dx) => <CuaSo key={`t${dx}`} x={dx} y={-H + 40} w={46} h={64} sang={sang && dx !== 0 ? 1 : sang * 0.8} vo={vo} />)}
+        {[-100, 100].map((dx) => <CuaSo key={`d${dx}`} x={dx} y={-H + 140} w={52} h={76} sang={sang} vo={vo} />)}
+        <rect x={-26} y={-92} width={52} height={92} fill={K.cua} stroke={M.vien} strokeWidth={3} />
+        <rect x={-18} y={-82} width={36} height={30} fill={M.trangToi} opacity={0.35} />
+        <circle cx={14} cy={-44} r={3} fill={M.amber} />
+        <rect x={-52} y={-112} width={10} height={112} fill={M.trang} stroke={M.vien} strokeWidth={2} />
+        <rect x={42} y={-112} width={10} height={112} fill={M.trang} stroke={M.vien} strokeWidth={2} />
+        <path d="M -66 -112 L 0 -150 L 66 -112 Z" fill={M.trang} stroke={M.vien} strokeWidth={3} />
+        <path d="M -50 -116 L 0 -142 L 50 -116 Z" fill={M.trangToi} />
+        {sang > 0.5 && <circle cx={0} cy={-100} r={22} fill={M.denCua} opacity={0.25} />}
+        {k1 > 0.15 && [-120, -60, 0, 60, 120].map((dx, i) => (
+          <path key={`k${i}`} d={`M ${dx} ${-H} L ${dx + (rnd(kieu, i) - 0.5) * 30} ${-H - 20 - rnd(kieu, i + 9) * 40 * k1}`} stroke="#B98B5E" strokeWidth={7} strokeLinecap="round" />
+        ))}
+        {k1 > 0.15 && gara && <path d={`M ${gx} -150 L ${gx + 200} -150`} stroke="#B98B5E" strokeWidth={6} />}
+      </g>
+      {maiO > 0 && (
+        <g transform={maiTf} opacity={maiO}>
+          {gara && <>
+            <path d={`M ${gx - 12} -150 L ${gx + 20} -196 L ${gx + 180} -196 L ${gx + 212} -150 Z`} fill={K.mai} stroke={M.vien} strokeWidth={3} />
+            <rect x={gx} y={-150} width={200} height={12} fill={K.maiToi} opacity={0.7} />
+          </>}
+          <rect x={-W / 2 + 40} y={-H - 120} width={40} height={100} fill="#8E4A3A" stroke={M.vien} strokeWidth={3} />
+          {[0, 1, 2, 3, 4].map((i) => <line key={i} x1={-W / 2 + 42} x2={-W / 2 + 78} y1={-H - 100 + i * 18} y2={-H - 100 + i * 18} stroke="#6E3A2E" strokeWidth={2} />)}
+          <rect x={-W / 2 + 34} y={-H - 126} width={52} height={10} fill="#5A2E26" stroke={M.vien} strokeWidth={2} />
+          <path d={`M ${-W / 2 - 22} ${-H} L ${-W / 2 + 40} ${-H - 78} L ${W / 2 - 40} ${-H - 78} L ${W / 2 + 22} ${-H} Z`} fill={K.mai} stroke={M.vien} strokeWidth={3} />
+          {[1, 2, 3].map((i) => <line key={i} x1={-W / 2 - 22 + i * 15} x2={W / 2 + 22 - i * 15} y1={-H - i * 19.5} y2={-H - i * 19.5} stroke={K.maiToi} strokeWidth={2} />)}
+          <rect x={-W / 2 - 22} y={-H - 2} width={W + 44} height={8} fill={M.trang} stroke={M.vien} strokeWidth={2} />
         </g>
       )}
-      {/* thân chính */}
-      {tuong(-W / 2, -H, W, H, 'c')}
-      {/* ống khói */}
-      <rect x={-W / 2 + 40} y={-H - 120} width={40} height={100} fill="#8E4A3A" stroke={M.vien} strokeWidth={3} />
-      {[0, 1, 2, 3, 4].map((i) => <line key={i} x1={-W / 2 + 42} x2={-W / 2 + 78} y1={-H - 100 + i * 18} y2={-H - 100 + i * 18} stroke="#6E3A2E" strokeWidth={2} />)}
-      <rect x={-W / 2 + 34} y={-H - 126} width={52} height={10} fill="#5A2E26" stroke={M.vien} strokeWidth={2} />
-      {/* mái chính + bóng dưới mái */}
-      <path d={`M ${-W / 2 - 22} ${-H} L ${-W / 2 + 40} ${-H - 78} L ${W / 2 - 40} ${-H - 78} L ${W / 2 + 22} ${-H} Z`} fill={K.mai} stroke={M.vien} strokeWidth={3} />
-      {[1, 2, 3].map((i) => <line key={i} x1={-W / 2 - 22 + i * 15} x2={W / 2 + 22 - i * 15} y1={-H - i * 19.5} y2={-H - i * 19.5} stroke={K.maiToi} strokeWidth={2} />)}
-      <rect x={-W / 2 - 22} y={-H - 2} width={W + 44} height={8} fill={M.trang} stroke={M.vien} strokeWidth={2} />
-      <rect x={-W / 2} y={-H + 6} width={W} height={14} fill={K.tuongToi} opacity={0.8} />
-      {/* cửa sổ: tầng trên 3, tầng dưới 2 */}
-      {[-100, 0, 100].map((dx) => <CuaSo key={`t${dx}`} x={dx} y={-H + 40} w={46} h={64} sang={den && dx !== 0 ? 1 : den * 0.8} />)}
-      {[-100, 100].map((dx) => <CuaSo key={`d${dx}`} x={dx} y={-H + 140} w={52} h={76} sang={den} />)}
-      {/* hiên: mái tam giác + 2 cột + cửa chính */}
-      <rect x={-26} y={-92} width={52} height={92} fill={K.cua} stroke={M.vien} strokeWidth={3} />
-      <rect x={-18} y={-82} width={36} height={30} fill={M.trangToi} opacity={0.35} />
-      <circle cx={14} cy={-44} r={3} fill={M.amber} />
-      <rect x={-52} y={-112} width={10} height={112} fill={M.trang} stroke={M.vien} strokeWidth={2} />
-      <rect x={42} y={-112} width={10} height={112} fill={M.trang} stroke={M.vien} strokeWidth={2} />
-      <path d="M -66 -112 L 0 -150 L 66 -112 Z" fill={M.trang} stroke={M.vien} strokeWidth={3} />
-      <path d="M -50 -116 L 0 -142 L 50 -116 Z" fill={M.trangToi} />
-      {den > 0.5 && <circle cx={0} cy={-100} r={22} fill={M.denCua} opacity={0.25} />}
-      {/* móng + bậc */}
+      {k1 > 0.05 && k1 < 1 && Array.from({ length: 14 }, (_, i) => {
+        const q = Math.min(1, k1 * 1.6 + rnd(kieu + 3, i) * 0.3);
+        const nx = -W / 2 + rnd(kieu + 4, i) * W - q * 160;
+        const ny = -H - 40 - q * (260 + rnd(kieu + 5, i) * 260);
+        return <rect key={`n${i}`} x={nx} y={ny} width={18} height={9} fill={i % 3 ? K.mai : '#B98B5E'}
+          transform={`rotate(${q * 400 + i * 30} ${nx} ${ny})`} opacity={1 - q * 0.6} />;
+      })}
+      {k2 > 0 && Array.from({ length: 36 }, (_, i) => {
+        const w = 30 + rnd(kieu + 11, i) * 60;
+        const xx = -W / 2 - 60 + rnd(kieu + 12, i) * (W + 320);
+        const hh = 8 + rnd(kieu + 13, i) * 14;
+        const yy = -hh - rnd(kieu + 14, i) * 50 * k2;
+        return <rect key={`v${i}`} x={xx} y={yy} width={w * k2} height={hh} fill={[K.tuong, K.tuongToi, '#B98B5E', K.mai][i % 4]}
+          stroke={M.vien} strokeWidth={2} transform={`rotate(${(rnd(kieu + 15, i) - 0.5) * 50} ${xx} ${yy})`} />;
+      })}
       <rect x={-W / 2 - 4} y={-10} width={W + 8} height={10} fill="#7A7F78" stroke={M.vien} strokeWidth={2} />
       <rect x={-40} y={-6} width={80} height={6} fill="#9AA09A" stroke={M.vien} strokeWidth={2} />
     </g>

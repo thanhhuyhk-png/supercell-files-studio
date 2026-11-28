@@ -58,3 +58,4 @@ Dựng một bộ 5 bản nhạc nền không lời phủ trọn mạch cảm x�
 
 ## 6. Thư viện 2D vector + bộ hiệu ứng không khí (Remotion, 0 credit)
 - `studio/src/thu-vien-2d/` (xem README cùng thư mục): nhà thuộc địa, cây, xe, mây, lốc, nền phố; hiệu ứng sương lớp, vân hạt, chớp ngược sáng, quầng đèn, đèn chập chờn/mất điện, dây điện lắc, lá bay, mưa bắn, rèm mưa. Khuôn cảnh: `ThuPhoTruocBaoV2.tsx`. Dựng 2026-11-28.
+- Đợt 2 (2026-11-28): `studio/src/thu-vien-2d/dung-phim.tsx` — bảng màu theo đoạn phim, kéo nét/làm mờ, rung máy, đèn cứu hộ, chuyển cảnh iris/zoom/gạt mây; nhà hư hại liền mạch `hu=0..2`; khuôn cảnh có tham số `CanhPho` (ThuDot2.tsx).
