@@ -7,6 +7,7 @@ import {
   clamp, kf, p01,
 } from './k';
 import { NANG } from './shots-nang';
+import { S3D } from './shots-3d';
 
 // EP002 Moore 2013 — 82 cảnh gốc + cảnh chèn "<id>i". Mỗi cảnh là hàm thuần của đồng hồ riêng t (khung), f = khung của phim.
 // Luật tập: không tên trường/bệnh viện/nạn nhân; cảnh trẻ em và người mất dùng hình trung tính (không dựng sụp, không mặt).
@@ -369,6 +370,8 @@ const S: Record<string, F> = {
 
 // bản nâng các cảnh phẳng (công thức hình mới) đè lên bản cũ
 Object.assign(S, NANG);
+// cảnh 3D Blender (21 cảnh chính) đè lên bản 2D
+Object.assign(S, S3D);
 
 // ---------- cảnh chèn "<id>i": cảnh gốc phóng gần + dải số liệu đặt trên cảnh (không phủ tối cả khung). Nguồn: 02-bang-du-kien.md.
 const THE_CHEN: Record<string, [string, string?]> = {
@@ -410,7 +413,7 @@ const CO_GIO = new Set(['D9', 'D10', 'D11', 'D12', 'C1', 'C2', 'C3', 'C4', 'S1',
 
 // ---------- lớp hoàn thiện chung (công thức đợt 1–2): tông màu theo đoạn phim, ánh sáng trên, sương chân khung, viền tối góc.
 // Cảnh dùng CanhPho (Pho) đã có PhuTong riêng → không phủ tông lần hai.
-const CO_PHO = new Set(['M4', 'M5', 'M9', 'T1', 'T5', 'D2', 'D8', 'D13', 'C1', 'C9', 'F1', 'F11', 'A1', 'N1']);
+const CO_PHO = new Set(['M4', 'M5', 'M9', 'T5', 'D2', 'D8', 'D13', 'F1', 'F11', 'A1', 'N1']);
 /** Bảng màu theo giây phim (color script): khớp mốc các đoạn của kịch bản bản 9. */
 const bangDoan = (x: number) => x < 181 ? BANG.bao_toi
   : x < 230 ? tronBang(BANG.chieu_yen, BANG.bao_toi, clamp((x - 200) / 30))

@@ -32,3 +32,13 @@ Giờ "3:00" lệch ở M1 · cảnh chèn cắt chữ (đổi tâm phóng) · n
 - Tự soát sau nâng, đã sửa: vân bề mặt loang lổ → làm mờ mạnh; màn hình H3/T3/D3 bị lệch góc → đặt lại giữa phòng; bỏ phản chiếu "3:01" ở M1; đồi xa gợn như mây → sườn thoải; chữ email D3 tràn mép → rút gọn.
 - Ảnh so trước/sau: `studio/out/EP002-moore-2013/so-truoc-sau-1..2.jpg`. `stills.mjs --stale --dry` → 0 of 137; `kiem-tap.py` all rules pass.
 - **Còn lại:** 32 cảnh "một phần" (trời + sương nhưng thiếu nguồn sáng/độ sâu), chưa nâng.
+
+## 21 cảnh 3D Blender (2026-11-28, chủ kênh duyệt hướng "Làm 3D 20 cảnh")
+- Script: `tap/EP002-moore-2013/3d/canh3d.py` (một hàm/cảnh, dùng thư viện `tools/blender/thu-vien-bao`, toon màu kênh). Lệnh render cả loạt: `_tam/3d/render21.sh <cảnh…>` (ra PNG → JPG `studio/public/EP002-moore-2013/3d/<cảnh>/`, thư mục này không đưa lên git vì nặng 182 MB — dựng lại bằng script).
+- Cảnh: C1 C2 C3 C4 D9 D10 D11 H4 H6 T1 S6 B1 B2 B3 C7 C8 C9 F4 F6 F7 F8 (+ các cảnh chèn của chúng lấy từ cùng bản render).
+- Dạng lốc theo thời điểm [nguồn NWS-OUN-13, NIST 2.2]: chạm đất là nón nhỏ lớn dần (D9–D10), mạnh nhất là nêm rộng (D11, C1–C4, B1–B2, C7), tan dạng dây (C8); 1999 (H4) dạng nón lúc hoàng hôn; 2003 (T1) dạng nón xa.
+- Bệnh viện dựng khu nhà 1–2 tầng nối nhau (NIST 4.1), không dùng khối tháp của thư viện. Trường sau bão (S6) trung tính, không người. Phòng an toàn trên mặt đất (F6–F8) theo FEMA P-1020; F8 có mảnh kim loại cắm vào tường (Quan sát 5). Gia đình ở F7 là bóng không mặt, hư cấu.
+- [ĐO] Render 1080p Eevee: 2.546 khung, khoảng 45 phút trên RTX 5060 (69–188 giây/cảnh). 0 credit.
+- Tự soát và sửa: lỗi chỉ số màu xe (B1–B3, C7, C9 không render); H6 nhà di động trông còn nguyên → bỏ khối tiền cảnh; S6 trường trông còn nguyên → đổi sang đổ + mảng tường lởm chởm; F4 vụn bị sàn che → hạ sàn; C3 mái bay như "cái ô" → nghiêng và bay xa hơn; chữ trên trời sáng khó đọc → thêm dải nền tối sau mọi dòng chữ phủ.
+- Ghép: `shots-3d.tsx` (chuỗi ảnh theo đồng hồ cảnh + chữ/số phủ), lớp hoàn thiện chung vẫn phủ lên để đồng bộ với cảnh 2D. `tsc` sạch, `stills.mjs --stale --dry` → 0 of 137, `kiem-tap.py` all rules pass.
+- Chưa làm: chưa quét chuyển động/nhấp nháy của chuỗi 3D (`kiem-chuyen-dong.py`) — làm ở B5; 32 cảnh 2D "một phần" còn lại chưa nâng (11 cảnh trong số đó nay đã là 3D).
