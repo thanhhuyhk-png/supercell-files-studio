@@ -6,6 +6,7 @@ import {
   PhongBeTong, DongDo, DaiSo, gio2013, ThangF, BenhVienThap, BongNguoi, Pheu, BenhVien, Coi, ThangEF, XeX, DongHo, NhaThuocDia, Xe, Loc, Mua, VanHat,
   clamp, kf, p01,
 } from './k';
+import { NANG } from './shots-nang';
 
 // EP002 Moore 2013 — 82 cảnh gốc + cảnh chèn "<id>i". Mỗi cảnh là hàm thuần của đồng hồ riêng t (khung), f = khung của phim.
 // Luật tập: không tên trường/bệnh viện/nạn nhân; cảnh trẻ em và người mất dùng hình trung tính (không dựng sụp, không mặt).
@@ -365,6 +366,9 @@ const S: Record<string, F> = {
     </g>
   ),
 };
+
+// bản nâng các cảnh phẳng (công thức hình mới) đè lên bản cũ
+Object.assign(S, NANG);
 
 // ---------- cảnh chèn "<id>i": cảnh gốc phóng gần + dải số liệu đặt trên cảnh (không phủ tối cả khung). Nguồn: 02-bang-du-kien.md.
 const THE_CHEN: Record<string, [string, string?]> = {

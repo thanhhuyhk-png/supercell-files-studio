@@ -5,6 +5,8 @@ import { CanhPho } from '../../thu-vien-2d/ThuDot2';
 import { BANG, BangMau, tronBang } from '../../thu-vien-2d/dung-phim';
 import { TroiBao, DaiMay, Mua, NhaThuocDia, Xe, Cay, Loc } from '../../thu-vien-2d/pho';
 import { SuongLop, VanHat } from '../../thu-vien-2d/hieu-ung';
+import { LayNet } from '../../thu-vien-2d/dung-phim';
+import { Quang, DoiXa, BuiBay } from './k2';
 
 // Bộ khối hình riêng của EP002 Moore 2013 (Supercell Files). Dùng lại thư viện 2D (phố, lốc, bảng màu) và khối HUD của EP001.
 // Không tên trường, không tên bệnh viện, không tên nạn nhân; người là bóng không mặt.
@@ -39,6 +41,12 @@ const DUONG_XA: LL[][] = [
 const LECH: Record<string, [number, number, 'start' | 'end']> = {
   'Del City': [-14, 34, 'end'], 'Midwest City': [16, -14, 'start'], 'Oklahoma City': [-16, -16, 'end'], Choctaw: [16, -14, 'start'],
 };
+// Sông Canadian (giữa Moore và Norman) và nhánh North Canadian (qua OKC); hồ Thunderbird, Stanley Draper — vị trí gần đúng.
+const SONG: LL[][] = [
+  [[35.02, -98.05], [35.10, -97.85], [35.17, -97.66], [35.22, -97.52], [35.25, -97.40], [35.30, -97.20], [35.35, -96.95]],
+  [[35.52, -97.90], [35.49, -97.70], [35.46, -97.55], [35.45, -97.42], [35.48, -97.25], [35.52, -97.05]],
+];
+const HO: [LL, number][] = [[[35.23, -97.24], 60], [[35.35, -97.36], 34]];
 export const MAU_DUONG = { y1999: '#F2A93B', y2003: '#8FA7AE', y2010: '#8FA7AE', y2013: '#3FD1C7' };
 
 /** Chiếu (vĩ, kinh) → toạ độ khung. Mặc định khung bao trung Oklahoma; cx/cy/zoom để phóng vào Moore. */
@@ -68,7 +76,17 @@ export const BanDoOK: React.FC<{
   const c = (ll: LL) => chieu(ll, zoom, cLat, cLon);
   return (
     <g>
-      <rect width={1920} height={1080} fill={P.toi} />
+      <defs><radialGradient id="bdNen" cx="0.5" cy="0.45" r="0.8"><stop offset="0" stopColor="#173038" /><stop offset="1" stopColor="#060E12" /></radialGradient></defs>
+      <rect width={1920} height={1080} fill="url(#bdNen)" />
+      <g transform={`translate(960 540) scale(1 ${1 - nghieng * 0.35}) translate(-960 -540)`}>
+        {/* nền địa hình: mảng đồng cỏ/đất đậm nhạt (minh hoạ, không phải dữ liệu) */}
+        <LayNet mo={18}>{Array.from({ length: 34 }, (_, i) => (
+          <ellipse key={i} cx={rnd(61, i) * 2400 - 240} cy={rnd(62, i) * 1500 - 210} rx={160 + rnd(63, i) * 340} ry={90 + rnd(64, i) * 200}
+            fill={i % 3 ? '#20403A' : '#2E3A28'} opacity={0.45} />
+        ))}</LayNet>
+        {SONG.map((d, i) => <path key={i} d={dPath(d.map(c))} stroke="#2E6A80" strokeWidth={i ? 4 : 7} fill="none" opacity={0.55} strokeLinecap="round" strokeLinejoin="round" />)}
+        {HO.map(([ll, r], i) => { const [x, y] = c(ll); return <ellipse key={i} cx={x} cy={y} rx={r * zoom} ry={r * zoom * 0.6} fill="#2E6A80" opacity={0.5} />; })}
+      </g>
       <g transform={`translate(960 540) scale(1 ${1 - nghieng * 0.35}) translate(-960 -540)`}>
         {/* lưới quận (hình học, không phải ranh giới thật) */}
         {Array.from({ length: 40 }, (_, i) => <line key={`v${i}`} x1={(i * 120 + (t * 0.2) % 120) - 600} y1={-400} x2={(i * 120 + (t * 0.2) % 120) - 600} y2={1500} stroke={P.may} strokeWidth={1} opacity={0.35} />)}
@@ -80,6 +98,7 @@ export const BanDoOK: React.FC<{
           const noi = sang === k;
           return (
             <g key={k}>
+              {noi ? <LayNet mo={14}><path d={dPath(pts)} stroke={MAU_DUONG[k]} strokeWidth={46} strokeLinecap="round" fill="none" opacity={0.45} /></LayNet> : null}
               <path d={dPath(pts)} stroke={MAU_DUONG[k]} strokeWidth={noi ? 30 * zoom : 18 * zoom} strokeLinecap="round" fill="none" opacity={noi ? 0.28 : 0.16} />
               <path d={dPath(pts)} stroke={MAU_DUONG[k]} strokeWidth={noi ? 7 : 4} strokeLinecap="round" fill="none" opacity={noi ? 1 : 0.7} />
               {p < 1 ? <circle cx={pts[pts.length - 1][0]} cy={pts[pts.length - 1][1]} r={noi ? 14 : 9} fill={MAU_DUONG[k]} opacity={0.6 + 0.4 * Math.sin(t / 4)} /> : null}
@@ -98,8 +117,16 @@ export const BanDoOK: React.FC<{
           );
         })}
         {cham.map((d, i) => { const [x, y] = c(d.ll); return <circle key={i} cx={x} cy={y} r={d.r ?? 8} fill={d.c ?? P.teal} opacity={d.o ?? 1} />; })}
+        {tp.map((n) => { const [x, y] = c(TP[n]); return x > -100 && x < 2020 && y > -100 && y < 1180 ? <Quang key={`q${n}`} x={x} y={y} r={n === 'Moore' ? 150 : 90} mau={n === 'Moore' ? '#F2A93B' : '#E8D9A0'} o={0.35} /> : null; })}
         {children}
       </g>
+      {/* bóng mây trôi chậm trên bản đồ + mây mỏng tiền cảnh mờ (độ sâu) */}
+      <g opacity={0.5}>{Array.from({ length: 5 }, (_, i) => (
+        <ellipse key={i} cx={((i * 520 + t * (0.8 + i * 0.2)) % 2700) - 400} cy={180 + i * 190} rx={420} ry={150} fill="#000" opacity={0.28} />
+      ))}</g>
+      <LayNet mo={22}>{Array.from({ length: 3 }, (_, i) => (
+        <ellipse key={i} cx={((i * 900 + t * 2.2) % 3000) - 500} cy={i % 2 ? 120 : 980} rx={600} ry={140} fill="#C9D8DC" opacity={0.1} />
+      ))}</LayNet>
       <Chu x={1880} y={1050} s={20} font="ui" w={400} a="end" c={P.mo} o={0.7}>schematic map · tracks after NWS Norman surveys</Chu>
     </g>
   );
@@ -221,6 +248,15 @@ export const TroiTron: React.FC<{ t: number; bang?: BangMau }> = ({ t, bang = BA
   <g>
     <defs><linearGradient id="k2tron" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={bang.troi.tren} /><stop offset="0.7" stopColor={bang.troi.giua} /><stop offset="1" stopColor={bang.troi.chan} /></linearGradient></defs>
     <rect width={1920} height={1080} fill="url(#k2tron)" />
+    <Quang x={960} y={900} r={900} mau={bang.troi.sang} o={0.35} />
+    <SuongLop y0={600} y1={900} mau={bang.troi.sang} do={0.25} />
+    <DoiXa y={900} mau={bang.troi.tren} o={0.85} />
+    <DoiXa y={960} mau="#000" o={0.35} seed={11} />
+    <SuongLop y0={860} y1={1080} mau={bang.troi.chan} do={0.2} />
+    <LayNet mo={16}>{Array.from({ length: 9 }, (_, i) => (
+      <circle key={i} cx={(rnd(71, i) * 2000 + t * 0.3) % 2000} cy={150 + rnd(72, i) * 700} r={40 + rnd(73, i) * 70} fill={bang.troi.sang} opacity={0.08} />
+    ))}</LayNet>
+    <BuiBay t={t} n={30} mau={bang.troi.sang} o={0.25} />
     <rect width={1920} height={1080} fill={bang.troi.sang} opacity={0.03 + 0.02 * Math.sin(t / 30)} />
   </g>
 );

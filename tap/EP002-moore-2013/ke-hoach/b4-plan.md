@@ -23,3 +23,12 @@ Giờ "3:00" lệch ở M1 · cảnh chèn cắt chữ (đổi tâm phóng) · n
 ## Còn TREO
 - Bản đồ là sơ đồ (tọa độ gần đúng, ghi chú trên hình); đối chiếu bản đồ đường lốc NWS Norman trước B5.
 - Chưa tự soát 11 điểm bản cuối, chưa phản biện Swarm storyboard.
+
+## Nâng 36 cảnh phẳng (2026-11-28, chủ kênh chọn làm trước)
+- Bộ ánh sáng mới `k2.tsx`: `Quang` (quầng sáng màu), `TiaSang` (tia qua cửa sổ), `BuiBay` (bụi lơ lửng), `TienCanhMo`/`KhungTienCanh` (tiền cảnh mờ), `Phong` (khuôn nội thất: tường có vân, cửa sổ bão + mưa, đèn trần, sàn phản chiếu, đèn khẩn cấp), `Vet` (vân bề mặt mềm), `DoiXa` (đồi chân trời).
+- Nâng khuôn **bản đồ** (`BanDoOK`): nền địa hình mờ, sông Canadian + North Canadian, hồ Thunderbird/Stanley Draper (vị trí gần đúng), đường lốc phát sáng, quầng thành phố, bóng mây trôi, mây mỏng tiền cảnh → H1 H2 H8 T4 T6 K1 D1 C5 S1.
+- Nâng khuôn **trời tưởng niệm** (`TroiTron`): chân trời sáng, sương, đồi xa, đốm sáng mờ, bụi → M7 H9 S8 C6 N2.
+- Vẽ lại riêng 22 cảnh (`shots-nang.tsx`): M1 H3 T2 T3 K2 D3 D7 S2 S3 S4 S5 S9 F2 F3 F4 F5 F9 F10 F12 F14 A2 A4.
+- Tự soát sau nâng, đã sửa: vân bề mặt loang lổ → làm mờ mạnh; màn hình H3/T3/D3 bị lệch góc → đặt lại giữa phòng; bỏ phản chiếu "3:01" ở M1; đồi xa gợn như mây → sườn thoải; chữ email D3 tràn mép → rút gọn.
+- Ảnh so trước/sau: `studio/out/EP002-moore-2013/so-truoc-sau-1..2.jpg`. `stills.mjs --stale --dry` → 0 of 137; `kiem-tap.py` all rules pass.
+- **Còn lại:** 32 cảnh "một phần" (trời + sương nhưng thiếu nguồn sáng/độ sâu), chưa nâng.
