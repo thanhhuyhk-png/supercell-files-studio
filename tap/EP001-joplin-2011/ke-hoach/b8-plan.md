@@ -86,3 +86,7 @@ Tệp: `Kenh/01-supercell-files/03-Tap/EP001-joplin-2011/Final/EP001. Joplin Tor
 ## 10. STT bản trộn B8 (chủ kênh duyệt, 2026-11-28)
 - Deepgram nova-3 trên MP3 32k 16 kHz của bản cuối mới: **khớp 99,00 %** (1.678/1.695 chữ, 17 chỗ lệch) ≥ 97 % `[ĐO]`, nhích lên so với 98,94 % ở B7. Các chỗ lệch là cách đọc số/chữ viết tắt ("May 22" → "five…", "EF" → "e f"), không phải bị tiếng nền che.
 - Biên bản: `giong/stt-doi-chieu-b8-ban-tron.md` (`stt-doi-chieu.md` giữ bản B2). Chi phí: ~11 phút âm thanh Deepgram, vài cent.
+
+## 11. Đăng (2026-11-28)
+- Chủ kênh tự tải lên bằng tay (không dùng GPM). Dùng đúng 3 tệp trong `Kenh/01-supercell-files/03-Tap/EP001-joplin-2011/Final/`.
+- Sau khi đăng: ghi liên kết + chế độ vào cuối Postpack và mục EP001 trong file SEO kênh; B9 đọc số đo sau 48 giờ và 7 ngày công khai.
