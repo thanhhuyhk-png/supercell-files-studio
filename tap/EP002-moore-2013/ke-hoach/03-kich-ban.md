@@ -1,4 +1,4 @@
-# EP002 — Kịch bản lời đọc (tiếng Anh) — bản 9 (sau 6 vòng phản biện; chủ kênh chọn trục "khoảng trống chỗ trú" Gemini 4 Neon XHigh, xem `b1-phan-bien.md`)
+# EP002 — Kịch bản lời đọc (tiếng Anh) — bản 9 — **ĐÃ DUYỆT B1 2026-11-28** (sau 6 vòng phản biện; chủ kênh chọn trục "khoảng trống chỗ trú" Gemini 4 Neon XHigh, xem `b1-phan-bien.md`)
 
 Quy ước: `HÌNH:` ghi chú dựng (tiếng Việt), `[#n]` = dòng trong `02-bang-du-kien.md`, `(lặng)` = nghỉ 1–1,5 s.
 Luật: không tên nạn nhân; không tên trường/bệnh viện (luật riêng của tập, chủ kênh duyệt ở cổng); trẻ em chỉ một câu, đọc chậm, hình trung tính (không dựng cảnh sụp ngay trước câu đó); không "curse/magnet" như sự thật; không nói "Moore chỉ bị đánh 3 lần" [#51]; không nói "warned three times" (Moore nhận 16 cảnh báo lốc 2007–2013 [#38]) — chỉ nói "three Tornado Emergencies".

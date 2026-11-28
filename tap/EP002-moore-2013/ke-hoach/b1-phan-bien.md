@@ -125,3 +125,5 @@ Biên bản: `b1-phan-bien-vong6-neon-xhigh-co-nguon.md`. Kết luận giám kh�
 **Churn:** có **một chỗ lặp vùng** — đoạn trường thứ nhất sửa ở vòng 5 (thêm #69) bị vòng 6 bắt lại vì kể lệch giữa hai trường. Bản 9 kể chung cho cả hai trường đúng NIST 4.2 + 4.3, nên vùng này đóng. Các mục khác là lỗi mới, nhỏ dần.
 
 **Bản 9:** ~1.548 chữ (~10,4 phút); quét chính sách 0 CHẶN / 0 CẢNH BÁO; 0 câu lặp; câu "Why Moore" gắn #71 (không dùng dòng TREO).
+
+**Chủ kênh duyệt cổng B1: 2026-11-28, kịch bản bản 9.**
