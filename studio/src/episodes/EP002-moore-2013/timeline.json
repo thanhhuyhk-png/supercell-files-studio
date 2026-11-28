@@ -1,0 +1,2631 @@
+{
+ "slug": "EP002-moore-2013",
+ "title": "MOORE TORNADO 2013 THE SHELTER GAP",
+ "fps": 30,
+ "total": 18498,
+ "segments": [
+  {
+   "shot": "M1",
+   "a": 0,
+   "b": 94,
+   "t0": 0,
+   "t1": 94,
+   "line": "Monday, May 20, 2013."
+  },
+  {
+   "shot": "M1i",
+   "a": 94,
+   "b": 164,
+   "t0": 0,
+   "t1": 70,
+   "line": "3:01 in the afternoon."
+  },
+  {
+   "shot": "M2",
+   "a": 164,
+   "b": 227,
+   "t0": 0,
+   "t1": 63,
+   "line": "The National Weather Service office in Norman,"
+  },
+  {
+   "shot": "M2i",
+   "a": 227,
+   "b": 315,
+   "t0": 0,
+   "t1": 88,
+   "line": "Oklahoma, issues a Tornado Emergency,"
+  },
+  {
+   "shot": "M2",
+   "a": 315,
+   "b": 370,
+   "t0": 0,
+   "t1": 55,
+   "line": "its most urgent warning,"
+  },
+  {
+   "shot": "M2i",
+   "a": 370,
+   "b": 465,
+   "t0": 0,
+   "t1": 95,
+   "line": "reserved for exceedingly rare situations."
+  },
+  {
+   "shot": "M3",
+   "a": 465,
+   "b": 552,
+   "t0": 0,
+   "t1": 87,
+   "line": "According to the federal researchers who studied this storm,"
+  },
+  {
+   "shot": "M3i",
+   "a": 552,
+   "b": 634,
+   "t0": 0,
+   "t1": 82,
+   "line": "that office had used it only twice before,"
+  },
+  {
+   "shot": "M3",
+   "a": 634,
+   "b": 730,
+   "t0": 0,
+   "t1": 96,
+   "line": "in 1999 and in 2003."
+  },
+  {
+   "shot": "M4",
+   "a": 730,
+   "b": 795,
+   "t0": 0,
+   "t1": 65,
+   "line": "Both times, the tornado struck"
+  },
+  {
+   "shot": "M4i",
+   "a": 795,
+   "b": 876,
+   "t0": 0,
+   "t1": 81,
+   "line": "Moore. Moore had prepared."
+  },
+  {
+   "shot": "M5",
+   "a": 876,
+   "b": 981,
+   "t0": 0,
+   "t1": 105,
+   "line": "More than three thousand homes had registered storm shelters."
+  },
+  {
+   "shot": "M6",
+   "a": 981,
+   "b": 1084,
+   "t0": 0,
+   "t1": 103,
+   "line": "And that afternoon, the warning came early."
+  },
+  {
+   "shot": "M7",
+   "a": 1084,
+   "b": 1169,
+   "t0": 0,
+   "t1": 85,
+   "line": "Still, 24 lives were lost."
+  },
+  {
+   "shot": "M8",
+   "a": 1169,
+   "b": 1275,
+   "t0": 0,
+   "t1": 106,
+   "line": "More than half of them were at home. Others were in a school,"
+  },
+  {
+   "shot": "M8i",
+   "a": 1275,
+   "b": 1349,
+   "t0": 0,
+   "t1": 74,
+   "line": "a store, and a business."
+  },
+  {
+   "shot": "M9",
+   "a": 1349,
+   "b": 1427,
+   "t0": 0,
+   "t1": 78,
+   "line": "This is the story of the shelter gap:"
+  },
+  {
+   "shot": "M9i",
+   "a": 1427,
+   "b": 1520,
+   "t0": 0,
+   "t1": 93,
+   "line": "what a warning can do, and the one thing it cannot"
+  },
+  {
+   "shot": "M9",
+   "a": 1520,
+   "b": 1580,
+   "t0": 0,
+   "t1": 60,
+   "line": "provide, a safe place to"
+  },
+  {
+   "shot": "M9i",
+   "a": 1580,
+   "b": 1684,
+   "t0": 0,
+   "t1": 104,
+   "line": "go."
+  },
+  {
+   "shot": "H1",
+   "a": 1684,
+   "b": 1763,
+   "t0": 0,
+   "t1": 79,
+   "line": "On May 3, 1999,"
+  },
+  {
+   "shot": "H1i",
+   "a": 1763,
+   "b": 1846,
+   "t0": 0,
+   "t1": 83,
+   "line": "nearly sixty tornadoes touched down across central"
+  },
+  {
+   "shot": "H1",
+   "a": 1846,
+   "b": 1925,
+   "t0": 0,
+   "t1": 79,
+   "line": "and southwest Oklahoma, in what became the"
+  },
+  {
+   "shot": "H1i",
+   "a": 1925,
+   "b": 2012,
+   "t0": 0,
+   "t1": 87,
+   "line": "largest tornado outbreak in the state's records."
+  },
+  {
+   "shot": "H2",
+   "a": 2012,
+   "b": 2156,
+   "t0": 0,
+   "t1": 144,
+   "line": "At about 6:23 that evening, one of them began a 38-mile path,"
+  },
+  {
+   "shot": "H2i",
+   "a": 2156,
+   "b": 2255,
+   "t0": 0,
+   "t1": 99,
+   "line": "through Bridge Creek, the southwest side of Oklahoma City,"
+  },
+  {
+   "shot": "H2",
+   "a": 2255,
+   "b": 2387,
+   "t0": 0,
+   "t1": 132,
+   "line": "the north side of Moore, and on into Del City and Midwest City."
+  },
+  {
+   "shot": "H3",
+   "a": 2387,
+   "b": 2486,
+   "t0": 0,
+   "t1": 99,
+   "line": "The Norman office issued a Tornado Emergency."
+  },
+  {
+   "shot": "H4",
+   "a": 2486,
+   "b": 2582,
+   "t0": 0,
+   "t1": 96,
+   "line": "Near Bridge Creek, a mobile Doppler radar measured winds"
+  },
+  {
+   "shot": "H4i",
+   "a": 2582,
+   "b": 2675,
+   "t0": 0,
+   "t1": 93,
+   "line": "above 300 miles per hour inside it."
+  },
+  {
+   "shot": "H5",
+   "a": 2675,
+   "b": 2776,
+   "t0": 0,
+   "t1": 101,
+   "line": "It was rated F5, the highest rating."
+  },
+  {
+   "shot": "H5i",
+   "a": 2776,
+   "b": 2898,
+   "t0": 0,
+   "t1": 122,
+   "line": "Ratings are based on damage, not wind speed, and F5 damage"
+  },
+  {
+   "shot": "H5",
+   "a": 2898,
+   "b": 3002,
+   "t0": 0,
+   "t1": 104,
+   "line": "covered less than one percent of the area it damaged."
+  },
+  {
+   "shot": "H6",
+   "a": 3002,
+   "b": 3122,
+   "t0": 0,
+   "t1": 120,
+   "line": "In Bridge Creek, a neighborhood of mobile homes was wiped away."
+  },
+  {
+   "shot": "H7",
+   "a": 3122,
+   "b": 3197,
+   "t0": 0,
+   "t1": 75,
+   "line": "Some houses were swept off their foundations,"
+  },
+  {
+   "shot": "H7i",
+   "a": 3197,
+   "b": 3316,
+   "t0": 0,
+   "t1": 119,
+   "line": "and about a dozen cars were carried roughly a quarter of a mile."
+  },
+  {
+   "shot": "H8",
+   "a": 3316,
+   "b": 3474,
+   "t0": 0,
+   "t1": 158,
+   "line": "It was the first recorded F5 tornado to hit the Oklahoma City metro area."
+  },
+  {
+   "shot": "H9",
+   "a": 3474,
+   "b": 3563,
+   "t0": 0,
+   "t1": 89,
+   "line": "Thirty-six lives were lost along its path."
+  },
+  {
+   "shot": "H9i",
+   "a": 3563,
+   "b": 3647,
+   "t0": 0,
+   "t1": 84,
+   "line": "An estimated 583 people were"
+  },
+  {
+   "shot": "H9",
+   "a": 3647,
+   "b": 3754,
+   "t0": 0,
+   "t1": 107,
+   "line": "injured."
+  },
+  {
+   "shot": "T1",
+   "a": 3754,
+   "b": 3861,
+   "t0": 0,
+   "t1": 107,
+   "line": "Four years later, on May 8, 2003,"
+  },
+  {
+   "shot": "T1i",
+   "a": 3861,
+   "b": 3948,
+   "t0": 0,
+   "t1": 87,
+   "line": "a violent tornado struck Moore again."
+  },
+  {
+   "shot": "T1",
+   "a": 3948,
+   "b": 4032,
+   "t0": 0,
+   "t1": 84,
+   "line": "The threat had been forecast days ahead."
+  },
+  {
+   "shot": "T2",
+   "a": 4032,
+   "b": 4143,
+   "t0": 0,
+   "t1": 111,
+   "line": "At about 5:10, a tornado was first reported inside"
+  },
+  {
+   "shot": "T2i",
+   "a": 4143,
+   "b": 4256,
+   "t0": 0,
+   "t1": 113,
+   "line": "Moore. People there had about 21 minutes of warning."
+  },
+  {
+   "shot": "T3",
+   "a": 4256,
+   "b": 4349,
+   "t0": 0,
+   "t1": 93,
+   "line": "The office issued another Tornado Emergency."
+  },
+  {
+   "shot": "T4",
+   "a": 4349,
+   "b": 4503,
+   "t0": 0,
+   "t1": 154,
+   "line": "The F4 tornado crossed Moore, south Oklahoma City, and Midwest City."
+  },
+  {
+   "shot": "T5",
+   "a": 4503,
+   "b": 4616,
+   "t0": 0,
+   "t1": 113,
+   "line": "Dozens of people were injured. No one lost their life."
+  },
+  {
+   "shot": "T6",
+   "a": 4616,
+   "b": 4738,
+   "t0": 0,
+   "t1": 122,
+   "line": "It would not be the last. In 2010, an EF4"
+  },
+  {
+   "shot": "T6i",
+   "a": 4738,
+   "b": 4856,
+   "t0": 0,
+   "t1": 118,
+   "line": "tornado, on the updated Enhanced Fujita scale that replaced the F"
+  },
+  {
+   "shot": "T6",
+   "a": 4856,
+   "b": 4976,
+   "t0": 0,
+   "t1": 120,
+   "line": "scale in 2007, crossed the southern part of Moore."
+  },
+  {
+   "shot": "K1",
+   "a": 4976,
+   "b": 5088,
+   "t0": 0,
+   "t1": 112,
+   "line": "In the years after 1999 and 2003,"
+  },
+  {
+   "shot": "K1i",
+   "a": 5088,
+   "b": 5159,
+   "t0": 0,
+   "t1": 71,
+   "line": "state and federal programs helped pay for"
+  },
+  {
+   "shot": "K1",
+   "a": 5159,
+   "b": 5256,
+   "t0": 0,
+   "t1": 97,
+   "line": "almost ten thousand safe rooms across Oklahoma."
+  },
+  {
+   "shot": "K2",
+   "a": 5256,
+   "b": 5352,
+   "t0": 0,
+   "t1": 96,
+   "line": "By 2013, more than three thousand home storm"
+  },
+  {
+   "shot": "K2i",
+   "a": 5352,
+   "b": 5442,
+   "t0": 0,
+   "t1": 90,
+   "line": "shelters in Moore were registered with the city."
+  },
+  {
+   "shot": "D1",
+   "a": 5442,
+   "b": 5537,
+   "t0": 0,
+   "t1": 95,
+   "line": "The day before, on Sunday, May 19,"
+  },
+  {
+   "shot": "D1i",
+   "a": 5537,
+   "b": 5654,
+   "t0": 0,
+   "t1": 117,
+   "line": "an EF4 tornado had already struck near Shawnee."
+  },
+  {
+   "shot": "D1",
+   "a": 5654,
+   "b": 5756,
+   "t0": 0,
+   "t1": 102,
+   "line": "Forecasters had flagged the danger days in advance."
+  },
+  {
+   "shot": "D2",
+   "a": 5756,
+   "b": 5842,
+   "t0": 0,
+   "t1": 86,
+   "line": "May 20, 2013, was a Monday,"
+  },
+  {
+   "shot": "D2i",
+   "a": 5842,
+   "b": 5933,
+   "t0": 0,
+   "t1": 91,
+   "line": "in a city of about fifty-eight thousand people."
+  },
+  {
+   "shot": "D3",
+   "a": 5933,
+   "b": 6065,
+   "t0": 0,
+   "t1": 132,
+   "line": "That morning, the Norman office emailed about four hundred emergency managers,"
+  },
+  {
+   "shot": "D3i",
+   "a": 6065,
+   "b": 6158,
+   "t0": 0,
+   "t1": 93,
+   "line": "school administrators, and other leaders across the region,"
+  },
+  {
+   "shot": "D3",
+   "a": 6158,
+   "b": 6293,
+   "t0": 0,
+   "t1": 135,
+   "line": "warning that tornadic storms could arrive right around school dismissal."
+  },
+  {
+   "shot": "D4",
+   "a": 6293,
+   "b": 6393,
+   "t0": 0,
+   "t1": 100,
+   "line": "Between one and one-thirty, the school district decided not"
+  },
+  {
+   "shot": "D4i",
+   "a": 6393,
+   "b": 6492,
+   "t0": 0,
+   "t1": 99,
+   "line": "to run the buses, and to keep students sheltered at school."
+  },
+  {
+   "shot": "D5",
+   "a": 6492,
+   "b": 6627,
+   "t0": 0,
+   "t1": 135,
+   "line": "Many parents had already picked their children up, and some kept coming."
+  },
+  {
+   "shot": "D6",
+   "a": 6627,
+   "b": 6738,
+   "t0": 0,
+   "t1": 111,
+   "line": "Around two o'clock, storms began to form along a dryline,"
+  },
+  {
+   "shot": "D6i",
+   "a": 6738,
+   "b": 6832,
+   "t0": 0,
+   "t1": 94,
+   "line": "the line where very dry air meets moist air."
+  },
+  {
+   "shot": "D6",
+   "a": 6832,
+   "b": 6935,
+   "t0": 0,
+   "t1": 103,
+   "line": "One storm, near Chickasha, strengthened fast."
+  },
+  {
+   "shot": "D7",
+   "a": 6935,
+   "b": 7095,
+   "t0": 0,
+   "t1": 160,
+   "line": "At 2:40, the National Weather Service issued a tornado warning that included Moore."
+  },
+  {
+   "shot": "D8",
+   "a": 7095,
+   "b": 7238,
+   "t0": 0,
+   "t1": 143,
+   "line": "People there had reason to take it seriously. In the years leading up to that day,"
+  },
+  {
+   "shot": "D8i",
+   "a": 7238,
+   "b": 7358,
+   "t0": 0,
+   "t1": 120,
+   "line": "only one in four tornado warnings for Moore had been a false alarm."
+  },
+  {
+   "shot": "D8",
+   "a": 7358,
+   "b": 7473,
+   "t0": 0,
+   "t1": 115,
+   "line": "Nationally, in 2010, it was about three in four."
+  },
+  {
+   "shot": "D9",
+   "a": 7473,
+   "b": 7612,
+   "t0": 0,
+   "t1": 139,
+   "line": "At 2:56, the tornado touched down on the west side of Newcastle."
+  },
+  {
+   "shot": "D10",
+   "a": 7612,
+   "b": 7708,
+   "t0": 0,
+   "t1": 96,
+   "line": "That was 16 minutes after the warning, longer than"
+  },
+  {
+   "shot": "D10i",
+   "a": 7708,
+   "b": 7801,
+   "t0": 0,
+   "t1": 93,
+   "line": "the national average. By the time it entered Moore,"
+  },
+  {
+   "shot": "D10",
+   "a": 7801,
+   "b": 7901,
+   "t0": 0,
+   "t1": 100,
+   "line": "people there had received about 36 minutes of warning."
+  },
+  {
+   "shot": "D11",
+   "a": 7901,
+   "b": 7980,
+   "t0": 0,
+   "t1": 79,
+   "line": "It became violent within minutes."
+  },
+  {
+   "shot": "D11i",
+   "a": 7980,
+   "b": 8080,
+   "t0": 0,
+   "t1": 100,
+   "line": "At 3:01, the Tornado Emergency went out."
+  },
+  {
+   "shot": "D12",
+   "a": 8080,
+   "b": 8214,
+   "t0": 0,
+   "t1": 134,
+   "line": "Between 2:40 and about 3:20, Moore's outdoor sirens sounded"
+  },
+  {
+   "shot": "D12i",
+   "a": 8214,
+   "b": 8336,
+   "t0": 0,
+   "t1": 122,
+   "line": "six times."
+  },
+  {
+   "shot": "D13",
+   "a": 8336,
+   "b": 8468,
+   "t0": 0,
+   "t1": 132,
+   "line": "Moore had no public storm shelter. The city advised people to shelter"
+  },
+  {
+   "shot": "D13i",
+   "a": 8468,
+   "b": 8588,
+   "t0": 0,
+   "t1": 120,
+   "line": "in place, unless they were in a mobile home. Its reasoning was that"
+  },
+  {
+   "shot": "D13",
+   "a": 8588,
+   "b": 8697,
+   "t0": 0,
+   "t1": 109,
+   "line": "no public building had a suitable space to serve as a shelter,"
+  },
+  {
+   "shot": "D13i",
+   "a": 8697,
+   "b": 8843,
+   "t0": 0,
+   "t1": 146,
+   "line": "and that traveling to one was riskier than staying inside a well-built house."
+  },
+  {
+   "shot": "C1",
+   "a": 8843,
+   "b": 8939,
+   "t0": 0,
+   "t1": 96,
+   "line": "The tornado was now crossing south Oklahoma City,"
+  },
+  {
+   "shot": "C1i",
+   "a": 8939,
+   "b": 8992,
+   "t0": 0,
+   "t1": 53,
+   "line": "just west of Moore."
+  },
+  {
+   "shot": "C2",
+   "a": 8992,
+   "b": 9054,
+   "t0": 0,
+   "t1": 62,
+   "line": "At its widest, it stretched more than"
+  },
+  {
+   "shot": "C2i",
+   "a": 9054,
+   "b": 9117,
+   "t0": 0,
+   "t1": 63,
+   "line": "a mile across, and it was moving"
+  },
+  {
+   "shot": "C2",
+   "a": 9117,
+   "b": 9186,
+   "t0": 0,
+   "t1": 69,
+   "line": "at over 20 miles an hour."
+  },
+  {
+   "shot": "C3",
+   "a": 9186,
+   "b": 9266,
+   "t0": 0,
+   "t1": 80,
+   "line": "Survey teams rated it EF5,"
+  },
+  {
+   "shot": "C3i",
+   "a": 9266,
+   "b": 9321,
+   "t0": 0,
+   "t1": 55,
+   "line": "with winds estimated above 200"
+  },
+  {
+   "shot": "C3",
+   "a": 9321,
+   "b": 9382,
+   "t0": 0,
+   "t1": 61,
+   "line": "miles per hour."
+  },
+  {
+   "shot": "C4",
+   "a": 9382,
+   "b": 9468,
+   "t0": 0,
+   "t1": 86,
+   "line": "At a farm in its path, it lifted two storage"
+  },
+  {
+   "shot": "C4i",
+   "a": 9468,
+   "b": 9551,
+   "t0": 0,
+   "t1": 83,
+   "line": "tanks, estimated at about ten tons,"
+  },
+  {
+   "shot": "C4",
+   "a": 9551,
+   "b": 9641,
+   "t0": 0,
+   "t1": 90,
+   "line": "and dropped them roughly half a mile away."
+  },
+  {
+   "shot": "C5",
+   "a": 9641,
+   "b": 9717,
+   "t0": 0,
+   "t1": 76,
+   "line": "Near here, its path crossed part of the 1999"
+  },
+  {
+   "shot": "C5i",
+   "a": 9717,
+   "b": 9790,
+   "t0": 0,
+   "t1": 73,
+   "line": "track. Most of the 1999"
+  },
+  {
+   "shot": "C5",
+   "a": 9790,
+   "b": 9886,
+   "t0": 0,
+   "t1": 96,
+   "line": "path, and all of the 2003 path,"
+  },
+  {
+   "shot": "C5i",
+   "a": 9886,
+   "b": 9945,
+   "t0": 0,
+   "t1": 59,
+   "line": "lay just to the north."
+  },
+  {
+   "shot": "C6",
+   "a": 9945,
+   "b": 10046,
+   "t0": 0,
+   "t1": 101,
+   "line": "People often ask why Moore keeps being hit."
+  },
+  {
+   "shot": "C6i",
+   "a": 10046,
+   "b": 10146,
+   "t0": 0,
+   "t1": 100,
+   "line": "The official reports behind this film do not answer that."
+  },
+  {
+   "shot": "C6",
+   "a": 10146,
+   "b": 10252,
+   "t0": 0,
+   "t1": 106,
+   "line": "What they record is how often it happened."
+  },
+  {
+   "shot": "S1",
+   "a": 10252,
+   "b": 10355,
+   "t0": 0,
+   "t1": 103,
+   "line": "At about 3:15, it hit the first of two elementary"
+  },
+  {
+   "shot": "S1i",
+   "a": 10355,
+   "b": 10469,
+   "t0": 0,
+   "t1": 114,
+   "line": "schools, just outside the city line. A few minutes later,"
+  },
+  {
+   "shot": "S1",
+   "a": 10469,
+   "b": 10557,
+   "t0": 0,
+   "t1": 88,
+   "line": "it struck the second, inside Moore."
+  },
+  {
+   "shot": "S2",
+   "a": 10557,
+   "b": 10655,
+   "t0": 0,
+   "t1": 98,
+   "line": "Neither school had a room built to be a storm shelter."
+  },
+  {
+   "shot": "S3",
+   "a": 10655,
+   "b": 10770,
+   "t0": 0,
+   "t1": 115,
+   "line": "At both schools, many students had already been picked up."
+  },
+  {
+   "shot": "S4",
+   "a": 10770,
+   "b": 10936,
+   "t0": 0,
+   "t1": 166,
+   "line": "The rest took cover where their tornado plans directed, mostly in interior hallways."
+  },
+  {
+   "shot": "S5",
+   "a": 10936,
+   "b": 11087,
+   "t0": 0,
+   "t1": 151,
+   "line": "In parts of both schools, teachers moved children into bathrooms at the last minute."
+  },
+  {
+   "shot": "S6",
+   "a": 11087,
+   "b": 11186,
+   "t0": 0,
+   "t1": 99,
+   "line": "At the first, the damage was rated EF5,"
+  },
+  {
+   "shot": "S6i",
+   "a": 11186,
+   "b": 11327,
+   "t0": 0,
+   "t1": 141,
+   "line": "and most of the school was destroyed. Everyone inside survived."
+  },
+  {
+   "shot": "S7",
+   "a": 11327,
+   "b": 11457,
+   "t0": 0,
+   "t1": 130,
+   "line": "At the second, part of one of the designated safe areas collapsed."
+  },
+  {
+   "shot": "S8",
+   "a": 11457,
+   "b": 11602,
+   "t0": 0,
+   "t1": 145,
+   "line": "Seven children did not survive."
+  },
+  {
+   "shot": "S9",
+   "a": 11602,
+   "b": 11739,
+   "t0": 0,
+   "t1": 137,
+   "line": "Nine more people were lost in homes within a quarter mile of that school."
+  },
+  {
+   "shot": "B1",
+   "a": 11739,
+   "b": 11866,
+   "t0": 0,
+   "t1": 127,
+   "line": "At about 3:20, the tornado struck the city's only hospital."
+  },
+  {
+   "shot": "B2",
+   "a": 11866,
+   "b": 11986,
+   "t0": 0,
+   "t1": 120,
+   "line": "The building's frame held, but wind, debris, and water broke"
+  },
+  {
+   "shot": "B2i",
+   "a": 11986,
+   "b": 12104,
+   "t0": 0,
+   "t1": 118,
+   "line": "through its outer shell, and the hospital stopped working completely."
+  },
+  {
+   "shot": "B3",
+   "a": 12104,
+   "b": 12168,
+   "t0": 0,
+   "t1": 64,
+   "line": "No one there lost their life."
+  },
+  {
+   "shot": "C7",
+   "a": 12168,
+   "b": 12250,
+   "t0": 0,
+   "t1": 82,
+   "line": "It crossed Interstate 35, narrowed,"
+  },
+  {
+   "shot": "C7i",
+   "a": 12250,
+   "b": 12344,
+   "t0": 0,
+   "t1": 94,
+   "line": "and kept destroying homes on the east side of the highway."
+  },
+  {
+   "shot": "C8",
+   "a": 12344,
+   "b": 12422,
+   "t0": 0,
+   "t1": 78,
+   "line": "It finally lifted at about 3:35,"
+  },
+  {
+   "shot": "C8i",
+   "a": 12422,
+   "b": 12521,
+   "t0": 0,
+   "t1": 99,
+   "line": "in southeast Oklahoma City, after about 40 minutes on"
+  },
+  {
+   "shot": "C8",
+   "a": 12521,
+   "b": 12620,
+   "t0": 0,
+   "t1": 99,
+   "line": "the ground and a path of about 14 miles."
+  },
+  {
+   "shot": "C9",
+   "a": 12620,
+   "b": 12759,
+   "t0": 0,
+   "t1": 139,
+   "line": "More than eleven hundred buildings were destroyed. Twenty-four lives were lost,"
+  },
+  {
+   "shot": "C9i",
+   "a": 12759,
+   "b": 12885,
+   "t0": 0,
+   "t1": 126,
+   "line": "and hundreds of people were injured. At about two billion dollars,"
+  },
+  {
+   "shot": "C9",
+   "a": 12885,
+   "b": 13012,
+   "t0": 0,
+   "t1": 127,
+   "line": "it was the costliest tornado in Oklahoma's history at the time."
+  },
+  {
+   "shot": "F1",
+   "a": 13012,
+   "b": 13149,
+   "t0": 0,
+   "t1": 137,
+   "line": "Two federal teams studied where people took shelter, and what held."
+  },
+  {
+   "shot": "F2",
+   "a": 13149,
+   "b": 13254,
+   "t0": 0,
+   "t1": 105,
+   "line": "In an early reconnaissance, researchers from the National Institute"
+  },
+  {
+   "shot": "F2i",
+   "a": 13254,
+   "b": 13374,
+   "t0": 0,
+   "t1": 120,
+   "line": "of Standards and Technology looked at the two schools and the hospital."
+  },
+  {
+   "shot": "F2",
+   "a": 13374,
+   "b": 13475,
+   "t0": 0,
+   "t1": 101,
+   "line": "They confirmed that none of the three had a room designed as a storm"
+  },
+  {
+   "shot": "F2i",
+   "a": 13475,
+   "b": 13578,
+   "t0": 0,
+   "t1": 103,
+   "line": "shelter or safe room, and none had a basement."
+  },
+  {
+   "shot": "F3",
+   "a": 13578,
+   "b": 13715,
+   "t0": 0,
+   "t1": 137,
+   "line": "Most of the designated hallway areas were badly damaged or destroyed."
+  },
+  {
+   "shot": "F4",
+   "a": 13715,
+   "b": 13850,
+   "t0": 0,
+   "t1": 135,
+   "line": "Small interior rooms with reinforced concrete-block walls held up better than"
+  },
+  {
+   "shot": "F4i",
+   "a": 13850,
+   "b": 13982,
+   "t0": 0,
+   "t1": 132,
+   "line": "the hallways next to them. Their walls were more likely to stay standing."
+  },
+  {
+   "shot": "F5",
+   "a": 13982,
+   "b": 14102,
+   "t0": 0,
+   "t1": 120,
+   "line": "A team from FEMA looked at safe rooms in homes. More than one"
+  },
+  {
+   "shot": "F5i",
+   "a": 14102,
+   "b": 14229,
+   "t0": 0,
+   "t1": 127,
+   "line": "hundred safe rooms it had helped fund stood in or near the path."
+  },
+  {
+   "shot": "F6",
+   "a": 14229,
+   "b": 14399,
+   "t0": 0,
+   "t1": 170,
+   "line": "Safe rooms that were properly built and installed protected the people inside, even above ground."
+  },
+  {
+   "shot": "F7",
+   "a": 14399,
+   "b": 14512,
+   "t0": 0,
+   "t1": 113,
+   "line": "Some homeowners had built theirs after the 1999 tornado"
+  },
+  {
+   "shot": "F7i",
+   "a": 14512,
+   "b": 14625,
+   "t0": 0,
+   "t1": 113,
+   "line": "destroyed their house, and rode out 2013 inside it."
+  },
+  {
+   "shot": "F8",
+   "a": 14625,
+   "b": 14744,
+   "t0": 0,
+   "t1": 119,
+   "line": "But how a shelter was built mattered. One shelter in Newcastle"
+  },
+  {
+   "shot": "F8i",
+   "a": 14744,
+   "b": 14853,
+   "t0": 0,
+   "t1": 109,
+   "line": "had hollow gaps inside its concrete walls, and flying metal"
+  },
+  {
+   "shot": "F8",
+   "a": 14853,
+   "b": 14975,
+   "t0": 0,
+   "t1": 122,
+   "line": "punched through. The family inside still survived."
+  },
+  {
+   "shot": "F9",
+   "a": 14975,
+   "b": 15066,
+   "t0": 0,
+   "t1": 91,
+   "line": "The weak points were specific. Older shelters"
+  },
+  {
+   "shot": "F9i",
+   "a": 15066,
+   "b": 15160,
+   "t0": 0,
+   "t1": 94,
+   "line": "often had doors and locks that were not strong enough."
+  },
+  {
+   "shot": "F10",
+   "a": 15160,
+   "b": 15321,
+   "t0": 0,
+   "t1": 161,
+   "line": "Shelters dug into garage floors could flood, or be blocked by a car parked on top."
+  },
+  {
+   "shot": "F11",
+   "a": 15321,
+   "b": 15462,
+   "t0": 0,
+   "t1": 141,
+   "line": "And many owners had not registered their shelter, a simple step that helps rescuers"
+  },
+  {
+   "shot": "F11i",
+   "a": 15462,
+   "b": 15596,
+   "t0": 0,
+   "t1": 134,
+   "line": "know to check it first."
+  },
+  {
+   "shot": "F12",
+   "a": 15596,
+   "b": 15684,
+   "t0": 0,
+   "t1": 88,
+   "line": "The warnings went out early. Where people had a"
+  },
+  {
+   "shot": "F12i",
+   "a": 15684,
+   "b": 15768,
+   "t0": 0,
+   "t1": 84,
+   "line": "properly built shelter, it protected them."
+  },
+  {
+   "shot": "F13",
+   "a": 15768,
+   "b": 15900,
+   "t0": 0,
+   "t1": 132,
+   "line": "A house without one offered far less. The codes in use designed"
+  },
+  {
+   "shot": "F13i",
+   "a": 15900,
+   "b": 16037,
+   "t0": 0,
+   "t1": 137,
+   "line": "ordinary homes for winds only in the range of an EF1 tornado."
+  },
+  {
+   "shot": "F14",
+   "a": 16037,
+   "b": 16191,
+   "t0": 0,
+   "t1": 154,
+   "line": "Many of the people lost at home that day had taken cover in a closet or a bathtub."
+  },
+  {
+   "shot": "F14i",
+   "a": 16191,
+   "b": 16301,
+   "t0": 0,
+   "t1": 110,
+   "line": "Four more were lost in a convenience store and a business."
+  },
+  {
+   "shot": "F15",
+   "a": 16301,
+   "b": 16409,
+   "t0": 0,
+   "t1": 108,
+   "line": "And no code required a shelter. Not in a school,"
+  },
+  {
+   "shot": "F15i",
+   "a": 16409,
+   "b": 16520,
+   "t0": 0,
+   "t1": 111,
+   "line": "not in a business, not in a home. Building a room made"
+  },
+  {
+   "shot": "F15",
+   "a": 16520,
+   "b": 16638,
+   "t0": 0,
+   "t1": 118,
+   "line": "to survive a tornado was left entirely voluntary."
+  },
+  {
+   "shot": "A1",
+   "a": 16638,
+   "b": 16724,
+   "t0": 0,
+   "t1": 86,
+   "line": "If a tornado warning is issued where you live,"
+  },
+  {
+   "shot": "A1i",
+   "a": 16724,
+   "b": 16826,
+   "t0": 0,
+   "t1": 102,
+   "line": "head to a basement, storm shelter, or safe room."
+  },
+  {
+   "shot": "A2",
+   "a": 16826,
+   "b": 16931,
+   "t0": 0,
+   "t1": 105,
+   "line": "If you don't have one, go to a small interior room on the"
+  },
+  {
+   "shot": "A2i",
+   "a": 16931,
+   "b": 17039,
+   "t0": 0,
+   "t1": 108,
+   "line": "lowest floor of a sturdy building, away from windows."
+  },
+  {
+   "shot": "A3",
+   "a": 17039,
+   "b": 17152,
+   "t0": 0,
+   "t1": 113,
+   "line": "A vehicle is not a safe place during a tornado."
+  },
+  {
+   "shot": "A4",
+   "a": 17152,
+   "b": 17243,
+   "t0": 0,
+   "t1": 91,
+   "line": "If you have a shelter, register it with your local emergency"
+  },
+  {
+   "shot": "A4i",
+   "a": 17243,
+   "b": 17325,
+   "t0": 0,
+   "t1": 82,
+   "line": "officials, and keep its exit clear."
+  },
+  {
+   "shot": "A5",
+   "a": 17325,
+   "b": 17428,
+   "t0": 0,
+   "t1": 103,
+   "line": "And look at the buildings where you spend your days. Your school."
+  },
+  {
+   "shot": "A5i",
+   "a": 17428,
+   "b": 17518,
+   "t0": 0,
+   "t1": 90,
+   "line": "Your workplace. Ask where the safe place is,"
+  },
+  {
+   "shot": "A5",
+   "a": 17518,
+   "b": 17640,
+   "t0": 0,
+   "t1": 122,
+   "line": "and how it was built."
+  },
+  {
+   "shot": "N1",
+   "a": 17640,
+   "b": 17753,
+   "t0": 0,
+   "t1": 113,
+   "line": "Moore has been warned, and struck, again and"
+  },
+  {
+   "shot": "N1i",
+   "a": 17753,
+   "b": 17870,
+   "t0": 0,
+   "t1": 117,
+   "line": "again. In 2013, the warning reached the city more than"
+  },
+  {
+   "shot": "N1",
+   "a": 17870,
+   "b": 17981,
+   "t0": 0,
+   "t1": 111,
+   "line": "half an hour ahead. For any town in a tornado's path,"
+  },
+  {
+   "shot": "N1i",
+   "a": 17981,
+   "b": 18098,
+   "t0": 0,
+   "t1": 117,
+   "line": "the question is still where people can go when one is issued."
+  },
+  {
+   "shot": "N2",
+   "a": 18098,
+   "b": 18498,
+   "t0": 0,
+   "t1": 400,
+   "line": "This film remembers the 24 people lost to the tornado of May 20, 2013, and the 36 lost to the F5 of May 3, 1999."
+  }
+ ],
+ "shots": [
+  {
+   "id": "M1",
+   "size": "cận",
+   "key": 47,
+   "len": 94,
+   "first": 0,
+   "line": "Monday, May 20, 2013.",
+   "note": ""
+  },
+  {
+   "id": "M1i",
+   "size": "đặc tả",
+   "key": 35,
+   "len": 70,
+   "first": 94,
+   "line": "3:01 in the afternoon.",
+   "note": ""
+  },
+  {
+   "id": "M2",
+   "size": "trung cảnh",
+   "key": 31,
+   "len": 63,
+   "first": 164,
+   "line": "The National Weather Service office in Norman,",
+   "note": ""
+  },
+  {
+   "id": "M2i",
+   "size": "đặc tả",
+   "key": 44,
+   "len": 95,
+   "first": 227,
+   "line": "Oklahoma, issues a Tornado Emergency,",
+   "note": ""
+  },
+  {
+   "id": "M3",
+   "size": "toàn cảnh",
+   "key": 43,
+   "len": 96,
+   "first": 465,
+   "line": "According to the federal researchers who studied this storm,",
+   "note": ""
+  },
+  {
+   "id": "M3i",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 82,
+   "first": 552,
+   "line": "that office had used it only twice before,",
+   "note": ""
+  },
+  {
+   "id": "M4",
+   "size": "toàn cảnh",
+   "key": 32,
+   "len": 65,
+   "first": 730,
+   "line": "Both times, the tornado struck",
+   "note": ""
+  },
+  {
+   "id": "M4i",
+   "size": "đặc tả",
+   "key": 40,
+   "len": 81,
+   "first": 795,
+   "line": "Moore. Moore had prepared.",
+   "note": ""
+  },
+  {
+   "id": "M5",
+   "size": "trung cảnh",
+   "key": 52,
+   "len": 105,
+   "first": 876,
+   "line": "More than three thousand homes had registered storm shelters.",
+   "note": ""
+  },
+  {
+   "id": "M6",
+   "size": "cận",
+   "key": 51,
+   "len": 103,
+   "first": 981,
+   "line": "And that afternoon, the warning came early.",
+   "note": ""
+  },
+  {
+   "id": "M7",
+   "size": "toàn cảnh",
+   "key": 42,
+   "len": 85,
+   "first": 1084,
+   "line": "Still, 24 lives were lost.",
+   "note": ""
+  },
+  {
+   "id": "M8",
+   "size": "trung cảnh",
+   "key": 53,
+   "len": 106,
+   "first": 1169,
+   "line": "More than half of them were at home. Others were in a school,",
+   "note": ""
+  },
+  {
+   "id": "M8i",
+   "size": "đặc tả",
+   "key": 37,
+   "len": 74,
+   "first": 1275,
+   "line": "a store, and a business.",
+   "note": ""
+  },
+  {
+   "id": "M9",
+   "size": "toàn cảnh",
+   "key": 39,
+   "len": 78,
+   "first": 1349,
+   "line": "This is the story of the shelter gap:",
+   "note": ""
+  },
+  {
+   "id": "M9i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 104,
+   "first": 1427,
+   "line": "what a warning can do, and the one thing it cannot",
+   "note": ""
+  },
+  {
+   "id": "H1",
+   "size": "toàn cảnh",
+   "key": 39,
+   "len": 79,
+   "first": 1684,
+   "line": "On May 3, 1999,",
+   "note": ""
+  },
+  {
+   "id": "H1i",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 87,
+   "first": 1763,
+   "line": "nearly sixty tornadoes touched down across central",
+   "note": ""
+  },
+  {
+   "id": "H2",
+   "size": "trung cảnh",
+   "key": 72,
+   "len": 144,
+   "first": 2012,
+   "line": "At about 6:23 that evening, one of them began a 38-mile path,",
+   "note": ""
+  },
+  {
+   "id": "H2i",
+   "size": "đặc tả",
+   "key": 49,
+   "len": 99,
+   "first": 2156,
+   "line": "through Bridge Creek, the southwest side of Oklahoma City,",
+   "note": ""
+  },
+  {
+   "id": "H3",
+   "size": "cận",
+   "key": 49,
+   "len": 99,
+   "first": 2387,
+   "line": "The Norman office issued a Tornado Emergency.",
+   "note": ""
+  },
+  {
+   "id": "H4",
+   "size": "trung cảnh",
+   "key": 48,
+   "len": 96,
+   "first": 2486,
+   "line": "Near Bridge Creek, a mobile Doppler radar measured winds",
+   "note": ""
+  },
+  {
+   "id": "H4i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 93,
+   "first": 2582,
+   "line": "above 300 miles per hour inside it.",
+   "note": ""
+  },
+  {
+   "id": "H5",
+   "size": "toàn cảnh",
+   "key": 50,
+   "len": 104,
+   "first": 2675,
+   "line": "It was rated F5, the highest rating.",
+   "note": ""
+  },
+  {
+   "id": "H5i",
+   "size": "đặc tả",
+   "key": 61,
+   "len": 122,
+   "first": 2776,
+   "line": "Ratings are based on damage, not wind speed, and F5 damage",
+   "note": ""
+  },
+  {
+   "id": "H6",
+   "size": "toàn cảnh",
+   "key": 60,
+   "len": 120,
+   "first": 3002,
+   "line": "In Bridge Creek, a neighborhood of mobile homes was wiped away.",
+   "note": ""
+  },
+  {
+   "id": "H7",
+   "size": "trung cảnh",
+   "key": 37,
+   "len": 75,
+   "first": 3122,
+   "line": "Some houses were swept off their foundations,",
+   "note": ""
+  },
+  {
+   "id": "H7i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 119,
+   "first": 3197,
+   "line": "and about a dozen cars were carried roughly a quarter of a mile.",
+   "note": ""
+  },
+  {
+   "id": "H8",
+   "size": "toàn cảnh",
+   "key": 79,
+   "len": 158,
+   "first": 3316,
+   "line": "It was the first recorded F5 tornado to hit the Oklahoma City metro area.",
+   "note": ""
+  },
+  {
+   "id": "H9",
+   "size": "toàn cảnh",
+   "key": 44,
+   "len": 107,
+   "first": 3474,
+   "line": "Thirty-six lives were lost along its path.",
+   "note": ""
+  },
+  {
+   "id": "H9i",
+   "size": "đặc tả",
+   "key": 42,
+   "len": 84,
+   "first": 3563,
+   "line": "An estimated 583 people were",
+   "note": ""
+  },
+  {
+   "id": "T1",
+   "size": "toàn cảnh",
+   "key": 53,
+   "len": 107,
+   "first": 3754,
+   "line": "Four years later, on May 8, 2003,",
+   "note": ""
+  },
+  {
+   "id": "T1i",
+   "size": "đặc tả",
+   "key": 43,
+   "len": 87,
+   "first": 3861,
+   "line": "a violent tornado struck Moore again.",
+   "note": ""
+  },
+  {
+   "id": "T2",
+   "size": "cận",
+   "key": 55,
+   "len": 111,
+   "first": 4032,
+   "line": "At about 5:10, a tornado was first reported inside",
+   "note": ""
+  },
+  {
+   "id": "T2i",
+   "size": "đặc tả",
+   "key": 56,
+   "len": 113,
+   "first": 4143,
+   "line": "Moore. People there had about 21 minutes of warning.",
+   "note": ""
+  },
+  {
+   "id": "T3",
+   "size": "cận",
+   "key": 46,
+   "len": 93,
+   "first": 4256,
+   "line": "The office issued another Tornado Emergency.",
+   "note": ""
+  },
+  {
+   "id": "T4",
+   "size": "trung cảnh",
+   "key": 77,
+   "len": 154,
+   "first": 4349,
+   "line": "The F4 tornado crossed Moore, south Oklahoma City, and Midwest City.",
+   "note": ""
+  },
+  {
+   "id": "T5",
+   "size": "trung cảnh",
+   "key": 56,
+   "len": 113,
+   "first": 4503,
+   "line": "Dozens of people were injured. No one lost their life.",
+   "note": ""
+  },
+  {
+   "id": "T6",
+   "size": "toàn cảnh",
+   "key": 61,
+   "len": 122,
+   "first": 4616,
+   "line": "It would not be the last. In 2010, an EF4",
+   "note": ""
+  },
+  {
+   "id": "T6i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 118,
+   "first": 4738,
+   "line": "tornado, on the updated Enhanced Fujita scale that replaced the F",
+   "note": ""
+  },
+  {
+   "id": "K1",
+   "size": "toàn cảnh",
+   "key": 56,
+   "len": 112,
+   "first": 4976,
+   "line": "In the years after 1999 and 2003,",
+   "note": ""
+  },
+  {
+   "id": "K1i",
+   "size": "đặc tả",
+   "key": 35,
+   "len": 71,
+   "first": 5088,
+   "line": "state and federal programs helped pay for",
+   "note": ""
+  },
+  {
+   "id": "K2",
+   "size": "trung cảnh",
+   "key": 48,
+   "len": 96,
+   "first": 5256,
+   "line": "By 2013, more than three thousand home storm",
+   "note": ""
+  },
+  {
+   "id": "K2i",
+   "size": "đặc tả",
+   "key": 45,
+   "len": 90,
+   "first": 5352,
+   "line": "shelters in Moore were registered with the city.",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "size": "toàn cảnh",
+   "key": 47,
+   "len": 102,
+   "first": 5442,
+   "line": "The day before, on Sunday, May 19,",
+   "note": ""
+  },
+  {
+   "id": "D1i",
+   "size": "đặc tả",
+   "key": 58,
+   "len": 117,
+   "first": 5537,
+   "line": "an EF4 tornado had already struck near Shawnee.",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "size": "toàn cảnh",
+   "key": 43,
+   "len": 86,
+   "first": 5756,
+   "line": "May 20, 2013, was a Monday,",
+   "note": ""
+  },
+  {
+   "id": "D2i",
+   "size": "đặc tả",
+   "key": 45,
+   "len": 91,
+   "first": 5842,
+   "line": "in a city of about fifty-eight thousand people.",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "size": "cận",
+   "key": 66,
+   "len": 135,
+   "first": 5933,
+   "line": "That morning, the Norman office emailed about four hundred emergency managers,",
+   "note": ""
+  },
+  {
+   "id": "D3i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 93,
+   "first": 6065,
+   "line": "school administrators, and other leaders across the region,",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "size": "trung cảnh",
+   "key": 50,
+   "len": 100,
+   "first": 6293,
+   "line": "Between one and one-thirty, the school district decided not",
+   "note": ""
+  },
+  {
+   "id": "D4i",
+   "size": "đặc tả",
+   "key": 49,
+   "len": 99,
+   "first": 6393,
+   "line": "to run the buses, and to keep students sheltered at school.",
+   "note": ""
+  },
+  {
+   "id": "D5",
+   "size": "trung cảnh",
+   "key": 67,
+   "len": 135,
+   "first": 6492,
+   "line": "Many parents had already picked their children up, and some kept coming.",
+   "note": ""
+  },
+  {
+   "id": "D6",
+   "size": "toàn cảnh",
+   "key": 55,
+   "len": 111,
+   "first": 6627,
+   "line": "Around two o'clock, storms began to form along a dryline,",
+   "note": ""
+  },
+  {
+   "id": "D6i",
+   "size": "đặc tả",
+   "key": 47,
+   "len": 94,
+   "first": 6738,
+   "line": "the line where very dry air meets moist air.",
+   "note": ""
+  },
+  {
+   "id": "D7",
+   "size": "cận",
+   "key": 80,
+   "len": 160,
+   "first": 6935,
+   "line": "At 2:40, the National Weather Service issued a tornado warning that included Moore.",
+   "note": ""
+  },
+  {
+   "id": "D8",
+   "size": "trung cảnh",
+   "key": 71,
+   "len": 143,
+   "first": 7095,
+   "line": "People there had reason to take it seriously. In the years leading up to that day,",
+   "note": ""
+  },
+  {
+   "id": "D8i",
+   "size": "đặc tả",
+   "key": 60,
+   "len": 120,
+   "first": 7238,
+   "line": "only one in four tornado warnings for Moore had been a false alarm.",
+   "note": ""
+  },
+  {
+   "id": "D9",
+   "size": "toàn cảnh",
+   "key": 69,
+   "len": 139,
+   "first": 7473,
+   "line": "At 2:56, the tornado touched down on the west side of Newcastle.",
+   "note": ""
+  },
+  {
+   "id": "D10",
+   "size": "trung cảnh",
+   "key": 48,
+   "len": 100,
+   "first": 7612,
+   "line": "That was 16 minutes after the warning, longer than",
+   "note": ""
+  },
+  {
+   "id": "D10i",
+   "size": "đặc tả",
+   "key": 46,
+   "len": 93,
+   "first": 7708,
+   "line": "the national average. By the time it entered Moore,",
+   "note": ""
+  },
+  {
+   "id": "D11",
+   "size": "cận",
+   "key": 39,
+   "len": 79,
+   "first": 7901,
+   "line": "It became violent within minutes.",
+   "note": ""
+  },
+  {
+   "id": "D11i",
+   "size": "đặc tả",
+   "key": 50,
+   "len": 100,
+   "first": 7980,
+   "line": "At 3:01, the Tornado Emergency went out.",
+   "note": ""
+  },
+  {
+   "id": "D12",
+   "size": "trung cảnh",
+   "key": 67,
+   "len": 134,
+   "first": 8080,
+   "line": "Between 2:40 and about 3:20, Moore's outdoor sirens sounded",
+   "note": ""
+  },
+  {
+   "id": "D12i",
+   "size": "đặc tả",
+   "key": 61,
+   "len": 122,
+   "first": 8214,
+   "line": "six times.",
+   "note": ""
+  },
+  {
+   "id": "D13",
+   "size": "toàn cảnh",
+   "key": 66,
+   "len": 132,
+   "first": 8336,
+   "line": "Moore had no public storm shelter. The city advised people to shelter",
+   "note": ""
+  },
+  {
+   "id": "D13i",
+   "size": "đặc tả",
+   "key": 60,
+   "len": 146,
+   "first": 8468,
+   "line": "in place, unless they were in a mobile home. Its reasoning was that",
+   "note": ""
+  },
+  {
+   "id": "C1",
+   "size": "toàn cảnh",
+   "key": 48,
+   "len": 96,
+   "first": 8843,
+   "line": "The tornado was now crossing south Oklahoma City,",
+   "note": ""
+  },
+  {
+   "id": "C1i",
+   "size": "đặc tả",
+   "key": 26,
+   "len": 53,
+   "first": 8939,
+   "line": "just west of Moore.",
+   "note": ""
+  },
+  {
+   "id": "C2",
+   "size": "toàn cảnh",
+   "key": 31,
+   "len": 69,
+   "first": 8992,
+   "line": "At its widest, it stretched more than",
+   "note": ""
+  },
+  {
+   "id": "C2i",
+   "size": "đặc tả",
+   "key": 31,
+   "len": 63,
+   "first": 9054,
+   "line": "a mile across, and it was moving",
+   "note": ""
+  },
+  {
+   "id": "C3",
+   "size": "cận",
+   "key": 40,
+   "len": 80,
+   "first": 9186,
+   "line": "Survey teams rated it EF5,",
+   "note": ""
+  },
+  {
+   "id": "C3i",
+   "size": "đặc tả",
+   "key": 27,
+   "len": 55,
+   "first": 9266,
+   "line": "with winds estimated above 200",
+   "note": ""
+  },
+  {
+   "id": "C4",
+   "size": "trung cảnh",
+   "key": 43,
+   "len": 90,
+   "first": 9382,
+   "line": "At a farm in its path, it lifted two storage",
+   "note": ""
+  },
+  {
+   "id": "C4i",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 83,
+   "first": 9468,
+   "line": "tanks, estimated at about ten tons,",
+   "note": ""
+  },
+  {
+   "id": "C5",
+   "size": "toàn cảnh",
+   "key": 38,
+   "len": 96,
+   "first": 9641,
+   "line": "Near here, its path crossed part of the 1999",
+   "note": ""
+  },
+  {
+   "id": "C5i",
+   "size": "đặc tả",
+   "key": 36,
+   "len": 73,
+   "first": 9717,
+   "line": "track. Most of the 1999",
+   "note": ""
+  },
+  {
+   "id": "C6",
+   "size": "trung cảnh",
+   "key": 50,
+   "len": 106,
+   "first": 9945,
+   "line": "People often ask why Moore keeps being hit.",
+   "note": ""
+  },
+  {
+   "id": "C6i",
+   "size": "đặc tả",
+   "key": 50,
+   "len": 100,
+   "first": 10046,
+   "line": "The official reports behind this film do not answer that.",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "size": "toàn cảnh",
+   "key": 51,
+   "len": 103,
+   "first": 10252,
+   "line": "At about 3:15, it hit the first of two elementary",
+   "note": ""
+  },
+  {
+   "id": "S1i",
+   "size": "đặc tả",
+   "key": 57,
+   "len": 114,
+   "first": 10355,
+   "line": "schools, just outside the city line. A few minutes later,",
+   "note": ""
+  },
+  {
+   "id": "S2",
+   "size": "trung cảnh",
+   "key": 49,
+   "len": 98,
+   "first": 10557,
+   "line": "Neither school had a room built to be a storm shelter.",
+   "note": ""
+  },
+  {
+   "id": "S3",
+   "size": "cận",
+   "key": 57,
+   "len": 115,
+   "first": 10655,
+   "line": "At both schools, many students had already been picked up.",
+   "note": ""
+  },
+  {
+   "id": "S4",
+   "size": "trung cảnh",
+   "key": 83,
+   "len": 166,
+   "first": 10770,
+   "line": "The rest took cover where their tornado plans directed, mostly in interior hallways.",
+   "note": ""
+  },
+  {
+   "id": "S5",
+   "size": "cận",
+   "key": 75,
+   "len": 151,
+   "first": 10936,
+   "line": "In parts of both schools, teachers moved children into bathrooms at the last minute.",
+   "note": ""
+  },
+  {
+   "id": "S6",
+   "size": "toàn cảnh",
+   "key": 49,
+   "len": 99,
+   "first": 11087,
+   "line": "At the first, the damage was rated EF5,",
+   "note": ""
+  },
+  {
+   "id": "S6i",
+   "size": "đặc tả",
+   "key": 70,
+   "len": 141,
+   "first": 11186,
+   "line": "and most of the school was destroyed. Everyone inside survived.",
+   "note": ""
+  },
+  {
+   "id": "S7",
+   "size": "toàn cảnh",
+   "key": 65,
+   "len": 130,
+   "first": 11327,
+   "line": "At the second, part of one of the designated safe areas collapsed.",
+   "note": ""
+  },
+  {
+   "id": "S8",
+   "size": "đặc tả",
+   "key": 72,
+   "len": 145,
+   "first": 11457,
+   "line": "Seven children did not survive.",
+   "note": ""
+  },
+  {
+   "id": "S9",
+   "size": "trung cảnh",
+   "key": 68,
+   "len": 137,
+   "first": 11602,
+   "line": "Nine more people were lost in homes within a quarter mile of that school.",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "size": "toàn cảnh",
+   "key": 63,
+   "len": 127,
+   "first": 11739,
+   "line": "At about 3:20, the tornado struck the city's only hospital.",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "size": "cận",
+   "key": 60,
+   "len": 120,
+   "first": 11866,
+   "line": "The building's frame held, but wind, debris, and water broke",
+   "note": ""
+  },
+  {
+   "id": "B2i",
+   "size": "đặc tả",
+   "key": 59,
+   "len": 118,
+   "first": 11986,
+   "line": "through its outer shell, and the hospital stopped working completely.",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "size": "trung cảnh",
+   "key": 32,
+   "len": 64,
+   "first": 12104,
+   "line": "No one there lost their life.",
+   "note": ""
+  },
+  {
+   "id": "C7",
+   "size": "toàn cảnh",
+   "key": 41,
+   "len": 82,
+   "first": 12168,
+   "line": "It crossed Interstate 35, narrowed,",
+   "note": ""
+  },
+  {
+   "id": "C7i",
+   "size": "đặc tả",
+   "key": 47,
+   "len": 94,
+   "first": 12250,
+   "line": "and kept destroying homes on the east side of the highway.",
+   "note": ""
+  },
+  {
+   "id": "C8",
+   "size": "toàn cảnh",
+   "key": 39,
+   "len": 99,
+   "first": 12344,
+   "line": "It finally lifted at about 3:35,",
+   "note": ""
+  },
+  {
+   "id": "C8i",
+   "size": "đặc tả",
+   "key": 49,
+   "len": 99,
+   "first": 12422,
+   "line": "in southeast Oklahoma City, after about 40 minutes on",
+   "note": ""
+  },
+  {
+   "id": "C9",
+   "size": "trung cảnh",
+   "key": 69,
+   "len": 139,
+   "first": 12620,
+   "line": "More than eleven hundred buildings were destroyed. Twenty-four lives were lost,",
+   "note": ""
+  },
+  {
+   "id": "C9i",
+   "size": "đặc tả",
+   "key": 63,
+   "len": 126,
+   "first": 12759,
+   "line": "and hundreds of people were injured. At about two billion dollars,",
+   "note": ""
+  },
+  {
+   "id": "F1",
+   "size": "trung cảnh",
+   "key": 68,
+   "len": 137,
+   "first": 13012,
+   "line": "Two federal teams studied where people took shelter, and what held.",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "size": "toàn cảnh",
+   "key": 52,
+   "len": 105,
+   "first": 13149,
+   "line": "In an early reconnaissance, researchers from the National Institute",
+   "note": ""
+  },
+  {
+   "id": "F2i",
+   "size": "đặc tả",
+   "key": 60,
+   "len": 120,
+   "first": 13254,
+   "line": "of Standards and Technology looked at the two schools and the hospital.",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "size": "trung cảnh",
+   "key": 68,
+   "len": 137,
+   "first": 13578,
+   "line": "Most of the designated hallway areas were badly damaged or destroyed.",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "size": "cận",
+   "key": 67,
+   "len": 135,
+   "first": 13715,
+   "line": "Small interior rooms with reinforced concrete-block walls held up better than",
+   "note": ""
+  },
+  {
+   "id": "F4i",
+   "size": "đặc tả",
+   "key": 66,
+   "len": 132,
+   "first": 13850,
+   "line": "the hallways next to them. Their walls were more likely to stay standing.",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "size": "toàn cảnh",
+   "key": 60,
+   "len": 120,
+   "first": 13982,
+   "line": "A team from FEMA looked at safe rooms in homes. More than one",
+   "note": ""
+  },
+  {
+   "id": "F5i",
+   "size": "đặc tả",
+   "key": 63,
+   "len": 127,
+   "first": 14102,
+   "line": "hundred safe rooms it had helped fund stood in or near the path.",
+   "note": ""
+  },
+  {
+   "id": "F6",
+   "size": "cận",
+   "key": 85,
+   "len": 170,
+   "first": 14229,
+   "line": "Safe rooms that were properly built and installed protected the people inside, even above ground.",
+   "note": ""
+  },
+  {
+   "id": "F7",
+   "size": "trung cảnh",
+   "key": 56,
+   "len": 113,
+   "first": 14399,
+   "line": "Some homeowners had built theirs after the 1999 tornado",
+   "note": ""
+  },
+  {
+   "id": "F7i",
+   "size": "đặc tả",
+   "key": 56,
+   "len": 113,
+   "first": 14512,
+   "line": "destroyed their house, and rode out 2013 inside it.",
+   "note": ""
+  },
+  {
+   "id": "F8",
+   "size": "cận",
+   "key": 59,
+   "len": 122,
+   "first": 14625,
+   "line": "But how a shelter was built mattered. One shelter in Newcastle",
+   "note": ""
+  },
+  {
+   "id": "F8i",
+   "size": "đặc tả",
+   "key": 54,
+   "len": 109,
+   "first": 14744,
+   "line": "had hollow gaps inside its concrete walls, and flying metal",
+   "note": ""
+  },
+  {
+   "id": "F9",
+   "size": "đặc tả",
+   "key": 45,
+   "len": 91,
+   "first": 14975,
+   "line": "The weak points were specific. Older shelters",
+   "note": ""
+  },
+  {
+   "id": "F9i",
+   "size": "đặc tả",
+   "key": 47,
+   "len": 94,
+   "first": 15066,
+   "line": "often had doors and locks that were not strong enough.",
+   "note": ""
+  },
+  {
+   "id": "F10",
+   "size": "trung cảnh",
+   "key": 80,
+   "len": 161,
+   "first": 15160,
+   "line": "Shelters dug into garage floors could flood, or be blocked by a car parked on top.",
+   "note": ""
+  },
+  {
+   "id": "F11",
+   "size": "trung cảnh",
+   "key": 70,
+   "len": 141,
+   "first": 15321,
+   "line": "And many owners had not registered their shelter, a simple step that helps rescuers",
+   "note": ""
+  },
+  {
+   "id": "F11i",
+   "size": "đặc tả",
+   "key": 67,
+   "len": 134,
+   "first": 15462,
+   "line": "know to check it first.",
+   "note": ""
+  },
+  {
+   "id": "F12",
+   "size": "cận",
+   "key": 44,
+   "len": 88,
+   "first": 15596,
+   "line": "The warnings went out early. Where people had a",
+   "note": ""
+  },
+  {
+   "id": "F12i",
+   "size": "đặc tả",
+   "key": 42,
+   "len": 84,
+   "first": 15684,
+   "line": "properly built shelter, it protected them.",
+   "note": ""
+  },
+  {
+   "id": "F13",
+   "size": "trung cảnh",
+   "key": 66,
+   "len": 132,
+   "first": 15768,
+   "line": "A house without one offered far less. The codes in use designed",
+   "note": ""
+  },
+  {
+   "id": "F13i",
+   "size": "đặc tả",
+   "key": 68,
+   "len": 137,
+   "first": 15900,
+   "line": "ordinary homes for winds only in the range of an EF1 tornado.",
+   "note": ""
+  },
+  {
+   "id": "F14",
+   "size": "cận",
+   "key": 77,
+   "len": 154,
+   "first": 16037,
+   "line": "Many of the people lost at home that day had taken cover in a closet or a bathtub.",
+   "note": ""
+  },
+  {
+   "id": "F14i",
+   "size": "đặc tả",
+   "key": 55,
+   "len": 110,
+   "first": 16191,
+   "line": "Four more were lost in a convenience store and a business.",
+   "note": ""
+  },
+  {
+   "id": "F15",
+   "size": "toàn cảnh",
+   "key": 54,
+   "len": 118,
+   "first": 16301,
+   "line": "And no code required a shelter. Not in a school,",
+   "note": ""
+  },
+  {
+   "id": "F15i",
+   "size": "đặc tả",
+   "key": 55,
+   "len": 111,
+   "first": 16409,
+   "line": "not in a business, not in a home. Building a room made",
+   "note": ""
+  },
+  {
+   "id": "A1",
+   "size": "trung cảnh",
+   "key": 43,
+   "len": 86,
+   "first": 16638,
+   "line": "If a tornado warning is issued where you live,",
+   "note": ""
+  },
+  {
+   "id": "A1i",
+   "size": "đặc tả",
+   "key": 51,
+   "len": 102,
+   "first": 16724,
+   "line": "head to a basement, storm shelter, or safe room.",
+   "note": ""
+  },
+  {
+   "id": "A2",
+   "size": "cận",
+   "key": 52,
+   "len": 105,
+   "first": 16826,
+   "line": "If you don't have one, go to a small interior room on the",
+   "note": ""
+  },
+  {
+   "id": "A2i",
+   "size": "đặc tả",
+   "key": 54,
+   "len": 108,
+   "first": 16931,
+   "line": "lowest floor of a sturdy building, away from windows.",
+   "note": ""
+  },
+  {
+   "id": "A3",
+   "size": "trung cảnh",
+   "key": 56,
+   "len": 113,
+   "first": 17039,
+   "line": "A vehicle is not a safe place during a tornado.",
+   "note": ""
+  },
+  {
+   "id": "A4",
+   "size": "cận",
+   "key": 45,
+   "len": 91,
+   "first": 17152,
+   "line": "If you have a shelter, register it with your local emergency",
+   "note": ""
+  },
+  {
+   "id": "A4i",
+   "size": "đặc tả",
+   "key": 41,
+   "len": 82,
+   "first": 17243,
+   "line": "officials, and keep its exit clear.",
+   "note": ""
+  },
+  {
+   "id": "A5",
+   "size": "toàn cảnh",
+   "key": 51,
+   "len": 122,
+   "first": 17325,
+   "line": "And look at the buildings where you spend your days. Your school.",
+   "note": ""
+  },
+  {
+   "id": "A5i",
+   "size": "đặc tả",
+   "key": 45,
+   "len": 90,
+   "first": 17428,
+   "line": "Your workplace. Ask where the safe place is,",
+   "note": ""
+  },
+  {
+   "id": "N1",
+   "size": "toàn cảnh",
+   "key": 56,
+   "len": 113,
+   "first": 17640,
+   "line": "Moore has been warned, and struck, again and",
+   "note": ""
+  },
+  {
+   "id": "N1i",
+   "size": "đặc tả",
+   "key": 58,
+   "len": 117,
+   "first": 17753,
+   "line": "again. In 2013, the warning reached the city more than",
+   "note": ""
+  },
+  {
+   "id": "N2",
+   "size": "toàn cảnh",
+   "key": 200,
+   "len": 400,
+   "first": 18098,
+   "line": "This film remembers the 24 people lost to the tornado of May 20, 2013, and the 36 lost to the F5 of May 3, 1999.",
+   "note": ""
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "EP002-moore-2013/voice.wav"
+ }
+}

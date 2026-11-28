@@ -1,0 +1,2622 @@
+{
+ "id": "MooreEP002",
+ "slug": "EP002-moore-2013",
+ "fps": 30,
+ "lead": 2,
+ "tail": 3.0,
+ "topic": "Moore Tornado 2013 — the shelter gap",
+ "title": [
+  "MOORE TORNADO 2013",
+  "THE SHELTER GAP"
+ ],
+ "voice": {
+  "id": "Aa6nEBJJMKJwJkCx8VU2",
+  "model": "eleven_v4",
+  "lang": "en",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  },
+  "take": "tap/EP002-moore-2013/giong (tools/giong/thu-ca-bai.py, 11 khối, (lặng) = 3,0 s)"
+ },
+ "script": [
+  {
+   "beat": "1 Mở lạnh (0–6%)",
+   "text": "Monday, May 20, 2013. 3:01 in the afternoon. The National Weather Service office in Norman, Oklahoma, issues a Tornado Emergency, its most urgent warning, reserved for exceedingly rare situations. According to the federal researchers who studied this storm, that office had used it only twice before, in 1999 and in 2003. Both times, the tornado struck Moore. Moore had prepared. More than three thousand homes had registered storm shelters. And that afternoon, the warning came early. Still, 24 lives were lost. More than half of them were at home. Others were in a school, a store, and a business. This is the story of the shelter gap: what a warning can do, and the one thing it cannot provide, a safe place to go."
+  },
+  {
+   "beat": "2 1999 và 2003 (6–24%)",
+   "text": "On May 3, 1999, nearly sixty tornadoes touched down across central and southwest Oklahoma, in what became the largest tornado outbreak in the state's records. At about 6:23 that evening, one of them began a 38-mile path, through Bridge Creek, the southwest side of Oklahoma City, the north side of Moore, and on into Del City and Midwest City. The Norman office issued a Tornado Emergency. Near Bridge Creek, a mobile Doppler radar measured winds above 300 miles per hour inside it. It was rated F5, the highest rating. Ratings are based on damage, not wind speed, and F5 damage covered less than one percent of the area it damaged. In Bridge Creek, a neighborhood of mobile homes was wiped away. Some houses were swept off their foundations, and about a dozen cars were carried roughly a quarter of a mile. It was the first recorded F5 tornado to hit the Oklahoma City metro area. Thirty-six lives were lost along its path. An estimated 583 people were injured. Four years later, on May 8, 2003, a violent tornado struck Moore again. The threat had been forecast days ahead. At about 5:10, a tornado was first reported inside Moore. People there had about 21 minutes of warning. The office issued another Tornado Emergency. The F4 tornado crossed Moore, south Oklahoma City, and Midwest City. Dozens of people were injured. No one lost their life. It would not be the last. In 2010, an EF4 tornado, on the updated Enhanced Fujita scale that replaced the F scale in 2007, crossed the southern part of Moore. In the years after 1999 and 2003, state and federal programs helped pay for almost ten thousand safe rooms across Oklahoma. By 2013, more than three thousand home storm shelters in Moore were registered with the city."
+  },
+  {
+   "beat": "3 20/5/2013, trước cú đánh (24–44%)",
+   "text": "The day before, on Sunday, May 19, an EF4 tornado had already struck near Shawnee. Forecasters had flagged the danger days in advance. May 20, 2013, was a Monday, in a city of about fifty-eight thousand people. That morning, the Norman office emailed about four hundred emergency managers, school administrators, and other leaders across the region, warning that tornadic storms could arrive right around school dismissal. Between one and one-thirty, the school district decided not to run the buses, and to keep students sheltered at school. Many parents had already picked their children up, and some kept coming. Around two o'clock, storms began to form along a dryline, the line where very dry air meets moist air. One storm, near Chickasha, strengthened fast. At 2:40, the National Weather Service issued a tornado warning that included Moore. People there had reason to take it seriously. In the years leading up to that day, only one in four tornado warnings for Moore had been a false alarm. Nationally, in 2010, it was about three in four. At 2:56, the tornado touched down on the west side of Newcastle. That was 16 minutes after the warning, longer than the national average. By the time it entered Moore, people there had received about 36 minutes of warning. It became violent within minutes. At 3:01, the Tornado Emergency went out. Between 2:40 and about 3:20, Moore's outdoor sirens sounded six times. Moore had no public storm shelter. The city advised people to shelter in place, unless they were in a mobile home. Its reasoning was that no public building had a suitable space to serve as a shelter, and that traveling to one was riskier than staying inside a well-built house."
+  },
+  {
+   "beat": "4 Cú đánh (44–68%)",
+   "text": "The tornado was now crossing south Oklahoma City, just west of Moore. At its widest, it stretched more than a mile across, and it was moving at over 20 miles an hour. Survey teams rated it EF5, with winds estimated above 200 miles per hour. At a farm in its path, it lifted two storage tanks, estimated at about ten tons, and dropped them roughly half a mile away. Near here, its path crossed part of the 1999 track. Most of the 1999 path, and all of the 2003 path, lay just to the north. People often ask why Moore keeps being hit. The official reports behind this film do not answer that. What they record is how often it happened. At about 3:15, it hit the first of two elementary schools, just outside the city line. A few minutes later, it struck the second, inside Moore. Neither school had a room built to be a storm shelter. At both schools, many students had already been picked up. The rest took cover where their tornado plans directed, mostly in interior hallways. In parts of both schools, teachers moved children into bathrooms at the last minute. At the first, the damage was rated EF5, and most of the school was destroyed. Everyone inside survived. At the second, part of one of the designated safe areas collapsed. Seven children did not survive. Nine more people were lost in homes within a quarter mile of that school. At about 3:20, the tornado struck the city's only hospital. The building's frame held, but wind, debris, and water broke through its outer shell, and the hospital stopped working completely. No one there lost their life. It crossed Interstate 35, narrowed, and kept destroying homes on the east side of the highway. It finally lifted at about 3:35, in southeast Oklahoma City, after about 40 minutes on the ground and a path of about 14 miles. More than eleven hundred buildings were destroyed. Twenty-four lives were lost, and hundreds of people were injured. At about two billion dollars, it was the costliest tornado in Oklahoma's history at the time."
+  },
+  {
+   "beat": "5 Chỗ trú nói gì (68–86%)",
+   "text": "Two federal teams studied where people took shelter, and what held. In an early reconnaissance, researchers from the National Institute of Standards and Technology looked at the two schools and the hospital. They confirmed that none of the three had a room designed as a storm shelter or safe room, and none had a basement. Most of the designated hallway areas were badly damaged or destroyed. Small interior rooms with reinforced concrete-block walls held up better than the hallways next to them. Their walls were more likely to stay standing. A team from FEMA looked at safe rooms in homes. More than one hundred safe rooms it had helped fund stood in or near the path. Safe rooms that were properly built and installed protected the people inside, even above ground. Some homeowners had built theirs after the 1999 tornado destroyed their house, and rode out 2013 inside it. But how a shelter was built mattered. One shelter in Newcastle had hollow gaps inside its concrete walls, and flying metal punched through. The family inside still survived. The weak points were specific. Older shelters often had doors and locks that were not strong enough. Shelters dug into garage floors could flood, or be blocked by a car parked on top. And many owners had not registered their shelter, a simple step that helps rescuers know to check it first. The warnings went out early. Where people had a properly built shelter, it protected them. A house without one offered far less. The codes in use designed ordinary homes for winds only in the range of an EF1 tornado. Many of the people lost at home that day had taken cover in a closet or a bathtub. Four more were lost in a convenience store and a business. And no code required a shelter. Not in a school, not in a business, not in a home. Building a room made to survive a tornado was left entirely voluntary."
+  },
+  {
+   "beat": "6 Bài học + tưởng niệm (86–100%)",
+   "text": "If a tornado warning is issued where you live, head to a basement, storm shelter, or safe room. If you don't have one, go to a small interior room on the lowest floor of a sturdy building, away from windows. A vehicle is not a safe place during a tornado. If you have a shelter, register it with your local emergency officials, and keep its exit clear. And look at the buildings where you spend your days. Your school. Your workplace. Ask where the safe place is, and how it was built. Moore has been warned, and struck, again and again. In 2013, the warning reached the city more than half an hour ahead. For any town in a tornado's path, the question is still where people can go when one is issued. This film remembers the 24 people lost to the tornado of May 20, 2013, and the 36 lost to the F5 of May 3, 1999."
+  }
+ ],
+ "shots": [
+  {
+   "id": "M1",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "màn đen, đồng hồ số",
+   "y_do": "mốc ngày giờ ở giây 0: MONDAY · MAY 20, 2013 · 3:01 PM",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "M1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "màn đen, đồng hồ số — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M1",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "M2",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "văn phòng NWS Norman trên đồng cỏ, màn hình phát cảnh báo",
+   "y_do": "chữ TORNADO EMERGENCY gõ từng chữ trên màn hình trong phòng, không cắt sang thẻ trống",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "văn phòng NWS Norman trên đồng cỏ, màn hình phát cảnh báo — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M2",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M3",
+   "size": "toàn cảnh",
+   "angle": "hơi thấp",
+   "set": "bầu trời bão trên đồng bằng",
+   "y_do": "hai ngày mờ \"MAY 3, 1999\" · \"MAY 8, 2003\" hiện trong tầng mây (không gắn nhãn MOORE)",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bầu trời bão trên đồng bằng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M3",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M4",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "phố Moore 2D (khuôn CanhPho), mây hạ thấp",
+   "y_do": "thành phố đã hai lần bị đánh: một Moore bình thường, sẵn sàng",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố Moore 2D (khuôn CanhPho), mây hạ thấp — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M4",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M5",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "sân sau nhà, nắp hầm trú viền teal",
+   "y_do": "hơn 3.000 hầm trú gia đình: nắp hầm nhân lên khắp các sân",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M6",
+   "size": "cận",
+   "angle": "ngang mắt",
+   "set": "cột còi báo động trên phố, radar phản chiếu",
+   "y_do": "cảnh báo tới sớm",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M7",
+   "size": "toàn cảnh",
+   "angle": "chính diện",
+   "set": "trời tối trơn",
+   "y_do": "24 chấm sáng trang trọng (không ghim bản đồ)",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "giữ có chủ đích: khoảng lặng tưởng niệm, chấm sáng mờ dần chậm, không cắt",
+   "loai": "canh"
+  },
+  {
+   "id": "M8",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "ba bóng công trình trong mưa: nhà, trường, cửa hàng",
+   "y_do": "nơi người mất: nhà ở là phần lớn; trường, cửa hàng, cơ sở kinh doanh",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ba bóng công trình trong mưa: nhà, trường, cửa hàng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M8",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M9",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "phố trong mưa, một khoảng trống giữa hai nắp hầm teal",
+   "y_do": "tên phim THE SHELTER GAP đặt trên cảnh: khoảng trống giữa cảnh báo và chỗ trú",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "M9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố trong mưa, một khoảng trống giữa hai nắp hầm teal — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của M9",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H1",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ trung + tây nam Oklahoma",
+   "y_do": "gần 60 lốc mọc dần trong một buổi chiều",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "H1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ trung + tây nam Oklahoma — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H1",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "H2",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống nghiêng",
+   "set": "bản đồ đường lốc 1999 (theo NWS)",
+   "y_do": "đường 38 dặm kẻ dần: Bridge Creek → TN OKC → bắc Moore → Del City → Midwest City",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "H2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ đường lốc 1999 (theo NWS) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "H3",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "màn hình CRT cũ trong văn phòng NWS 1999",
+   "y_do": "Tornado Emergency 1999 trên màn hình đời cũ",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H4",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "xe radar Doppler di động trên đường quê, phễu ở chân trời",
+   "y_do": "đo gió trên 300 mph trong phễu",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "xe radar Doppler di động trên đường quê, phễu ở chân trời — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H4",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H5",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "thang F0–F5 đặt trên nền mây",
+   "y_do": "F5 là bậc cao nhất; thang theo thiệt hại, vùng F5 dưới 1%",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "H5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "thang F0–F5 đặt trên nền mây — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H5",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "H6",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "khu nhà di động Bridge Creek",
+   "y_do": "khu nhà di động bị xóa sạch (hư hại liền mạch, không người)",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H7",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "nền nhà trống, ô tô bị cuốn trên đồng",
+   "y_do": "nhà trượt khỏi móng, khoảng chục ô tô bị cuốn 1/4 dặm",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H7i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nền nhà trống, ô tô bị cuốn trên đồng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H7",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "H8",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ vùng đô thị Oklahoma City",
+   "y_do": "lốc F5 đầu tiên ghi nhận vào vùng đô thị OKC",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "H9",
+   "size": "toàn cảnh",
+   "angle": "chính diện",
+   "set": "trời tối trơn",
+   "y_do": "36 chấm sáng trang trọng; số người bị thương bằng chữ nhỏ",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "giữ có chủ đích: khoảng lặng tưởng niệm, chấm sáng mờ dần chậm, không cắt",
+   "loai": "canh"
+  },
+  {
+   "id": "H9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "trời tối trơn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của H9",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T1",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "mây bão chiều 8/5/2003 trên Moore",
+   "y_do": "bốn năm sau: lốc mạnh trở lại; dự báo trước nhiều ngày",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "mây bão chiều 8/5/2003 trên Moore — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của T1",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T2",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "đồng hồ trên tường một cửa hàng ở Moore",
+   "y_do": "5:10 PM, đếm 21 phút cảnh báo ngay trên cảnh",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đồng hồ trên tường một cửa hàng ở Moore — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của T2",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T3",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "màn hình văn phòng NWS 2003",
+   "y_do": "thêm một Tornado Emergency",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T4",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ đường lốc 2003 (theo NWS)",
+   "y_do": "Moore → nam OKC → Midwest City",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "T5",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "phố Moore sau lốc 2003, trời quang",
+   "y_do": "nhiều người bị thương, không ai thiệt mạng",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "T6",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ nam Moore, đường lốc 2010",
+   "y_do": "EF4 năm 2010; nhãn thang EF thay F từ 2007",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "T6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ nam Moore, đường lốc 2010 — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của T6",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "K1",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "bản đồ Oklahoma",
+   "y_do": "chấm teal phòng an toàn mọc khắp bang tới ≈ 10,000",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "K1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ Oklahoma — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của K1",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "K2",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "phố Moore nhìn từ trên, sân nhà có nắp hầm",
+   "y_do": "phóng vào Moore: 3,000+ hầm trú gia đình đăng ký",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "K2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố Moore nhìn từ trên, sân nhà có nắp hầm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của K2",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D1",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ dự báo trung Oklahoma, chấm Shawnee",
+   "y_do": "lốc EF4 hôm trước; dự báo đã cảnh giác nhiều ngày",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "D1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ dự báo trung Oklahoma, chấm Shawnee — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D1",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "D2",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "phố Moore chiều thứ Hai (CanhPho)",
+   "y_do": "một ngày thường của thành phố 58.000 dân",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố Moore chiều thứ Hai (CanhPho) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D2",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D3",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "bàn làm việc, màn hình thư điện tử trong văn phòng quản lý khẩn cấp",
+   "y_do": "email 8 giờ sáng: lốc có thể trùng giờ tan học",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bàn làm việc, màn hình thư điện tử trong văn phòng quản lý khẩn cấp — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D3",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D4",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "bãi xe buýt vàng đứng yên trước trường (không tên)",
+   "y_do": "học khu quyết định không chạy xe buýt, giữ học sinh trú tại trường",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bãi xe buýt vàng đứng yên trước trường (không tên) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D4",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D5",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "lối đón học sinh, xe ra vào",
+   "y_do": "nhiều phụ huynh đã đón con, vẫn còn người tới",
+   "anh_sang": "nắng chiều thứ Hai ấm, bóng dài (bảng `chieu_yen`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D6",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống nghiêng",
+   "set": "đồng bằng, hai khối khí khô–ẩm gặp nhau",
+   "y_do": "dryline: mây tháp mọc dọc đường ranh; một cơn gần Chickasha mạnh lên",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đồng bằng, hai khối khí khô–ẩm gặp nhau — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D6",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D7",
+   "size": "cận",
+   "angle": "chính diện",
+   "set": "radio thời tiết trên bếp một ngôi nhà",
+   "y_do": "cảnh báo lốc 2:40 bao gồm Moore",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D8",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "phố, bốn cột còi xếp hàng",
+   "y_do": "báo nhầm ở Moore 1/4, toàn quốc 3/4: con số đặt trên cảnh",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "D8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố, bốn cột còi xếp hàng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D8",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "D9",
+   "size": "toàn cảnh",
+   "angle": "chéo thấp",
+   "set": "đồng cỏ phía tây Newcastle",
+   "y_do": "phễu chạm đất 2:56",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D10",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "phễu trên đồng, đồng hồ đếm trên cảnh",
+   "y_do": "16 phút sau cảnh báo; tới Moore là 36 phút",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D10i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phễu trên đồng, đồng hồ đếm trên cảnh — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D10",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D11",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "phễu dày lên, màn hình NWS phản chiếu chớp",
+   "y_do": "mạnh lên trong vài phút; Tornado Emergency 3:01",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D11i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phễu dày lên, màn hình NWS phản chiếu chớp — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D11",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D12",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "cột còi báo động, sóng âm vòng tròn",
+   "y_do": "còi kêu 6 lần từ 2:40 tới 3:20",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D12i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "cột còi báo động, sóng âm vòng tròn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D12",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D13",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "phố Moore yên tĩnh, đồng hồ chạy (không đồ họa nhấn mạnh)",
+   "y_do": "thành phố không có hầm trú công cộng; khuyên trú tại chỗ (trung tính, không đổ lỗi)",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "D13i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố Moore yên tĩnh, đồng hồ chạy (không đồ họa nhấn mạnh) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của D13",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C1",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "nam Oklahoma City, phễu băng qua",
+   "y_do": "phễu tiến về phía tây Moore",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nam Oklahoma City, phễu băng qua — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C1",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C2",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "phễu rộng trên khu dân cư, thước 1 dặm đặt trên cảnh",
+   "y_do": "rộng hơn 1 dặm, đi trên 20 dặm/giờ",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phễu rộng trên khu dân cư, thước 1 dặm đặt trên cảnh — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C2",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C3",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "chân phễu, mảnh vỡ xoáy",
+   "y_do": "EF5, gió ước trên 200 mph: con số trên cảnh",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C3i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "chân phễu, mảnh vỡ xoáy — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C3",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C4",
+   "size": "trung cảnh",
+   "angle": "hơi thấp",
+   "set": "trang trại, hai bồn chứa lớn",
+   "y_do": "bồn khoảng 10 tấn bị nhấc, rơi cách nửa dặm",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "trang trại, hai bồn chứa lớn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C4",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C5",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "bản đồ Moore, ba đường lốc",
+   "y_do": "đường 2013 cắt một phần đường 1999; 1999 và 2003 nằm phía bắc",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "C5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bản đồ Moore, ba đường lốc — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C5",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "C6",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "ba vệt lốc mờ trên trời",
+   "y_do": "\"vì sao lại là Moore\": nguồn không trả lời — chỉ ghi số lần",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ba vệt lốc mờ trên trời — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C6",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S1",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "mặt bằng trung tính, hai ô \"SCHOOL\" (không tên) trong dải lốc",
+   "y_do": "hai trường tiểu học: một ngoài ranh giới, một trong Moore",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "S1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "mặt bằng trung tính, hai ô \"SCHOOL\" (không tên) trong dải lốc — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S1",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "ban_do"
+  },
+  {
+   "id": "S2",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "hành lang trường trống, đèn khẩn cấp",
+   "y_do": "không trường nào có phòng xây làm hầm trú",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S3",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "lớp học, ghế trống",
+   "y_do": "nhiều học sinh đã được đón",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S4",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "hành lang, bóng học sinh cúi tư thế an toàn (không mặt)",
+   "y_do": "trú theo kế hoạch, phần lớn ở hành lang bên trong",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S5",
+   "size": "cận",
+   "angle": "ngang mắt",
+   "set": "cửa nhà vệ sinh, bóng giáo viên dẫn trẻ",
+   "y_do": "phút chót chuyển vào nhà vệ sinh ở cả hai trường",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S6",
+   "size": "toàn cảnh",
+   "angle": "chéo thấp",
+   "set": "trường thứ nhất sau bão, trời sáng dần",
+   "y_do": "thiệt hại EF5, trường hư gần hết; mọi người bên trong sống sót",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S6i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "trường thứ nhất sau bão, trời sáng dần — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của S6",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S7",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "mái trường xa mờ trong mưa (không dựng cảnh sụp)",
+   "y_do": "một phần khu trú định sẵn ở trường thứ hai sập: hình trung tính",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "S8",
+   "size": "đặc tả",
+   "angle": "hơi thấp",
+   "set": "trời tối trơn",
+   "y_do": "7 chấm sáng nhỏ đứng yên, mờ dần thật chậm; nhạc rút",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "giữ có chủ đích: khoảng lặng tưởng niệm, chấm sáng mờ dần chậm, không cắt",
+   "loai": "canh"
+  },
+  {
+   "id": "S9",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "dãy nhà quanh trường trong mưa nhẹ",
+   "y_do": "9 chấm sáng trong các mái nhà gần trường",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "B1",
+   "size": "toàn cảnh",
+   "angle": "chéo thấp",
+   "set": "bệnh viện 2D, khu nhà một–hai tầng nối nhau",
+   "y_do": "phễu tới bệnh viện duy nhất của thành phố lúc 3:20",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "B2",
+   "size": "cận",
+   "angle": "ngang mắt",
+   "set": "vỏ kính vỡ, nước tràn hành lang",
+   "y_do": "khung giữ, vỏ ngoài vỡ, bệnh viện ngừng hoạt động",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "B2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "vỏ kính vỡ, nước tràn hành lang — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của B2",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "B3",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "bệnh viện sau bão, khung còn đứng",
+   "y_do": "không ai ở đó thiệt mạng",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C7",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống nghiêng",
+   "set": "xa lộ I-35, nhà phía đông",
+   "y_do": "qua I-35, hẹp lại, vẫn phá nhà",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C7i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "xa lộ I-35, nhà phía đông — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C7",
+   "anh_sang": "chớp ngược sáng sau phễu, mưa hạt, rung máy (bảng `cu_danh`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C8",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "đông nam OKC, phễu nhấc lên, vệt 14 dặm phía sau",
+   "y_do": "lốc tan lúc 3:35 sau khoảng 40 phút",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đông nam OKC, phễu nhấc lên, vệt 14 dặm phía sau — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C8",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C9",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "đống đổ nát khu dân cư, số liệu đặt trên cảnh",
+   "y_do": "hơn 1.100 tòa nhà; 24 người; khoảng 2 tỷ USD",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "C9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đống đổ nát khu dân cư, số liệu đặt trên cảnh — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của C9",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F1",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "đội khảo sát (bóng người, mũ bảo hộ) trên đổ nát",
+   "y_do": "hai đội liên bang khảo sát nơi trú và cái gì đứng vững",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F2",
+   "size": "toàn cảnh",
+   "angle": "từ trên xuống",
+   "set": "sơ đồ ba công trình: hai trường, bệnh viện",
+   "y_do": "NIST: cả ba không có phòng an toàn, không có tầng hầm",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "F2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "sơ đồ ba công trình: hai trường, bệnh viện — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F2",
+   "anh_sang": "tự phát sáng (đồ họa HUD teal/amber trên nền tối)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "the"
+  },
+  {
+   "id": "F3",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "hành lang trường đổ nát",
+   "y_do": "khu hành lang định sẵn hư hại nặng",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F4",
+   "size": "cận",
+   "angle": "hơi thấp",
+   "set": "phòng nhỏ tường gạch bê tông cốt thép còn đứng giữa đổ nát",
+   "y_do": "phòng nhỏ bên trong đứng vững hơn hành lang",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phòng nhỏ tường gạch bê tông cốt thép còn đứng giữa đổ nát — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F4",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F5",
+   "size": "toàn cảnh",
+   "angle": "chéo cao 45°",
+   "set": "phố sau bão, vài sân có phòng an toàn viền teal",
+   "y_do": "FEMA: hơn 100 phòng an toàn trong hoặc gần đường lốc",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố sau bão, vài sân có phòng an toàn viền teal — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F5",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F6",
+   "size": "cận",
+   "angle": "ngang mắt",
+   "set": "phòng an toàn trên mặt đất trong nhà đã sập, cửa đóng",
+   "y_do": "phòng xây đúng chuẩn giữ người, kể cả trên mặt đất",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F7",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "gia đình (bóng người) bước ra từ phòng an toàn",
+   "y_do": "xây sau lốc 1999, sống sót 2013 ngay trong đó",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F7i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "gia đình (bóng người) bước ra từ phòng an toàn — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F7",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F8",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "mặt ngoài phòng an toàn ở Newcastle, mảnh kim loại cắm vào tường",
+   "y_do": "cách xây quan trọng: tường có lỗ rỗng, kim loại xuyên qua; gia đình vẫn sống (không mặt cắt tường kiểu EP001)",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F8i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "mặt ngoài phòng an toàn ở Newcastle, mảnh kim loại cắm vào tường — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F8",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F9",
+   "size": "đặc tả",
+   "angle": "hơi thấp",
+   "set": "cửa và khóa hầm cũ",
+   "y_do": "điểm yếu cụ thể: cửa, khóa không đủ chắc",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F9i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "cửa và khóa hầm cũ — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F9",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F10",
+   "size": "trung cảnh",
+   "angle": "từ trên xuống",
+   "set": "nắp hầm sàn gara, ô tô đậu đè lên, nước đọng",
+   "y_do": "hầm sàn gara có thể ngập hoặc bị xe chắn",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F11",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "đội cứu hộ cầm bảng danh sách hầm đăng ký",
+   "y_do": "đăng ký hầm giúp cứu hộ biết chỗ kiểm trước",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F11i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "đội cứu hộ cầm bảng danh sách hầm đăng ký — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F11",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F12",
+   "size": "cận",
+   "angle": "chéo cao 45°",
+   "set": "nắp hầm teal mở ra, ánh sáng",
+   "y_do": "nơi có hầm xây đúng, hầm giữ người",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F12i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nắp hầm teal mở ra, ánh sáng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F12",
+   "anh_sang": "trời sau bão sáng dần, đèn cứu hộ xanh–đỏ nhẹ (bảng `cuu_ho`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F13",
+   "size": "trung cảnh",
+   "angle": "ngang mắt",
+   "set": "ngôi nhà thường trong gió (không mặt cắt)",
+   "y_do": "nhà thường thiết kế chỉ cỡ gió EF1",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F13i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ngôi nhà thường trong gió (không mặt cắt) — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F13",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F14",
+   "size": "cận",
+   "angle": "chéo thấp",
+   "set": "cửa tủ quần áo khép trong nhà tối, không người; cửa hàng tiện lợi xa trong mưa",
+   "y_do": "nhiều người mất ở nhà đã trú trong tủ hoặc bồn tắm; 4 người ở cửa hàng và cơ sở kinh doanh (trung tính)",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F14i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "cửa tủ quần áo khép trong nhà tối, không người; cửa hàng tiện lợi xa trong mưa — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F14",
+   "anh_sang": "chấm sáng ấm trên nền trời tối trơn",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F15",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "ba bóng công trình: trường, cửa hàng, nhà; ô phòng an toàn để trống",
+   "y_do": "không quy chuẩn nào bắt buộc: hầm trú là tự nguyện",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "F15i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "ba bóng công trình: trường, cửa hàng, nhà; ô phòng an toàn để trống — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của F15",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A1",
+   "size": "trung cảnh",
+   "angle": "chéo cao 45°",
+   "set": "nhà của \"Bạn\", lối xuống hầm",
+   "y_do": "khi có cảnh báo: tầng hầm, hầm trú, phòng an toàn",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nhà của \"Bạn\", lối xuống hầm — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A1",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A2",
+   "size": "cận",
+   "angle": "ngang mắt",
+   "set": "phòng nhỏ giữa nhà, tầng thấp nhất, không cửa sổ",
+   "y_do": "không có hầm: phòng nhỏ bên trong, xa cửa sổ",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A2i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phòng nhỏ giữa nhà, tầng thấp nhất, không cửa sổ — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A2",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A3",
+   "size": "trung cảnh",
+   "angle": "chéo thấp",
+   "set": "ô tô trên đường dưới mây bão",
+   "y_do": "xe hơi không phải nơi an toàn",
+   "anh_sang": "ánh sáng bão: nền xanh than #0D1F26, viền teal #3FD1C7 từ phía tây (bảng `bao_toi`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A4",
+   "size": "cận",
+   "angle": "từ trên xuống",
+   "set": "nắp hầm sạch, lối ra thông thoáng, phiếu đăng ký",
+   "y_do": "đăng ký hầm, giữ lối ra thông",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A4i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "nắp hầm sạch, lối ra thông thoáng, phiếu đăng ký — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A4",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A5",
+   "size": "toàn cảnh",
+   "angle": "ngang mắt",
+   "set": "bóng người \"Bạn\" nhìn lên tòa trường học, rồi văn phòng",
+   "y_do": "hỏi chỗ an toàn ở nơi mình học, làm",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "A5i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "bóng người \"Bạn\" nhìn lên tòa trường học, rồi văn phòng — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của A5",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "N1",
+   "size": "toàn cảnh",
+   "angle": "chéo thấp",
+   "set": "phố Moore lúc bình minh",
+   "y_do": "bị cảnh báo và bị đánh nhiều lần; 2013 cảnh báo tới sớm hơn nửa giờ; câu hỏi còn lại",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "N1i",
+   "size": "đặc tả",
+   "angle": "chính diện",
+   "set": "phố Moore lúc bình minh — chi tiết chèn",
+   "y_do": "chèn chi tiết: con số / vật đang được đọc hiện ngay trên bối cảnh của N1",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "hình 2.5D chuyển động liên tục (camera đẩy/trượt, lớp parallax, chi tiết đổi trong cảnh), không phải ảnh đứng",
+   "loai": "canh"
+  },
+  {
+   "id": "N2",
+   "size": "toàn cảnh",
+   "angle": "chính diện",
+   "set": "trời bình minh trơn (không ghim lên bản đồ Moore)",
+   "y_do": "36 chấm mờ và 24 chấm giữ sáng nhẹ rồi mờ dần trang trọng",
+   "anh_sang": "bình minh hồng nhạt, mềm, không nguồn gắt (bảng `tuong_niem`)",
+   "giu": "giữ có chủ đích: khoảng lặng tưởng niệm, chấm sáng mờ dần chậm, không cắt",
+   "loai": "canh"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "M1",
+   "at": "f:0"
+  },
+  {
+   "shot": "M1i",
+   "at": "301"
+  },
+  {
+   "shot": "M2",
+   "at": "the#2"
+  },
+  {
+   "shot": "M2i",
+   "at": "oklahoma"
+  },
+  {
+   "shot": "M2",
+   "at": "its"
+  },
+  {
+   "shot": "M2i",
+   "at": "reserved"
+  },
+  {
+   "shot": "M3",
+   "at": "according"
+  },
+  {
+   "shot": "M3i",
+   "at": "that"
+  },
+  {
+   "shot": "M3",
+   "at": "in"
+  },
+  {
+   "shot": "M4",
+   "at": "both"
+  },
+  {
+   "shot": "M4i",
+   "at": "moore"
+  },
+  {
+   "shot": "M5",
+   "at": "more"
+  },
+  {
+   "shot": "M6",
+   "at": "and"
+  },
+  {
+   "shot": "M7",
+   "at": "still"
+  },
+  {
+   "shot": "M8",
+   "at": "more"
+  },
+  {
+   "shot": "M8i",
+   "at": "a#2"
+  },
+  {
+   "shot": "M9",
+   "at": "this"
+  },
+  {
+   "shot": "M9i",
+   "at": "what"
+  },
+  {
+   "shot": "M9",
+   "at": "provide"
+  },
+  {
+   "shot": "M9i",
+   "at": "go"
+  },
+  {
+   "shot": "H1",
+   "at": "on"
+  },
+  {
+   "shot": "H1i",
+   "at": "nearly"
+  },
+  {
+   "shot": "H1",
+   "at": "and"
+  },
+  {
+   "shot": "H1i",
+   "at": "largest"
+  },
+  {
+   "shot": "H2",
+   "at": "at"
+  },
+  {
+   "shot": "H2i",
+   "at": "through"
+  },
+  {
+   "shot": "H2",
+   "at": "the#2"
+  },
+  {
+   "shot": "H3",
+   "at": "the"
+  },
+  {
+   "shot": "H4",
+   "at": "near"
+  },
+  {
+   "shot": "H4i",
+   "at": "above"
+  },
+  {
+   "shot": "H5",
+   "at": "it#2"
+  },
+  {
+   "shot": "H5i",
+   "at": "ratings"
+  },
+  {
+   "shot": "H5",
+   "at": "covered"
+  },
+  {
+   "shot": "H6",
+   "at": "in"
+  },
+  {
+   "shot": "H7",
+   "at": "some"
+  },
+  {
+   "shot": "H7i",
+   "at": "and"
+  },
+  {
+   "shot": "H8",
+   "at": "it"
+  },
+  {
+   "shot": "H9",
+   "at": "thirtysix"
+  },
+  {
+   "shot": "H9i",
+   "at": "an"
+  },
+  {
+   "shot": "H9",
+   "at": "injured"
+  },
+  {
+   "shot": "T1",
+   "at": "four"
+  },
+  {
+   "shot": "T1i",
+   "at": "a"
+  },
+  {
+   "shot": "T1",
+   "at": "the"
+  },
+  {
+   "shot": "T2",
+   "at": "at"
+  },
+  {
+   "shot": "T2i",
+   "at": "moore"
+  },
+  {
+   "shot": "T3",
+   "at": "the"
+  },
+  {
+   "shot": "T4",
+   "at": "the"
+  },
+  {
+   "shot": "T5",
+   "at": "dozens"
+  },
+  {
+   "shot": "T6",
+   "at": "it"
+  },
+  {
+   "shot": "T6i",
+   "at": "tornado"
+  },
+  {
+   "shot": "T6",
+   "at": "scale#2"
+  },
+  {
+   "shot": "K1",
+   "at": "in#2"
+  },
+  {
+   "shot": "K1i",
+   "at": "state"
+  },
+  {
+   "shot": "K1",
+   "at": "almost"
+  },
+  {
+   "shot": "K2",
+   "at": "by"
+  },
+  {
+   "shot": "K2i",
+   "at": "shelters"
+  },
+  {
+   "shot": "D1",
+   "at": "the#2"
+  },
+  {
+   "shot": "D1i",
+   "at": "an"
+  },
+  {
+   "shot": "D1",
+   "at": "forecasters"
+  },
+  {
+   "shot": "D2",
+   "at": "may"
+  },
+  {
+   "shot": "D2i",
+   "at": "in"
+  },
+  {
+   "shot": "D3",
+   "at": "that"
+  },
+  {
+   "shot": "D3i",
+   "at": "school"
+  },
+  {
+   "shot": "D3",
+   "at": "warning"
+  },
+  {
+   "shot": "D4",
+   "at": "between"
+  },
+  {
+   "shot": "D4i",
+   "at": "run"
+  },
+  {
+   "shot": "D5",
+   "at": "many"
+  },
+  {
+   "shot": "D6",
+   "at": "around"
+  },
+  {
+   "shot": "D6i",
+   "at": "the"
+  },
+  {
+   "shot": "D6",
+   "at": "one"
+  },
+  {
+   "shot": "D7",
+   "at": "at"
+  },
+  {
+   "shot": "D8",
+   "at": "people"
+  },
+  {
+   "shot": "D8i",
+   "at": "only"
+  },
+  {
+   "shot": "D8",
+   "at": "nationally"
+  },
+  {
+   "shot": "D9",
+   "at": "at"
+  },
+  {
+   "shot": "D10",
+   "at": "that"
+  },
+  {
+   "shot": "D10i",
+   "at": "national"
+  },
+  {
+   "shot": "D10",
+   "at": "people"
+  },
+  {
+   "shot": "D11",
+   "at": "it"
+  },
+  {
+   "shot": "D11i",
+   "at": "at"
+  },
+  {
+   "shot": "D12",
+   "at": "between"
+  },
+  {
+   "shot": "D12i",
+   "at": "six"
+  },
+  {
+   "shot": "D13",
+   "at": "moore"
+  },
+  {
+   "shot": "D13i",
+   "at": "in"
+  },
+  {
+   "shot": "D13",
+   "at": "no"
+  },
+  {
+   "shot": "D13i",
+   "at": "and"
+  },
+  {
+   "shot": "C1",
+   "at": "the"
+  },
+  {
+   "shot": "C1i",
+   "at": "just"
+  },
+  {
+   "shot": "C2",
+   "at": "at"
+  },
+  {
+   "shot": "C2i",
+   "at": "mile"
+  },
+  {
+   "shot": "C2",
+   "at": "over"
+  },
+  {
+   "shot": "C3",
+   "at": "survey"
+  },
+  {
+   "shot": "C3i",
+   "at": "with"
+  },
+  {
+   "shot": "C3",
+   "at": "miles"
+  },
+  {
+   "shot": "C4",
+   "at": "at"
+  },
+  {
+   "shot": "C4i",
+   "at": "tanks"
+  },
+  {
+   "shot": "C4",
+   "at": "and"
+  },
+  {
+   "shot": "C5",
+   "at": "near"
+  },
+  {
+   "shot": "C5i",
+   "at": "track"
+  },
+  {
+   "shot": "C5",
+   "at": "path"
+  },
+  {
+   "shot": "C5i",
+   "at": "lay"
+  },
+  {
+   "shot": "C6",
+   "at": "people"
+  },
+  {
+   "shot": "C6i",
+   "at": "the"
+  },
+  {
+   "shot": "C6",
+   "at": "what"
+  },
+  {
+   "shot": "S1",
+   "at": "at"
+  },
+  {
+   "shot": "S1i",
+   "at": "schools"
+  },
+  {
+   "shot": "S1",
+   "at": "it"
+  },
+  {
+   "shot": "S2",
+   "at": "neither"
+  },
+  {
+   "shot": "S3",
+   "at": "at"
+  },
+  {
+   "shot": "S4",
+   "at": "the"
+  },
+  {
+   "shot": "S5",
+   "at": "in#2"
+  },
+  {
+   "shot": "S6",
+   "at": "at#2"
+  },
+  {
+   "shot": "S6i",
+   "at": "and"
+  },
+  {
+   "shot": "S7",
+   "at": "at"
+  },
+  {
+   "shot": "S8",
+   "at": "seven"
+  },
+  {
+   "shot": "S9",
+   "at": "nine"
+  },
+  {
+   "shot": "B1",
+   "at": "at"
+  },
+  {
+   "shot": "B2",
+   "at": "the#3"
+  },
+  {
+   "shot": "B2i",
+   "at": "through"
+  },
+  {
+   "shot": "B3",
+   "at": "no"
+  },
+  {
+   "shot": "C7",
+   "at": "it"
+  },
+  {
+   "shot": "C7i",
+   "at": "and"
+  },
+  {
+   "shot": "C8",
+   "at": "it"
+  },
+  {
+   "shot": "C8i",
+   "at": "in"
+  },
+  {
+   "shot": "C8",
+   "at": "ground"
+  },
+  {
+   "shot": "C9",
+   "at": "more"
+  },
+  {
+   "shot": "C9i",
+   "at": "and"
+  },
+  {
+   "shot": "C9",
+   "at": "it"
+  },
+  {
+   "shot": "F1",
+   "at": "two"
+  },
+  {
+   "shot": "F2",
+   "at": "in"
+  },
+  {
+   "shot": "F2i",
+   "at": "standards"
+  },
+  {
+   "shot": "F2",
+   "at": "they"
+  },
+  {
+   "shot": "F2i",
+   "at": "shelter"
+  },
+  {
+   "shot": "F3",
+   "at": "most"
+  },
+  {
+   "shot": "F4",
+   "at": "small"
+  },
+  {
+   "shot": "F4i",
+   "at": "hallways"
+  },
+  {
+   "shot": "F5",
+   "at": "a"
+  },
+  {
+   "shot": "F5i",
+   "at": "hundred"
+  },
+  {
+   "shot": "F6",
+   "at": "safe#2"
+  },
+  {
+   "shot": "F7",
+   "at": "some"
+  },
+  {
+   "shot": "F7i",
+   "at": "destroyed"
+  },
+  {
+   "shot": "F8",
+   "at": "but"
+  },
+  {
+   "shot": "F8i",
+   "at": "had"
+  },
+  {
+   "shot": "F8",
+   "at": "punched"
+  },
+  {
+   "shot": "F9",
+   "at": "the#2"
+  },
+  {
+   "shot": "F9i",
+   "at": "often"
+  },
+  {
+   "shot": "F10",
+   "at": "shelters"
+  },
+  {
+   "shot": "F11",
+   "at": "and"
+  },
+  {
+   "shot": "F11i",
+   "at": "know"
+  },
+  {
+   "shot": "F12",
+   "at": "the"
+  },
+  {
+   "shot": "F12i",
+   "at": "properly"
+  },
+  {
+   "shot": "F13",
+   "at": "a"
+  },
+  {
+   "shot": "F13i",
+   "at": "ordinary"
+  },
+  {
+   "shot": "F14",
+   "at": "many"
+  },
+  {
+   "shot": "F14i",
+   "at": "four"
+  },
+  {
+   "shot": "F15",
+   "at": "and#2"
+  },
+  {
+   "shot": "F15i",
+   "at": "not#2"
+  },
+  {
+   "shot": "F15",
+   "at": "survive"
+  },
+  {
+   "shot": "A1",
+   "at": "if"
+  },
+  {
+   "shot": "A1i",
+   "at": "head"
+  },
+  {
+   "shot": "A2",
+   "at": "if"
+  },
+  {
+   "shot": "A2i",
+   "at": "lowest"
+  },
+  {
+   "shot": "A3",
+   "at": "a#2"
+  },
+  {
+   "shot": "A4",
+   "at": "if"
+  },
+  {
+   "shot": "A4i",
+   "at": "officials"
+  },
+  {
+   "shot": "A5",
+   "at": "and#2"
+  },
+  {
+   "shot": "A5i",
+   "at": "your#3"
+  },
+  {
+   "shot": "A5",
+   "at": "and"
+  },
+  {
+   "shot": "N1",
+   "at": "moore"
+  },
+  {
+   "shot": "N1i",
+   "at": "again#2"
+  },
+  {
+   "shot": "N1",
+   "at": "half"
+  },
+  {
+   "shot": "N1i",
+   "at": "the"
+  },
+  {
+   "shot": "N2",
+   "at": "this"
+  }
+ ],
+ "science": [
+  {
+   "id": "#1",
+   "claim": "Ngày, chạm đất: 20/5/2013, 2:56 PM CDT, phía tây Newcastle",
+   "working": "OK",
+   "source": "NWS-OUN-13; FEMA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#2",
+   "claim": "Tan: khoảng 3:35 PM CDT, gần hồ Stanley Draper; khoảng 39–40 phút trên mặt đất",
+   "working": "OK",
+   "source": "NWS-OUN-13; NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#3",
+   "claim": "Đường đi, bề rộng: khoảng 14 dặm; rộng tối đa 1,1 dặm (1.900 yard)",
+   "working": "OK. Không nói \"13,8\" hay \"17\"",
+   "source": "NWS-OUN-13 (bảng); FEMA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#4",
+   "claim": "Cấp: EF-5; NIST: gió ước trên 200 mph theo dấu hiệu thiệt hại",
+   "working": "OK",
+   "source": "NWS-OUN-13; NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#5",
+   "claim": "Vào Moore: khoảng 3:15 PM, đi hơn 20 mph về hướng đông–đông bắc",
+   "working": "OK",
+   "source": "NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#6",
+   "claim": "Cảnh báo lốc đầu tiên cho Moore: 2:40 PM CDT → **16 phút** tới lúc chạm đất; trung bình toàn quốc năm 2010 khoảng 14 phút",
+   "working": "OK. Nói rõ \"trung bình toàn quốc\"",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#7",
+   "claim": "**Tornado Emergency** (nguyên văn NIST: \"had only been used twice previously by the Norman WFO, for the 1999 F5 and the 2003 F4 tornadoes, both of which struck Moore\"): phát lúc 3:01 PM CDT; loại cảnh báo khẩn nhất, dành cho \"exceedingly rare situations\"; văn phòng Norman **mới dùng 2 lần trước đó: lốc F5 1999 và F4 2003, cả hai đều đánh Moore**",
+   "working": "OK — **trục mở đầu của tập**",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#8",
+   "claim": "Còi: còi Moore kêu 6 lần, lần đầu ngay sau 2:40, lần cuối khoảng 3:20",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#9",
+   "claim": "Thứ tự va: trường Briarwood khoảng 3:15; trường Plaza Towers vài phút sau; bệnh viện Moore Medical Center khoảng 3:20",
+   "working": "OK. **Trong phim không nêu tên trường/bệnh viện** (luật kênh), chỉ \"an elementary school\", \"the city's only hospital\"",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#10",
+   "claim": "Thương vong: 24 người mất; NWS ghi 212 bị thương (bảng); NIST: 387 người được điều trị ở bệnh viện",
+   "working": "OK. Lời đọc: \"24 lives\", \"hundreds injured\" (hai nguồn khác cách đếm)",
+   "source": "NWS-OUN-13; NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#11",
+   "claim": "Trẻ em (trường thứ HAI theo thứ tự lốc đi qua = Plaza Towers; tên chỉ lưu ở đây): 7 trẻ em mất ở một trường tiểu học khi một phần khu trú định sẵn của tòa nhà sập; 9 người khác mất trong nhà trong bán kính 1/4 dặm quanh trường",
+   "working": "OK. **Không tên, không dựng cảnh**; ẩn dụ chấm sáng",
+   "source": "NIST E; FEMA 1.2; NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#12",
+   "claim": "Trường thứ NHẤT theo thứ tự lốc đi qua (= Briarwood; tên chỉ lưu ở đây): bị phá hủy trong giờ học, **không ai thiệt mạng**",
+   "working": "OK",
+   "source": "NWS-OUN-13; FEMA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#13",
+   "claim": "Công trình: 2.393 công trình bị ảnh hưởng: 1.128 phá hủy, 335 hư nặng",
+   "working": "OK",
+   "source": "NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#14",
+   "claim": "Thiệt hại: khoảng 2 tỷ USD, lốc tốn kém nhất lịch sử Oklahoma",
+   "working": "OK",
+   "source": "NWS-OUN-13; FEMA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#15",
+   "claim": "Dân số Moore: 57.810",
+   "working": "OK",
+   "source": "NIST E",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#16",
+   "claim": "Không có chỗ trú thiết kế: cả hai trường và bệnh viện **không có phòng an toàn/hầm trú thiết kế theo chuẩn, không có tầng hầm**",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#17",
+   "claim": "Khu trú định sẵn hỏng: phần lớn khu trú định sẵn ở hai trường bị hư nặng hoặc phá hủy",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#18",
+   "claim": "Phòng nhỏ tường gạch cốt thép: phòng nhỏ bên trong (nhà vệ sinh) bao bằng tường CMU cốt thép đứng vững hơn hành lang, lớp học bên cạnh",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#19",
+   "claim": "Kiểu sụp: nhà học dạng hộp mất hệ mái → tường đỡ sụp một phần hoặc toàn bộ; nhà thể chất khung thép tiền chế sụp hoàn toàn",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#20",
+   "claim": "Bệnh viện: vỏ nhà hỏng nặng, gió–mảnh vỡ–nước vào trong, mất hoàn toàn chức năng; kết cấu chịu lực hư hại không đáng kể; **không ai thiệt mạng**, không ghi nhận thương tích nặng ở bệnh viện",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#21",
+   "claim": "1999: 3/5/1999, F5, khoảng **6:23–7:48 PM CDT** (bảng Storm A ghi CDT 1823–1948; bảng CST ghi 1726–1848), đường đi 38 dặm, rộng tối đa 1.760 yard, **36 người mất**; bị thương **ước 583** (FAQ: số của Sở Y tế Oklahoma đã điều chỉnh; bảng cũ ghi 295); đi qua 2 SSW Amber – bắc Newcastle – tây nam Oklahoma City – bắc Moore – nam Del City – tây Midwest City",
+   "working": "OK — **sửa sau phản biện B1** (bản trước ghi 7:23 và 295: sai)",
+   "source": "NWS-OUN-99 (bảng A9, FAQ)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#22",
+   "claim": "1999 gió đo: radar Doppler on Wheels đo **318 mph** trong lốc **lúc ở gần Bridge Creek**; vẫn xếp F5 (\"minimal F5\"), không phải F6, vì cấp F dựa trên **thiệt hại, không dựa trên tốc độ gió**; thiệt hại F5 dưới 1 % trong khoảng 15 dặm vuông",
+   "working": "OK. Nguồn không ghi độ cao đo → không nói \"trên mặt đất\". **FAQ còn ghi:** \"the validity of the 318-mph wind measurement is still open to some question… may be less than 318 mph (although it likely will remain above 300 mph)\" → lời đọc: \"above 300 miles per hour\"",
+   "source": "NWS-OUN-99 FAQ",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#23",
+   "claim": "1999 thiệt hại: khoảng 1 tỷ USD, đắt nhất từng ghi nhận lúc đó",
+   "working": "OK",
+   "source": "NWS-OUN-99",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#24",
+   "claim": "2003: 8/5/2003, F4, người quan sát thấy lần đầu khoảng **5:10 PM** ở Moore (Hwy 37 / Santa Fe Ave); qua I-35, nam Oklahoma City, căn cứ không quân Tinker, đông nam Midwest City, tới Choctaw; khoảng 28 phút, 17 dặm, rộng 700 yard, **0 người mất**; bị thương: NWS bảng 45, NIST ch.2.1 ghi 89 → lời đọc \"dozens\"",
+   "working": "OK",
+   "source": "NWS-OUN-03 (Fast Facts, bảng); NIST 2.1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#25",
+   "claim": "2003 báo trước: khoảng **21 phút** cho Moore (Cleveland County), khoảng 30 phút cho Oklahoma County; nguy cơ được dự báo trước nhiều ngày",
+   "working": "OK",
+   "source": "NWS-OUN-03",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#26",
+   "claim": "Ba lần trong 15 năm: Moore và vùng quanh bị 3 lốc cấp EF-4 trở lên trong 15 năm (1999, 2003, 2013)",
+   "working": "OK. Lời đọc dùng \"fourteen years\" (1999 → 2013) hoặc \"three times in fifteen years\" theo đúng câu FEMA",
+   "source": "FEMA 1.3",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#27",
+   "claim": "Sau 1999 và 2003: nguyên văn: \"Previous OEM/FEMA programs that were established after the May 3, 1999 and May 8, 2003 tornados funded almost 10,000 safe rooms statewide\" — \"previous\" so với SoonerSafe (2011)",
+   "working": "OK — **giá trị mới**. Đọc \"In the years after 1999 and 2003\"",
+   "source": "FEMA 1.1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#28",
+   "claim": "SoonerSafe: từ 2011, hoàn 75 % tới 2.000 USD cho phòng an toàn gia đình",
+   "working": "OK",
+   "source": "FEMA 1.1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#29",
+   "claim": "Hướng dẫn liên bang: FEMA P-320 (1998) cập nhật năm 1999 **sau lốc Moore**; P-361 phòng an toàn cộng đồng lần đầu năm 2000; ICC 500 năm 2008, đưa vào IBC/IRC 2009",
+   "working": "OK",
+   "source": "FEMA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#30",
+   "claim": "Phòng an toàn trên mặt đất: phòng an toàn trên mặt đất xây đúng chuẩn đã bảo vệ người bên trong khỏi va đập trực tiếp",
+   "working": "OK",
+   "source": "FEMA bảng 1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#31",
+   "claim": "Cửa hầm cũ: hầm trú xây trước P-320/P-361 thường không có cửa đủ chắc (nhất là khóa)",
+   "working": "OK",
+   "source": "FEMA bảng 1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#32",
+   "claim": "Lái xe chạy: NWS SA: ngày 31/5/2013 nhiều người chọn lái xe chạy thay vì trú, gây kẹt đường; khảo sát: chỉ 7 % nói sẽ \"drive away\" khi có cảnh báo",
+   "working": "OK. Chỉ dùng như bài học chung, không gắn vào 20/5",
+   "source": "NWS-SA 4.x",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#33",
+   "claim": "Toàn đợt: 47 người mất trực tiếp **do thời tiết** (gồm cả lũ quét 31/5, lũ gây nhiều người mất hơn lốc ngày đó) trong vùng WFO Norman suốt 13 ngày tháng 5",
+   "working": "OK — không đọc như số người mất do lốc (sửa sau vòng 6)",
+   "source": "NWS-SA 1.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#34",
+   "claim": "Hướng dẫn trú ẩn: tầng hầm, hầm trú, phòng an toàn; không có thì phòng trong cùng ở tầng thấp nhất của tòa nhà chắc chắn, tránh cửa sổ; xe không phải nơi an toàn",
+   "working": "OK (dùng lại EP001)",
+   "source": "NWS \"What to do During a Tornado\" (`../../EP001-joplin-2011/nguon/nws-tornado-safety.html`, mở 2026-11-27)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#35",
+   "claim": "\"Vì sao lại là Moore\": **TREO** — không nguồn chính thức nào trong bộ nguồn giải thích; giả thuyết dãy Wichita (video đối thủ) chưa có nguồn chính thức",
+   "working": "**TREO** — chỉ được đọc câu \"các báo cáo chính thức dùng trong phim không trả lời câu đó\" (đã đọc kiểm cả 6 nguồn, 2026-11-28)",
+   "source": "—",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#36",
+   "claim": "Quy chuẩn nhà ở Moore sau 2014: **TREO** — cần văn bản chính thức (sắc lệnh TP Moore hoặc báo cáo liên bang)",
+   "working": "**TREO** — chỉ được đọc câu \"các báo cáo chính thức dùng trong phim không trả lời câu đó\" (đã đọc kiểm cả 6 nguồn, 2026-11-28)",
+   "source": "—",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#37",
+   "claim": "Hình thành 20/5/2013: dông bắt đầu hình thành khoảng **2:00 PM CDT** (NIST 2.2) dọc đường khô (dryline) ở trung Oklahoma; một cơn gần Chickasha mạnh lên nhanh; lốc \"became violent within minutes\"",
+   "working": "OK",
+   "source": "NWS-OUN-13; NIST 2.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#38",
+   "claim": "Cảnh báo ở Moore đáng tin: 10/2007 → 19/5/2013: 16 cảnh báo lốc cho Moore, 12 có lốc thật → tỉ lệ báo nhầm **25 %**, so với trung bình toàn quốc **74 %** (2010)",
+   "working": "OK",
+   "source": "NIST 2.x (dòng ~510)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#39",
+   "claim": "Quy chuẩn lúc đó: Moore áp dụng IBC/IRC 2009; quy chuẩn không tính lốc (trừ hầm trú); tốc độ gió thiết kế chỉ cỡ lốc **EF-1**; không tính lực nâng mái lớn hơn và mảnh vỡ bay",
+   "working": "OK",
+   "source": "NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#40",
+   "claim": "Không có hầm trú công cộng: Moore không có hầm trú công cộng/cộng đồng nào; chiến lược của thành phố: trú tại chỗ (trừ nhà di động); lý do: không có tòa nhà công cộng nào có chỗ phù hợp, và trú tại nhà chắc chắn ít rủi ro hơn đi đường",
+   "working": "OK",
+   "source": "NIST E.4, ch.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#41",
+   "claim": "Hầm trú gia đình ở Moore: hơn **3.000** hầm trú gia đình đăng ký với thành phố lúc lốc tới, \"có lẽ\" nhiều nhất nước Mỹ tính theo đầu người — **câu \"perhaps highest per capita\" NIST dẫn từ báo Tulsa World** (chú thích 17 đặt cuối cả câu \"Over 3,000 residential shelters…\"; NIST tiếp nhận con số này ở E.4 và ch.5) → **không đọc vế \"per capita\"**",
+   "working": "OK (chỉ đọc \"more than three thousand\")",
+   "source": "NIST ch.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#42",
+   "claim": "Chương trình sau 1999: bang Oklahoma + FEMA lập chương trình hỗ trợ xây hầm trú trong nhà đang xây/xây lại sau lốc 1999",
+   "working": "OK",
+   "source": "NIST ch.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#43",
+   "claim": "Phòng an toàn FEMA quanh đường lốc: hơn 1.100 phòng an toàn do FEMA tài trợ ở vùng OKC, Moore, Newcastle; 118 phòng nằm trong đường lốc hoặc cách dưới 400 yard",
+   "working": "OK",
+   "source": "FEMA 1.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#44",
+   "claim": "Sống sót hai lần: FEMA 1.3: có những chủ nhà xây phòng an toàn qua chương trình FEMA **sau khi lốc 1999 phá nhà**, rồi **sống sót lốc 2013 trong chính phòng đó**. (FEMA ch.2 còn viết \"several were found that had survived both the 1999 and 2013 tornadoes\" — mơ hồ, **không dùng**)",
+   "working": "OK — sửa sau vòng 2",
+   "source": "FEMA 1.3, ch.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#45",
+   "claim": "Đăng ký hầm trú: nhiều chủ nhà không đăng ký hầm (không biết hoặc ngại riêng tư); đăng ký giúp đội cứu hộ kiểm hầm đầu tiên; xe đậu trên hầm trong gara có thể chặn lối ra; hầm trong gara dễ ngập",
+   "working": "OK",
+   "source": "FEMA 1.4, 2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#46",
+   "claim": "Ba đường lốc: đường lốc 2013 cắt đầu phía tây đường 1999; phần lớn đường 1999 và toàn bộ đường 2003 nằm ngay phía bắc đường 2013",
+   "working": "OK",
+   "source": "FEMA 1.3, Hình 1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#47",
+   "claim": "1999 chi tiết: khu nhà di động ở Bridge Creek bị xóa sạch, nhiều người mất tập trung ở đó; nhà bị cuốn khỏi móng; khoảng chục ô tô bị cuốn xa khoảng 1/4 dặm. Cả đợt gần 60 lốc ở trung Oklahoma, lớn nhất từng ghi nhận ở bang; lốc F5 đầu tiên đánh vào vùng đô thị Oklahoma City",
+   "working": "OK",
+   "source": "NWS-OUN-99; NWS-OUN-13 (danh sách sự kiện)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#48",
+   "claim": "2003 bản tin trực tiếp: đầu giờ chiều (Fast Facts ghi 2:30, chú thích ảnh ghi 2:35 PM CDT), lần đầu một bản tin thời tiết trực tiếp được phát qua cả 10 máy phát radio thời tiết của NWS Norman",
+   "working": "OK. Lời đọc không nêu giờ",
+   "source": "NWS-OUN-03",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#49",
+   "claim": "Quyết định phút chót: nhiều nơi dùng thêm phòng nhỏ không có trong kế hoạch (nhà vệ sinh, tủ); bệnh viện chuyển bác sĩ vào kho lạnh",
+   "working": "OK",
+   "source": "NIST E.4, Hình 4-22",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#50",
+   "claim": "Nhà cấp EF4–EF5: hơn 300 ngôi nhà bị thiệt hại cấp EF4/EF5 dọc đường lốc",
+   "working": "OK",
+   "source": "NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#51",
+   "claim": "Lưu ý 2010: 10/5/2010 hai lốc EF4 đánh vùng đô thị OKC \"including Moore\" (3 người mất) → **không được nói Moore chỉ bị đánh 3 lần**; chỉ nói \"3 lần Tornado Emergency\" và \"3 lốc EF-4 trở lên trong 15 năm\" theo FEMA",
+   "working": "OK (luật dùng chữ)",
+   "source": "NWS-OUN-13 (danh sách)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#52",
+   "claim": "Đường lốc 2013 sau Plaza Towers: gần Telephone Road quay về hướng đông bắc, vòng một vòng gần Telephone Rd/4th St, rồi đi đông nam **qua Interstate 35**; hẹp lại sau I-35 nhưng vẫn gây thiệt hại EF-4 ở khu dân cư phía đông đường cao tốc; tan khoảng 3:35 PM CDT ở đông nam Oklahoma City (đông đường Air Depot, giữa SE 119th và SE 134th)",
+   "working": "OK",
+   "source": "NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#53",
+   "claim": "Bệnh viện duy nhất: NIST: lốc phá \"neighborhoods, schools, and **the only hospital in this city of 57,810 people**\"; bác sĩ được chuyển từ nhà ăn vào kho lạnh (walk-in freezers)",
+   "working": "OK",
+   "source": "NIST E (dòng ~463), Hình 4-22",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#54",
+   "claim": "Cả hai trường bị đánh trực tiếp: đường lốc đi qua cả hai trường; cả hai đều không có phòng an toàn thiết kế",
+   "working": "OK. Dùng để không ngầm so sánh/đổ lỗi giữa hai trường",
+   "source": "NWS-OUN-13; NIST E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#55",
+   "claim": "Chuỗi ngày tháng 5/2013: Chủ nhật 19/5 lốc EF4 gần Shawnee; thứ Hai 20/5 EF5 Moore; 11 ngày sau, thứ Sáu 31/5, lốc EF3 đánh El Reno; SPC phát triển vọng sớm tới 6 ngày",
+   "working": "OK",
+   "source": "NWS-SA 3.1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#56",
+   "claim": "31/5/2013 lái xe chạy: nhiều người sơ tán bằng xe thay vì theo kế hoạch trú → kẹt xe, tai nạn; xảy ra giờ tan tầm thứ Sáu; có lời khuyên bất thường trên truyền thông là lái xe về phía nam; NWS-SA: nỗi sợ sau một trận lớn có thể khiến người dân phản ứng khác thường",
+   "working": "OK. Không nêu tên đài/người; không đổ lỗi",
+   "source": "NWS-SA 4.x",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#57",
+   "claim": "Khảo sát \"drive away\": nghiên cứu sơ bộ (chưa công bố) được NWS-SA dẫn: hơn 3.000 người ở vùng hay có lốc; với cảnh báo mức \"moderate–severe\" chỉ 7 % nói sẽ lái xe chạy; mức \"devastating\" 14,5 %; mức \"incredible\" 18,3 %",
+   "working": "OK. Đọc kèm \"early research cited by the National Weather Service\"",
+   "source": "NWS-SA 4.x",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#58",
+   "claim": "Chi tiết sức gió 2013: hai bồn chứa ước nặng khoảng 10 tấn bị nhấc lên ở một trang trại và rơi cách khoảng nửa dặm về phía đông; NWS xếp thiệt hại EF-5 tại **Briarwood** (trường thứ nhất, không ai thiệt mạng: \"destroyed much of Briarwood Elementary School, where the NWS storm survey team rated damage as EF-5\"); nguyên văn bồn: \"Two storage tanks estimated to weigh approximately 10 tons\" (NIST 4.3: một bồn propane dài 20 ft, **rỗng nặng 10 tấn**, từ trang trại cách nửa dặm, rơi vào tòa 300 của trường thứ nhất; lời đọc giữ \"about ten tons\") (trước đây ghi: không rõ mỗi bồn hay tổng → đọc \"estimated at about ten tons\"), ở một trang trại ngay sau khi lốc qua Western Ave",
+   "working": "OK. Không nêu tên trang trại/trường",
+   "source": "NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#59",
+   "claim": "Lốc 2010: 10/5/2010 một lốc **EF-4 đi qua phía nam Moore**, 2 người mất, 49 bị thương, đường 24 dặm từ bắc Norman tới Harrah. NWS chuyển thang F sang EF năm **2007** (NIST chú thích 3)",
+   "working": "OK → lời đọc phải nhắc, không để người xem nghĩ Moore chỉ bị 3 lốc mạnh",
+   "source": "NIST ch.2.1, chú thích 3",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#60",
+   "claim": "Nơi 24 người mất (2013): theo tường thuật NWS: 2 trong một ngôi nhà gần trường thứ nhất; 1 trong nhà gần Santa Fe Ave; 7 ở trường thứ hai; 9 trong 8 ngôi nhà quanh trường thứ hai; 3 ở một cửa hàng tiện lợi; 1 ở một cơ sở kinh doanh phía đông I-35; 1 trong nhà giữa Eastern và Bryant → **13 trong nhà ở**, 7 ở trường, 4 ở cửa hàng/cơ sở kinh doanh",
+   "working": "OK. **Nguồn KHÔNG nói các nhà đó có hay không có hầm** → không được nói \"homes without a shelter\" (sửa sau vòng 5)",
+   "source": "NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#61",
+   "claim": "Học sinh lúc lốc tới: trường vẫn trong giờ học; nhiều phụ huynh đã đón con sớm vì lo thời tiết (ở trường thứ nhất khoảng 2/3 học sinh đã được đón); 9:00 hủy hoạt động sau giờ học; 1:30 PM quyết định cho học sinh trú tại trường (không chạy xe buýt, không cho về lúc tan học bình thường 3:00 PM)",
+   "working": "OK. Đọc trung tính, không ngụ ý đổ lỗi",
+   "source": "NIST E.3, ch.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#62",
+   "claim": "Thời gian cảnh báo tới Moore: từ cảnh báo đầu tiên tới lúc lốc **vào TP Moore: 36 phút** (NIST 3.2); trung bình toàn quốc năm 2010: NIST 3.2 ghi **13 phút**, NIST E.4 ghi 14 → lời đọc \"longer than the national average\" không nêu số",
+   "working": "OK",
+   "source": "NIST 3.2, E.4",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#63",
+   "claim": "Vị trí trường thứ nhất & trang trại: trường thứ nhất nằm trong **Oklahoma City** (NIST Hình 4-1), ngay phía tây Moore; trang trại có bồn bị nhấc cũng ở phía tây, trước khi lốc vào Moore",
+   "working": "OK",
+   "source": "NIST Hình 4-1; NWS-OUN-13",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#64",
+   "claim": "Bệnh viện: khu nhà một và hai tầng nối nhau (không phải khối cao tầng)",
+   "working": "OK (cho hình)",
+   "source": "NIST 4.1",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#65",
+   "claim": "Phòng an toàn lỗi xây: FEMA: phòng an toàn trên mặt đất xây và lắp **đúng** thì bảo vệ gần như tuyệt đối; một phòng tường ICF dạng lưới có lỗi thi công làm giảm khả năng chịu lực",
+   "working": "OK",
+   "source": "FEMA bảng 1, Quan sát 5",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#66",
+   "claim": "Hầm trú là tự nguyện: NIST nguyên văn: \"Installation of storm shelters in homes or other buildings is strictly voluntary; neither the national model building codes adopted by Moore nor local amendments require storm shelters.\"",
+   "working": "OK — **trục luận điểm bản 8**",
+   "source": "NIST E.4 (dòng ~551)",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#67",
+   "claim": "Cảnh báo về giờ tan học: 8:00 sáng 20/5, trưởng phối hợp cảnh báo (WCM) của NWS Norman gửi email tới khoảng 400 lãnh đạo (gồm quản lý trường học) cảnh báo nguy cơ lốc trùng giờ tan học",
+   "working": "OK → đặt trước câu học khu giữ học sinh, tránh ngụ ý đổ lỗi",
+   "source": "NIST 3.2",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#68",
+   "claim": "Phòng ICF lỗi: phòng an toàn trên mặt đất tường ICF dạng lưới ở Newcastle có nhiều lỗ rỗng trong tường; hai mảnh kim loại bay xuyên vào trong; gia đình bên trong vẫn sống sót",
+   "working": "OK",
+   "source": "FEMA Quan sát 5",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#69",
+   "claim": "Di chuyển phút chót — **cả hai trường**: trường thứ nhất: phần lớn trú theo kế hoạch ở hành lang, riêng khu 400 chuyển vào nhà vệ sinh phút chót; 2 trợ giảng bị thương nặng ở khu 100 (NIST 4.3). Trường thứ hai: phụ huynh cũng đón sớm; một giáo viên chuyển học sinh từ hành lang vào hai nhà vệ sinh và một kho phút chót (NIST 4.2)",
+   "working": "OK → không nói \"the rest sheltered as planned\"",
+   "source": "NIST 4.2, 4.3",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#70",
+   "claim": "Người mất trong nhà đã trú ở đâu: NWS-SA Phụ lục C (danh sách người mất trực tiếp): các dòng ghi ngày 20/5 tại nhà gồm 5 \"Sheltering in home, closet\", 2 \"Sheltering in home, bathtub\", 1 \"Home\"; bản trích PDF có thêm dòng không ghi ngày (lẫn với 31/5) → chỉ đọc \"many… a closet or a bathtub\", **không nêu số**",
+   "working": "OK (sửa sau vòng 6)",
+   "source": "NWS-SA Phụ lục C",
+   "checked": "2026-11-28"
+  },
+  {
+   "id": "#71",
+   "claim": "\"Vì sao lại là Moore\" — câu được đọc: đã đọc kiểm cả 6 nguồn chính thức (NWS-SA, NIST, FEMA, NWS-OUN-99/03/13): không nguồn nào giải thích vì sao Moore bị đánh nhiều lần → chỉ đọc câu \"the official reports behind this film do not answer that\"; giả thuyết địa hình/\"nam châm\" vẫn TREO (#35)",
+   "working": "OK",
+   "source": "6 nguồn trong `nguon/`, kiểm 2026-11-28",
+   "checked": "2026-11-28"
+  }
+ ],
+ "fx": [],
+ "sound": {
+  "clips": {},
+  "events": [],
+  "music": {},
+  "levels": {}
+ }
+}
