@@ -38,6 +38,7 @@ export const Root: React.FC = () => {
       <Composition id="Cast" component={CastSheet} durationInFrames={1} {...common} />
       <Composition id="KiemChu" component={KiemChu} durationInFrames={1} {...common} />
       <Composition id="CastVN" component={CastVN} durationInFrames={1} {...common} />
+      <Composition id="ThuPhoTruocBao" lazyComponent={() => import('./thu-vien-2d/ThuPhoTruocBao')} durationInFrames={150} {...common} />
       <Composition id="XemBoiCanh2D" lazyComponent={() => import('./engine/sets2d/xem-boi-canh')} durationInFrames={40} {...common} />
       <Composition id="XemMay25D" lazyComponent={() => import('./engine/xem-may25d')} durationInFrames={360} {...common} />
       <Composition id="XemSong25D" lazyComponent={() => import('./engine/xem-song25d')} durationInFrames={360} {...common} />
