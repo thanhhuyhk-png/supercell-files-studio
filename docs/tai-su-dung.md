@@ -51,3 +51,7 @@ Dựng một bộ 5 bản nhạc nền không lời phủ trọn mạch cảm x�
 - **Khe im khi chuyển cảnh:** `sfx.py` hỗ trợ tham số thứ 6 là giây tắt dần sau điểm cắt (nền nên để `1,2 s` để không bị hẫng im lặng).
 - **Tăng tốc render bộ lọc SVG (`feTurbulence`):** thêm cờ `--gl=angle` khi render Remotion trên GPU — nhanh gấp ~5 lần render phần mềm mà hình ảnh giống hệt.
 - **Tập dài 12–20 phút:** xem `docs/thue-gpu-runpod.md` để đẩy bundle Remotion lên RunPod render song song 2–3 luồng (~0,50 USD/tập), tránh đơ máy cá nhân.
+
+## 5. Thư viện 3D bão (Blender, 0 credit)
+- `tools/blender/thu-vien-bao/` (xem README cùng thư mục): 4 dạng lốc, 5 kiểu công trình × 3 mức hư hại, đạo cụ phố, sa bàn cắt ngang + bóng người, 4 kiểu ánh sáng, máy quay có chuyển động, khuôn cảnh động `canh_mau.py`. Dựng 2026-11-28 từ EP001.
+- Tra ở đây trước khi dựng cảnh 3D mới; tập mới chỉ viết script sắp đặt, không chép lại hàm.
